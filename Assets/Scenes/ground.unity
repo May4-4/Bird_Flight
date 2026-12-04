@@ -208,6 +208,7 @@ GameObject:
   - component: {fileID: 122168056}
   - component: {fileID: 122168055}
   - component: {fileID: 122168054}
+  - component: {fileID: 122168058}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -447,6 +448,24 @@ Camera:
   m_OcclusionCulling: 1
   m_StereoConvergence: 10
   m_StereoSeparation: 0.022
+--- !u!114 &122168058
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 122168052}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29a95525c51706642ad8fda31faa5384, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VocalRayCasting
+  distance: 5
+  layers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  line: {fileID: 0}
+  timeRemaining: 0
 --- !u!1 &192148318
 GameObject:
   m_ObjectHideFlags: 0
@@ -634,10 +653,9 @@ GameObject:
   - component: {fileID: 283622276}
   - component: {fileID: 283622275}
   - component: {fileID: 283622279}
-  - component: {fileID: 283622280}
-  - component: {fileID: 283622281}
   - component: {fileID: 283622282}
   - component: {fileID: 283622283}
+  - component: {fileID: 283622285}
   m_Layer: 0
   m_Name: XR Origin (VR)
   m_TagString: Untagged
@@ -745,30 +763,6 @@ CapsuleCollider:
   m_Height: 1
   m_Direction: 1
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &283622280
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 283622273}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c2f1b748ea33eb92590c6565c19ba66f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::WormCollect
---- !u!114 &283622281
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 283622273}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f449439de7740b24bea974180b9714d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NestGiver
 --- !u!114 &283622282
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -821,6 +815,24 @@ MonoBehaviour:
   arrow: {fileID: 2031036540}
   info: {fileID: 192148319}
   zoomAction: {fileID: -4963803935644560631, guid: c348712bda248c246b8c49b3db54643f, type: 3}
+--- !u!114 &283622285
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 283622273}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2d423903d70abe43a285b1dcf286f60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::test_planner
+  teteControl: {fileID: 122168053}
+  aileGaucheControl: {fileID: 726271876}
+  aileDroiteControl: {fileID: 1180111188}
+  angleAvantGauche: 0
+  angleAvantDroite: 0
+  reculCorps: 0.25
 --- !u!1 &396655931
 GameObject:
   m_ObjectHideFlags: 0

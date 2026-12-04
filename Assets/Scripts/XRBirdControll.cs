@@ -207,6 +207,10 @@ public class XRBirdController : MonoBehaviour
         }
 
         float forwardSpeed = Mathf.Max(0f, Vector3.Dot(vitesse, transform.forward));
+        /* liftRation
+         * 0 = pas de portance
+         * 1 = vitesse de plané suffisante
+         */
         float liftRatio = Mathf.Clamp01(forwardSpeed / vitesseAtteinteMaxReduction);
         Debug.Log($"Lift ratio : {liftRatio}");
         float freineDescente = ratioMaxReductionDescente * liftRatio;
