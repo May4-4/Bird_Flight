@@ -45,7 +45,7 @@ public class VocalRayCasting : MonoBehaviour
                 {
                     // Ce qui se passe quand le rayon touche le ver
                     
-                    WormCollect(hit.collider);
+                    WormCollect(hit.collider.gameObject);
                     Debug.Log($"touche un ver");
                 }
                 if (hit.collider.CompareTag("BabyBird"))
@@ -106,7 +106,7 @@ public class VocalRayCasting : MonoBehaviour
         line.SetPosition(1, b);
     }
 
-    private void WormCollect(Collider ver)   
+    private void WormCollect(GameObject ver)   
     {
             GM.scoreModify(1);
             Destroy(ver);

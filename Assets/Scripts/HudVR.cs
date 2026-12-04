@@ -8,7 +8,7 @@ using UnityEngine.UI;
 public class HudVR : MonoBehaviour
 {
     public Transform head;      // caméra du casque
-    public Vector3 positionVue = new Vector3(-0.12f, -0.31f, 0.90f);   // m : droite, haut, avant
+    public Vector3 positionVue = new Vector3(-0.06f, -0.28f, 0.90f);   // m : droite, haut, avant
 
     void Awake()
     {
