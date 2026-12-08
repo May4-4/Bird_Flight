@@ -465,11 +465,6 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 4294967295
   line: {fileID: 0}
-  couleurHorsZone: {r: 1, g: 1, b: 1, a: 0.15}
-  couleurDansZone: {r: 0.2, g: 1, b: 0.3, a: 0.9}
-  couleurActif: {r: 1, g: 0.85, b: 0.1, a: 1}
-  largeurRayon: 0.01
-  afficherHorsZone: 1
   timeRemaining: 0
 --- !u!1 &192148318
 GameObject:
@@ -2763,10 +2758,6 @@ PrefabInstance:
     - target: {fileID: 6598815579406187037, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
       propertyPath: m_Name
       value: XR Device Simulator
-      objectReference: {fileID: 0}
-    - target: {fileID: 6598815579406187037, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8477477680821523469, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
       propertyPath: m_Enabled
