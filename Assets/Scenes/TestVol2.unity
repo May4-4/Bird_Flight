@@ -464,7 +464,16 @@ MonoBehaviour:
   layers:
     serializedVersion: 2
     m_Bits: 4294967295
-  line: {fileID: 0}
+  couleurPoint: {r: 1, g: 1, b: 1, a: 0.21960784}
+  couleurDansZone: {r: 0.2, g: 1, b: 0.3, a: 0.9}
+  couleurActif: {r: 1, g: 0.85, b: 0.1, a: 1}
+  tailleCroix: 0.06
+  epaisseurCroix: 0.2
+  taillePoint: 0.0008
+  dureeConfirmation: 0.5
+  inclinaisonVersLeBas: 15
+  angleTolerance: 12
+  materiauViseur: {fileID: 0}
   timeRemaining: 0
 --- !u!1 &192148318
 GameObject:
@@ -657,6 +666,7 @@ GameObject:
   - component: {fileID: 283622283}
   - component: {fileID: 283622285}
   - component: {fileID: 283622286}
+  - component: {fileID: 283622287}
   m_Layer: 0
   m_Name: XR Origin (VR)
   m_TagString: Untagged
@@ -908,13 +918,47 @@ MonoBehaviour:
   zoneEmission: {x: 8, y: 5, z: 8}
   tailleParticule: 0.03
   vignetteActive: 1
-  prefabVignette: {fileID: 0}
+  prefabVignette: {fileID: 8429981633443581377, guid: 6c8af5c8012f01440af6cb2bc3eb987c, type: 3}
   ouvertureMin: 0.6
   poidsVirage: 0.6
   lissageVignette: 3
   oscillationActive: 0
   amplitudeOscillation: 0.04
   dureeOscillation: 0.4
+--- !u!114 &283622287
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 283622273}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0aed9965ac0ea739a118e5b5b109187, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::XRBirdController
+  teteControl: {fileID: 122168053}
+  aileGaucheControl: {fileID: 726271876}
+  aileDroiteControl: {fileID: 1180111188}
+  objetCameraOffset: {fileID: 2037080331}
+  HauteurYeuxOiseauxVoulue: 0.4
+  minConsiderationDescente: 0.2
+  minBattementDetecteRation: 0.3
+  maxBattementDetecteRation: 1
+  pousseeDuree: 0.3
+  maxPoussee: 5
+  SupEnvolForce: 30
+  volHautForce: 20
+  volAvantForce: 5
+  maxAvantVitesse: 12
+  ratioMaxReductionDescente: 0.85
+  vitesseAtteinteMaxReduction: 4
+  vitesseDescente: 1.5
+  descenteAccel: 3
+  dragCoefficient: 0.08
+  maxDegreeTourner: 40
+  minConsiderationTourne: 0.15
+  maxConsiderationTourne: 0.8
 --- !u!1 &396655931
 GameObject:
   m_ObjectHideFlags: 0
@@ -2699,75 +2743,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1539172579}
   m_CullTransparentMesh: 1
---- !u!1001 &1776660959
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 1689558038395899221, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6598815579406187026, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6598815579406187027, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -225
-      objectReference: {fileID: 0}
-    - target: {fileID: 6598815579406187027, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 144.32347
-      objectReference: {fileID: 0}
-    - target: {fileID: 6598815579406187027, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 145.71747
-      objectReference: {fileID: 0}
-    - target: {fileID: 6598815579406187027, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6598815579406187027, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6598815579406187027, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6598815579406187027, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6598815579406187027, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6598815579406187027, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6598815579406187027, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6598815579406187037, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
-      propertyPath: m_Name
-      value: XR Device Simulator
-      objectReference: {fileID: 0}
-    - target: {fileID: 8477477680821523469, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
 --- !u!1 &1900614751
 GameObject:
   m_ObjectHideFlags: 0
@@ -3211,4 +3186,3 @@ SceneRoots:
   - {fileID: 2084914058}
   - {fileID: 1318719334}
   - {fileID: 283622278}
-  - {fileID: 1776660959}
