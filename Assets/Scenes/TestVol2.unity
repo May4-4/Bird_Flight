@@ -759,10 +759,10 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 0.5
-  m_Height: 1
+  m_Radius: 0.2
+  m_Height: 0.55
   m_Direction: 1
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Center: {x: 0, y: 0.275, z: 0}
 --- !u!114 &283622282
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -772,14 +772,21 @@ MonoBehaviour:
   m_GameObject: {fileID: 283622273}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b0aed9965ac0ea739a118e5b5b109187, type: 3}
+  m_Script: {fileID: 11500000, guid: be0762366d5148e7a73c9eb53b5082f5, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::XRBirdController
+  m_EditorClassIdentifier: Assembly-CSharp::XRBirdControllerV2
   teteControl: {fileID: 122168053}
   aileGaucheControl: {fileID: 726271876}
   aileDroiteControl: {fileID: 1180111188}
   objetCameraOffset: {fileID: 2037080331}
-  HauteurYeuxOiseauxVoulue: 0.3
+  HauteurYeuxOiseauxVoulue: 0.5
+  rayonCorps: 0.2
+  margeYeuxSol: 0.15
+  distanceDetectionSol: 0.08
+  penteMaxSol: 0.6
+  masqueSol:
+    serializedVersion: 2
+    m_Bits: 4294967295
   minConsiderationDescente: 0.2
   minBattementDetecteRation: 0.3
   maxBattementDetecteRation: 0.8
@@ -789,14 +796,33 @@ MonoBehaviour:
   volHautForce: 20
   volAvantForce: 20
   maxAvantVitesse: 12
-  ratioMaxReductionDescente: 0.85
-  vitesseAtteinteMaxReduction: 6
-  vitesseDescente: 6
-  descenteAccel: 3
-  dragCoefficient: 0.08
+  gravite: 6
+  vitesseChuteMax: 8
+  freinageAvant: 0.15
+  vitesseChutePlane: 0.8
+  vitessePlane: 6
+  accelPlane: 2
+  ecartMainsTMin: 1
+  mainsSousTeteMax: 0.5
   maxDegreeTourner: 40
   minConsiderationTourne: 0.15
   maxConsiderationTourne: 0.8
+  mainMarche: 4
+  marcheExigeClic: 0
+  vitesseMarche: 1.5
+  accelMarche: 10
+  zoneMorte: 0.15
+  rotationParCrans: 1
+  angleCran: 30
+  actionMarche: {fileID: 6972639530819350904, guid: c348712bda248c246b8c49b3db54643f, type: 3}
+  actionRotationCrans: {fileID: -8525429354371678379, guid: c348712bda248c246b8c49b3db54643f, type: 3}
+  clavierActif: 1
+  toucheBattement: 20
+  touchePlane: 53
+  decalageVertical: 0
+  bSurSol: 1
+  bPlane: 1
+  hauteurYeuxActuelle: 0
 --- !u!114 &283622283
 MonoBehaviour:
   m_ObjectHideFlags: 0
