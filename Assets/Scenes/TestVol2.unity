@@ -656,6 +656,7 @@ GameObject:
   - component: {fileID: 283622282}
   - component: {fileID: 283622283}
   - component: {fileID: 283622285}
+  - component: {fileID: 283622286}
   m_Layer: 0
   m_Name: XR Origin (VR)
   m_TagString: Untagged
@@ -875,6 +876,45 @@ MonoBehaviour:
   angleChuteDroite: 0
   vitesseChute: 0
   vitesseAvant: 0
+--- !u!114 &283622286
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 283622273}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c626fd2887a6c4044b4b6997ccaa2fa9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FlightFeedback
+  vitesseMin: 1
+  vitesseMax: 12
+  ventActif: 1
+  volumeMax: 0.5
+  coupureMin: 200
+  coupureMax: 1500
+  souffleBattement: 0.4
+  dureeSouffle: 0.5
+  vibrationsActives: 1
+  vibrationBattementMin: 0.2
+  vibrationBattementMax: 0.7
+  dureeVibrationBattement: 0.12
+  vitesseChutePique: 4
+  vibrationPiqueMax: 0.3
+  particulesActives: 1
+  materiauParticules: {fileID: 0}
+  emissionMax: 120
+  zoneEmission: {x: 8, y: 5, z: 8}
+  tailleParticule: 0.03
+  vignetteActive: 1
+  prefabVignette: {fileID: 0}
+  ouvertureMin: 0.6
+  poidsVirage: 0.6
+  lissageVignette: 3
+  oscillationActive: 0
+  amplitudeOscillation: 0.04
+  dureeOscillation: 0.4
 --- !u!1 &396655931
 GameObject:
   m_ObjectHideFlags: 0
@@ -2659,6 +2699,75 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1539172579}
   m_CullTransparentMesh: 1
+--- !u!1001 &1776660959
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1689558038395899221, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6598815579406187026, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6598815579406187027, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -225
+      objectReference: {fileID: 0}
+    - target: {fileID: 6598815579406187027, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 144.32347
+      objectReference: {fileID: 0}
+    - target: {fileID: 6598815579406187027, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 145.71747
+      objectReference: {fileID: 0}
+    - target: {fileID: 6598815579406187027, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6598815579406187027, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6598815579406187027, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6598815579406187027, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6598815579406187027, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6598815579406187027, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6598815579406187027, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6598815579406187037, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
+      propertyPath: m_Name
+      value: XR Device Simulator
+      objectReference: {fileID: 0}
+    - target: {fileID: 8477477680821523469, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
 --- !u!1 &1900614751
 GameObject:
   m_ObjectHideFlags: 0
@@ -3102,3 +3211,4 @@ SceneRoots:
   - {fileID: 2084914058}
   - {fileID: 1318719334}
   - {fileID: 283622278}
+  - {fileID: 1776660959}
