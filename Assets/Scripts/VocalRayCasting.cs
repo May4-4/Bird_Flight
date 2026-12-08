@@ -5,13 +5,20 @@ public class VocalRayCasting : MonoBehaviour
 {
     private KeywordRecognizer recognizer;
 
-    //TODO ça fonctionne mais il reste à vérifier que ça supprime bien le vers et pas juste son collider (j'ai une petite incertitude) 
+    //TODO ça fonctionne mais il reste à vérifier que ça supprime bien le vers et pas juste son collider (j'ai une petite incertitude)
 
-     public float distance = 5f; // je l'ai mis à 5 on verra si en jouant on le bouge (pour debug mets à 10 comme ça on touche direct le nid sans bouger)
-    public LayerMask layers = ~0;          // tous les layers par dÃ©faut
-    public LineRenderer line;              // pour voir le rayon dans le casque
+    public float distance = 5f; // je l'ai mis à 5 on verra si en jouant on le bouge (pour debug mets à 10 comme ça on touche direct le nid sans bouger)
+    public LayerMask layers = ~0;          // tous les layers par défaut
+    public LineRenderer line;              // pour voir le rayon dans le casque (créé automatiquement si vide)
+
+    [Header("Indicateur de zone (LineRenderer)")]
+    public Color couleurHorsZone = new Color(1f, 1f, 1f, 0.15f);   // rien à portée : rayon discret
+    public Color couleurDansZone = new Color(0.2f, 1f, 0.3f, 0.9f); // ver / oisillon à portée : dites "Hi"
+    public Color couleurActif = new Color(1f, 0.85f, 0.1f, 1f);     // "Hi" entendu : rayon actif
+    public float largeurRayon = 0.01f;
+    public bool afficherHorsZone = true;  // false = le rayon n'apparaît que quand une cible est à portée
+
     private GameManager GM;
-
 
     public float timeRemaining = 0f; //je le mets en public comme ça on peut debug ;)
 
@@ -22,70 +29,71 @@ public class VocalRayCasting : MonoBehaviour
     {
         GM = FindAnyObjectByType<GameManager>();
         if (GM == null) Debug.LogError("GameManager absent de la scène");
+        PreparerLigne();
         recognizer = new KeywordRecognizer(mots, ConfidenceLevel.Medium);
         recognizer.OnPhraseRecognized += OnPhrase;
         recognizer.Start();
     }
 
     void Update()
-        {   if (timeRemaining > 0)
+    {
+        if (timeRemaining > 0)
         {
-            timeRemaining -= Time.deltaTime; }
+            timeRemaining -= Time.deltaTime;
+        }
         else
         {
             timeRemaining = 0;
+            hiDetected = false; // la fenêtre de 30 s est écoulée
         }
-            if (hiDetected){
-            Vector3 origin = transform.position;
-            Vector3 dir = transform.forward;
 
-            if (Physics.Raycast(origin, dir, out RaycastHit hit, distance, layers))
+        Vector3 origin = transform.position;
+        Vector3 dir = transform.forward;
+
+        // Le rayon est lancé en permanence pour savoir si une cible est à portée,
+        // mais il n'agit (ver mangé / oisillon nourri) que si "Hi" a été entendu.
+        bool toucheQuelqueChose = Physics.Raycast(origin, dir, out RaycastHit hit, distance, layers);
+        bool cibleValide = toucheQuelqueChose &&
+            (hit.collider.CompareTag("Worm") || hit.collider.CompareTag("BabyBird"));
+
+        Vector3 fin = toucheQuelqueChose ? hit.point : origin + dir * distance;
+        DrawLine(origin, fin);
+
+        if (hiDetected) SetCouleur(couleurActif);
+        else if (cibleValide) SetCouleur(couleurDansZone);
+        else SetCouleur(couleurHorsZone);
+
+        if (line != null) line.enabled = hiDetected || cibleValide || afficherHorsZone;
+
+        if (hiDetected && cibleValide)
+        {
+            if (hit.collider.CompareTag("Worm"))
             {
-                if (hit.collider.CompareTag("Worm"))
-                {
-                    // Ce qui se passe quand le rayon touche le ver
-                    
-                    WormCollect(hit.collider.gameObject);
-                    Debug.Log($"touche un ver");
-                }
-                if (hit.collider.CompareTag("BabyBird"))
-                {
-                    // Ce qui se passe quand le rayon touche le oisillon
-                    Debug.Log($"touche un oisillon");
-                    BabyBirdGiver(hit.collider);
-                    
-                }
-                DrawLine(origin, hit.point);
+                Debug.Log("touche un ver");
+                WormCollect(hit.collider.gameObject);
             }
             else
             {
-                DrawLine(origin, origin + dir * distance);
+                Debug.Log("touche un oisillon");
+                BabyBirdGiver(hit.collider);
             }
+        }
 
-            Debug.DrawRay(origin, dir * distance, Color.red); // visible dans la vue Scene
-                
-                
-                
-              
-
-        }}
-        
+        Debug.DrawRay(origin, dir * distance, Color.red); // visible dans la vue Scene
+    }
 
     void OnPhrase(PhraseRecognizedEventArgs args)
     {
         Debug.Log($"Commande : {args.text} (confiance : {args.confidence})");
         switch (args.text)
         {
-            
-            case "Hi": Debug.Log("le on Hi est est détecté");
-            hiDetected = true;
-            timeRemaining = 30f;
-            break;
-            
+            case "Hi":
+                Debug.Log("le on Hi est est détecté");
+                hiDetected = true;
+                timeRemaining = 30f;
+                break;
+        }
     }
-    }
-
-    
 
     void OnDestroy()
     {
@@ -96,37 +104,70 @@ public class VocalRayCasting : MonoBehaviour
             recognizer.Dispose();
         }
     }
-    
 
+    // Crée / configure le LineRenderer (doc Unity : positionCount à fixer explicitement,
+    // useWorldSpace pour passer des positions monde, et un matériau qui affiche les couleurs de sommet).
+    void PreparerLigne()
+    {
+        if (line == null)
+        {
+            GameObject go = new GameObject("RayonVocal");
+            go.transform.SetParent(transform, false);
+            line = go.AddComponent<LineRenderer>();
+        }
 
-        void DrawLine(Vector3 a, Vector3 b)
+        line.positionCount = 2;
+        line.useWorldSpace = true;
+        line.startWidth = largeurRayon;
+        line.endWidth = largeurRayon * 0.5f;
+        line.numCapVertices = 4;
+        line.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
+        line.receiveShadows = false;
+
+        if (line.sharedMaterial == null)
+        {
+            // Sprites/Default : transparent, respecte les couleurs de sommet (exemple de la doc Unity)
+            Shader s = Shader.Find("Sprites/Default");
+            if (s == null) s = Shader.Find("Universal Render Pipeline/Particles/Unlit");
+            line.material = new Material(s);
+        }
+    }
+
+    void SetCouleur(Color c)
     {
         if (line == null) return;
-        line.SetPosition(0, a);
+        line.startColor = c;
+        Color finTransparente = c;
+        finTransparente.a *= 0.4f;
+        line.endColor = finTransparente;
+    }
+
+    void DrawLine(Vector3 a, Vector3 b)
+    {
+        if (line == null) return;
+        // légèrement sous l'œil pour que le rayon soit visible dans le casque
+        line.SetPosition(0, a + Vector3.down * 0.05f);
         line.SetPosition(1, b);
     }
 
-    private void WormCollect(GameObject ver)   
+    private void WormCollect(GameObject ver)
     {
-            GM.scoreModify(1);
-            Destroy(ver);
-            hiDetected = false;
-        }
-    
+        GM.scoreModify(1);
+        Destroy(ver);
+        hiDetected = false;
+    }
 
     private void BabyBirdGiver(Collider other)
-    
-    {   if (GM.getScore()>0){
-
-            
-            if (other.GetComponent<AnimateBabyBirds>().wantFood){
-            GM.feedBabyBirds(1);
-            other.GetComponent<AnimateBabyBirds>().wantFood = false;
+    {
+        if (GM.getScore() > 0)
+        {
+            AnimateBabyBirds bebe = other.GetComponent<AnimateBabyBirds>();
+            if (bebe != null && bebe.wantFood)
+            {
+                GM.feedBabyBirds(1);
+                bebe.wantFood = false;
             }
-            
-        
-       
-    }
-    hiDetected = false;
+        }
+        hiDetected = false;
     }
 }
