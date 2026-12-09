@@ -1,0 +1,139 @@
+﻿type;t;test;valeur;seuil;nb;echecs;taux;tolerance;verdict;detail
+ECHEC;0.6987;dt_frame;0.0231;0.0222;;;;;;
+ECHEC;0.7211;dt_frame;0.0223;0.0222;;;;;;
+ECHEC;0.8434;dt_frame;0.0344;0.0222;;;;;;
+ECHEC;0.8768;dt_frame;0.023;0.0222;;;;;;
+ECHEC;0.9537;dt_frame;0.0226;0.0222;;;;;;
+ECHEC;0.9874;dt_frame;0.0337;0.0222;;;;;;
+ECHEC;1.0763;dt_frame;0.0226;0.0222;;;;;;
+ECHEC;1.1676;dt_frame;0.0236;0.0222;;;;;;
+ECHEC;1.2205;dt_frame;0.0225;0.0222;;;;;;
+ECHEC;1.2768;dt_frame;0.023;0.0222;;;;;;
+ECHEC;1.3665;dt_frame;0.0236;0.0222;;;;;;
+ECHEC;1.5316;dt_frame;0.0223;0.0222;;;;;;
+ECHEC;1.5878;dt_frame;0.0225;0.0222;;;;;;
+ECHEC;1.732;dt_frame;0.0225;0.0222;;;;;;
+ECHEC;1.7983;dt_frame;0.0223;0.0222;;;;;;
+ECHEC;1.8323;dt_frame;0.0228;0.0222;;;;;;
+ECHEC;2.5847;dt_frame;0.0304;0.0222;;;;;;
+ECHEC;2.6281;dt_frame;0.0434;0.0222;;;;;;
+ECHEC;2.6731;dt_frame;0.045;0.0222;;;;;;
+ECHEC;2.7167;dt_frame;0.0436;0.0222;;;;;;
+ECHEC;2.7629;dt_frame;0.0462;0.0222;;;;;;
+ECHEC;2.8066;dt_frame;0.0437;0.0222;;;;;;
+ECHEC;2.8528;dt_frame;0.0462;0.0222;;;;;;
+ECHEC;2.8945;dt_frame;0.0417;0.0222;;;;;;
+ECHEC;2.9409;dt_frame;0.0464;0.0222;;;;;;
+ECHEC;2.9846;dt_frame;0.0437;0.0222;;;;;;
+ECHEC;3.0287;dt_frame;0.0441;0.0222;;;;;;
+ECHEC;3.0725;dt_frame;0.0437;0.0222;;;;;;
+ECHEC;3.1169;dt_frame;0.0444;0.0222;;;;;;
+ECHEC;3.1627;dt_frame;0.0458;0.0222;;;;;;
+ECHEC;4.5132;battement_accepte;0.0423;0.3;;;;;;
+ECHEC;4.5132;battement_vertical;0.2508;0.7;;;;;;
+ECHEC;5.0014;battement_accepte;0.0029;0.3;;;;;;
+ECHEC;5.0014;battement_vertical;0.2543;0.7;;;;;;
+ECHEC;16.6688;battement_accepte;-0.006;0.3;;;;;;
+ECHEC;16.6688;battement_vertical;0.6338;0.7;;;;;;
+ECHEC;16.6688;battement_symetrique;1.7026;0.4;;;;;;
+ECHEC;19.056;battement_accepte;0;0.3;;;;;;
+ECHEC;19.056;battement_vertical;0.0046;0.7;;;;;;
+ECHEC;19.056;battement_symetrique;1.0027;0.4;;;;;;
+ECHEC;19.9008;battement_accepte;-0.0029;0.3;;;;;;
+ECHEC;19.9008;battement_vertical;0.4809;0.7;;;;;;
+ECHEC;19.9008;battement_symetrique;1.5533;0.4;;;;;;
+ECHEC;20.3888;battement_accepte;0.0029;0.3;;;;;;
+ECHEC;20.3888;battement_vertical;0.4804;0.7;;;;;;
+ECHEC;20.3888;battement_symetrique;0.4629;0.4;;;;;;
+ECHEC;20.7569;battement_accepte;-0.0005;0.3;;;;;;
+ECHEC;20.7569;battement_vertical;0.0683;0.7;;;;;;
+ECHEC;20.7569;battement_symetrique;1.0828;0.4;;;;;;
+ECHEC;21.6453;battement_accepte;-0.0035;0.3;;;;;;
+ECHEC;21.6453;battement_vertical;0.4913;0.7;;;;;;
+ECHEC;21.6453;battement_symetrique;1.5766;0.4;;;;;;
+ECHEC;23.3566;battement_accepte;0.006;0.3;;;;;;
+ECHEC;23.3566;battement_vertical;0.3321;0.7;;;;;;
+ECHEC;23.3785;battement_accepte;0.0008;0.3;;;;;;
+ECHEC;23.3785;battement_vertical;0.0975;0.7;;;;;;
+ECHEC;23.3785;battement_symetrique;0.5408;0.4;;;;;;
+ECHEC;23.8231;battement_accepte;0.0019;0.3;;;;;;
+ECHEC;24.0777;battement_accepte;0.0965;0.3;;;;;;
+ECHEC;24.1111;battement_accepte;0.0011;0.3;;;;;;
+ECHEC;24.1111;battement_vertical;0.6436;0.7;;;;;;
+ECHEC;24.1111;battement_symetrique;0.6178;0.4;;;;;;
+ECHEC;34.2979;battement_accepte;0.1542;0.3;;;;;;
+ECHEC;35.0323;battement_accepte;0.0048;0.3;;;;;;
+ECHEC;35.0323;battement_vertical;0.2058;0.7;;;;;;
+ECHEC;35.0323;battement_symetrique;0.8034;0.4;;;;;;
+ECHEC;35.8987;battement_accepte;0;0.3;;;;;;
+ECHEC;35.8987;battement_vertical;0.0089;0.7;;;;;;
+ECHEC;35.8987;battement_symetrique;1.008;0.4;;;;;;
+ECHEC;36.3203;battement_accepte;0.0021;0.3;;;;;;
+ECHEC;36.3203;battement_vertical;0.6456;0.7;;;;;;
+ECHEC;36.4747;battement_accepte;0.0438;0.3;;;;;;
+ECHEC;39.3993;battement_accepte;0.0022;0.3;;;;;;
+ECHEC;39.3993;battement_vertical;0.4889;0.7;;;;;;
+ECHEC;39.6984;battement_accepte;0.0231;0.3;;;;;;
+ECHEC;39.6984;battement_vertical;0.4673;0.7;;;;;;
+ECHEC;39.6984;battement_symetrique;0.4663;0.4;;;;;;
+ECHEC;39.7324;battement_accepte;0.006;0.3;;;;;;
+ECHEC;39.7324;battement_vertical;0.2485;0.7;;;;;;
+ECHEC;39.7324;battement_symetrique;0.7108;0.4;;;;;;
+ECHEC;40.5412;battement_accepte;-0.001;0.3;;;;;;
+ECHEC;40.5412;battement_vertical;0.0784;0.7;;;;;;
+ECHEC;40.5412;battement_symetrique;1.1308;0.4;;;;;;
+ECHEC;40.5857;battement_accepte;0.0007;0.3;;;;;;
+ECHEC;40.5857;battement_vertical;0.0464;0.7;;;;;;
+ECHEC;40.5857;battement_symetrique;0.9628;0.4;;;;;;
+ECHEC;41.0653;battement_accepte;0.0009;0.3;;;;;;
+ECHEC;41.0653;battement_vertical;0.1113;0.7;;;;;;
+ECHEC;41.0653;battement_symetrique;0.8386;0.4;;;;;;
+ECHEC;49.4175;battement_accepte;0.0008;0.3;;;;;;
+ECHEC;49.4175;battement_vertical;0.1191;0.7;;;;;;
+ECHEC;49.4175;battement_symetrique;0.8781;0.4;;;;;;
+ECHEC;49.84;battement_accepte;0.002;0.3;;;;;;
+ECHEC;49.84;battement_vertical;0.6936;0.7;;;;;;
+ECHEC;49.84;battement_symetrique;0.5712;0.4;;;;;;
+ECHEC;53.0719;battement_accepte;-0.0005;0.3;;;;;;
+ECHEC;53.0719;battement_vertical;0.1409;0.7;;;;;;
+ECHEC;53.0719;battement_symetrique;1.171;0.4;;;;;;
+ECHEC;54.0162;battement_accepte;0.0013;0.3;;;;;;
+ECHEC;54.0162;battement_vertical;0.1552;0.7;;;;;;
+ECHEC;54.0162;battement_symetrique;0.7668;0.4;;;;;;
+ECHEC;54.3391;battement_accepte;-0.0039;0.3;;;;;;
+ECHEC;54.3391;battement_vertical;0.2886;0.7;;;;;;
+ECHEC;54.3391;battement_symetrique;1.2116;0.4;;;;;;
+ECHEC;55.1379;battement_accepte;0.0176;0.3;;;;;;
+ECHEC;55.1379;battement_vertical;0.3297;0.7;;;;;;
+ECHEC;55.1379;battement_symetrique;0.6855;0.4;;;;;;
+ECHEC;55.1727;battement_vertical;0.2416;0.7;;;;;;
+ECHEC;55.1727;battement_symetrique;0.8486;0.4;;;;;;
+ECHEC;61.8037;battement_vertical;0.6973;0.7;;;;;;
+ECHEC;61.8037;battement_symetrique;1.7298;0.4;;;;;;
+ECHEC;61.8262;battement_vertical;0.378;0.7;;;;;;
+ECHEC;61.8262;battement_symetrique;1.8428;0.4;;;;;;
+ECHEC;62.5715;battement_vertical;0.3537;0.7;;;;;;
+ECHEC;62.5715;battement_symetrique;1.9915;0.4;;;;;;
+ECHEC;62.5939;battement_symetrique;1.3035;0.4;;;;;;
+ECHEC;63.137;battement_symetrique;0.9543;0.4;;;;;;
+ECHEC;63.4158;battement_symetrique;1.9808;0.4;;;;;;
+ECHEC;63.7823;battement_symetrique;3.7985;0.4;;;;;;
+ECHEC;63.8153;battement_symetrique;0.7196;0.4;;;;;;
+ECHEC;149.053;tracking_tete;0;1;;;;;;
+ECHEC;149.053;tracking_mainG;0;1;;;;;;
+ECHEC;149.053;tracking_mainD;0;1;;;;;;
+ECHEC;149.053;saut_tracking;1.1895;0.25;;;;;;
+BILAN;149.053;tracking_tete;;;13051;1;0.0001;0.01;OK;casque suivi par le tracking
+BILAN;149.053;tracking_mainG;;;13051;1;0.0001;0.01;OK;manette gauche suivie
+BILAN;149.053;tracking_mainD;;;13051;1;0.0001;0.01;OK;manette droite suivie
+BILAN;149.053;saut_tracking;;;13051;1;0.0001;0.005;OK;aucune main/tête ne saute de plus de sautTrackingMax en une frame
+BILAN;149.053;dt_frame;;;13051;90;0.0069;0.05;OK;durée de frame <= dtMax (pas de saccade)
+BILAN;149.053;valeurs_finies;;;13051;0;0;0;OK;positions et vitesses sans NaN/Infini
+BILAN;149.053;yeux_au_dessus_sol;;;13051;0;0;0;OK;les yeux restent au-dessus du sol (+ marge)
+BILAN;149.053;vitesse_montee_max;;;2145;0;0;0;OK;vy <= vitesseMonteeMax (si activée)
+BILAN;149.053;vitesse_horizontale_max;;;13051;0;0;0;OK;vitesse horizontale <= maxAvantVitesse
+BILAN;149.053;battement_force_coherente;;;143;0;0;0;OK;force recalculée depuis les vecteurs = force du contrôleur
+BILAN;149.053;battement_reponse;;;58;0;0;0.1;OK;en vol, un battement accepté augmente vy d'au moins reponseVyMin
+BILAN;149.053;battement_accepte;;;143;79;0.5524;0.3;A_REVOIR;le battement dépasse minBattementDetecteRation
+BILAN;149.053;battement_vertical;;;143;66;0.4615;0.3;A_REVOIR;le geste est surtout vertical (part >= partVerticaleMin)
+BILAN;149.053;battement_symetrique;;;143;61;0.4266;0.3;A_REVOIR;amplitudes G/D proches (asymétrie <= asymetrieMax)
