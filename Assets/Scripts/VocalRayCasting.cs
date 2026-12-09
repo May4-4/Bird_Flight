@@ -18,10 +18,15 @@ public class VocalRayCasting : MonoBehaviour
     public float largeurRayon = 0.01f;
     public bool afficherHorsZone = true;  // false = le rayon n'apparaît que quand une cible est à portée
 
+    public int minSickTime;
+    public float maxSickTime;
+
     private GameManager GM;
 
     public float timeRemaining = 0f; //je le mets en public comme ça on peut debug ;)
 
+    public float timeRemainingSickness = 0f;
+    public bool playerSick = false;
     private string[] mots = { "Hi" };
     private bool hiDetected = false;
 
@@ -45,6 +50,14 @@ public class VocalRayCasting : MonoBehaviour
         {
             timeRemaining = 0;
             hiDetected = false; // la fenêtre de 30 s est écoulée
+        }
+
+        if(timeRemainingSickness>0)
+        {timeRemainingSickness -= Time.deltaTime;}
+        else
+        {
+            timeRemaining = 0;
+            playerSick = false;
         }
 
         Vector3 origin = transform.position;
@@ -157,13 +170,20 @@ public class VocalRayCasting : MonoBehaviour
 
     private void WormCollect(GameObject ver)
     {
-        GM.scoreModify(1);
+        if (ver.GetComponent<wormPropriety>().isSick == true)
+        {Debug.Log($"le ver est malade!!");
+        timeRemainingSickness = Random.Range(minSickTime, maxSickTime);
+     
+       }
+        else{GM.scoreModify(1);}
+        
         Destroy(ver);
         hiDetected = false;
     }
 
 private void SuperWormCollect(GameObject ver)
     {
+        
         GM.scoreModify(3);
         Destroy(ver);
         hiDetected = false;

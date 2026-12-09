@@ -1,13 +1,18 @@
+using Unity.Mathematics;
 using UnityEngine;
+using Random = UnityEngine.Random;
 
 public class WormGenerator : MonoBehaviour
 {
     public GameObject worm;
+
+    public float sickChance; //proba en
     private Bounds groundBounds;
     private Bounds wormBounds;
     public int maxWorm = 10;
     private float wormOffsetX, wormOffsetZ;
 
+    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -31,7 +36,13 @@ public class WormGenerator : MonoBehaviour
 
     void createWorm()
     {
-        Instantiate(worm, new Vector3(Random.Range(groundBounds.min.x+wormOffsetX, groundBounds.max.x-wormOffsetX), 0.5f, Random.Range(groundBounds.min.z+wormOffsetZ, groundBounds.max.z-wormOffsetZ)), transform.rotation);
+        float rand = Random.Range(0f, 100f);
+         worm = Instantiate(worm, new Vector3(Random.Range(groundBounds.min.x+wormOffsetX, groundBounds.max.x-wormOffsetX), 0.5f, Random.Range(groundBounds.min.z+wormOffsetZ, groundBounds.max.z-wormOffsetZ)), transform.rotation);
+
+        if (rand < sickChance) 
+        {  worm.GetComponent<wormPropriety>().isSick = true;
+        }
+       
         
     }
 

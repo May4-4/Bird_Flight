@@ -6,6 +6,9 @@ using UnityEngine.AI;
 /// La tête mène et laisse une trace au sol ; chaque partie du corps est posée sur cette trace.
 /// Mouvement péristaltique : Extension (queue ancrée, la tête avance)
 /// puis Regroupement (tête ancrée, la queue rattrape).
+/// 
+/// 
+/// ce script a été en partie rédigé par l'IA générative claude pour que l'annimation soit + fluide
 [RequireComponent(typeof(NavMeshAgent))]
 public class SuperWormMove : MonoBehaviour
 {
