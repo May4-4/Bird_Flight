@@ -668,6 +668,8 @@ GameObject:
   - component: {fileID: 283622286}
   - component: {fileID: 283622287}
   - component: {fileID: 1797000001}
+  - component: {fileID: 1797000002}
+  - component: {fileID: 1797000003}
   m_Layer: 0
   m_Name: XR Origin (VR)
   m_TagString: Untagged
@@ -802,60 +804,22 @@ MonoBehaviour:
   minConsiderationDescente: 0.2
   minBattementDetecteRation: 0.3
   maxBattementDetecteRation: 0.8
-  delaiMinBattements: 0.12
-  poidsAmplitude: 0.6
-  poidsVitesse: 0.4
-  poidsArc: 0
-  vitesseBattementMax: 2.5
-  reculMinRatio: 0.05
-  reculMaxRatio: 0.35
-  pousseeDuree: 0.3
+  pousseeDuree: 0.4
   maxPoussee: 5
   SupEnvolForce: 20
-  volHautForce: 20
-  volAvantForce: 20
+  volHautForce: 12
+  volAvantForce: 5
   maxAvantVitesse: 12
-  gravite: 6
+  pousseeLineaire: 1
+  vitesseMonteeMax: 3
+  gravite: 2
   vitesseChuteMax: 8
   freinageAvant: 0.15
-  vitesseChutePlane: 0.8
-  vitessePlane: 6
-  accelPlane: 2
+  vitesseChutePlane: 1.6
+  vitessePlane: 4
+  accelPlane: 3
   ecartMainsTMin: 1
   mainsSousTeteMax: 0.5
-  modeMontee: 2
-  vitesseMonteeMax: 5
-  phasesSeparees: 1
-  dureeModeDecollage: 1.5
-  modeEnVol: 1
-  portanceBattementAvancer: 0.5
-  portanceVitesse: 0.6
-  vitessePortancePleine: 8
-  chuteMaxEnVitesse: 1.5
-  sautDecollage: 1
-  vitesseSautMin: 2
-  vitesseSautMax: 4
-  angleDecollage: 45
-  graceDecollage: 0.3
-  graviteMontee: 3
-  angleVol: 25
-  dureePhaseDecollage: 1.5
-  gainEffortParBattement: 0.5
-  decroissanceEffort: 1
-  seuilEffort: 0.05
-  vitesseReferencePente: 3
-  descenteEffortFaible: 1
-  accelVerticale: 6
-  signalMontee: 2
-  zoneMorteRegard: 10
-  regardPourVertical: 45
-  angleDescenteMax: 45
-  vitesseVolMax: 10
-  efficaciteVerticale: 0.6
-  accelHorizontale: 4
-  angleGesteAPlat: 20
-  angleGesteVertical: 70
-  lissageAngleBattement: 0.6
   maxDegreeTourner: 40
   minConsiderationTourne: 0.15
   maxConsiderationTourne: 0.8
@@ -871,29 +835,10 @@ MonoBehaviour:
   clavierActif: 1
   toucheBattement: 20
   touchePlane: 53
-  toucheBattementSimule: 21
-  toucheBattementAvancer: 24
-  toucheRythmeSimule: 16
-  angleSimuleMonter: 90
-  angleSimuleAvancer: 15
-  forceSimulee: 1
-  dureeDescenteSimulee: 0.25
-  periodeRythmeSimule: 1
   decalageVertical: 0
   bSurSol: 1
   bPlane: 1
   hauteurYeuxActuelle: 0
-  effortMontee: 0
-  vitesseVerticaleCible: 0
-  tempsEnVol: 0
-  modeActuel: 0
-  forceDernierBattement: 0
-  angleMonteeVise: 0
-  angleGesteDernierBattement: 0
-  intensiteAmplitude: 0
-  intensiteVitesse: 0
-  qualiteArc: 0
-  rythmeSimuleActif: 0
 --- !u!114 &283622283
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1019,35 +964,6 @@ MonoBehaviour:
   maxDegreeTourner: 40
   minConsiderationTourne: 0.15
   maxConsiderationTourne: 0.8
---- !u!114 &1797000001
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 283622273}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 37f9794fb2a352c468349ed5b49fe1ac, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ToucanAvatar
-  prefabToucan: {fileID: 1782032934133512, guid: 34213037c20ca11429ac8a07b22026ab, type: 3}
-  tete: {fileID: 122168053}
-  echelle: 1.75
-  oeilParRapportTete: {x: 0, y: 0.14, z: 0.04}
-  nomOsTete: Head3212
-  releverBec: 14
-  stabiliserTete: 1
-  stabiliserTetePendantBecquee: 0.4
-  etatRepos: idle
-  etatMarche: walk
-  etatVolBattu: fly
-  etatVolPlane: fly idle
-  etatBecquee: bite
-  vitesseMarcheMin: 0.3
-  dureeVolBattu: 1.2
-  fondu: 0.15
-  etatActuel: 
 --- !u!1 &396655931
 GameObject:
   m_ObjectHideFlags: 0
@@ -1914,7 +1830,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WormGenerator
   worm: {fileID: 6355261311157932504, guid: 11dda8a10fdb4881cad9ec20d5618ba6, type: 3}
-  maxWorm: 60
+  maxWorm: 20
+  centre: {fileID: 793215976}
+  rayonMin: 15
+  rayonMax: 35
 --- !u!114 &1028943995
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2832,6 +2751,153 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1539172579}
   m_CullTransparentMesh: 1
+--- !u!114 &1797000001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 283622273}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37f9794fb2a352c468349ed5b49fe1ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ToucanAvatar
+  prefabToucan: {fileID: 1782032934133512, guid: 34213037c20ca11429ac8a07b22026ab, type: 3}
+  tete: {fileID: 122168053}
+  echelle: 1.75
+  oeilParRapportTete: {x: 0, y: 0.14, z: 0.04}
+  nomOsTete: Head3212
+  releverBec: 14
+  stabiliserTete: 1
+  stabiliserTetePendantBecquee: 0.4
+  etatRepos: idle
+  etatMarche: walk
+  etatVolBattu: fly
+  etatVolPlane: fly idle
+  etatBecquee: bite
+  vitesseMarcheMin: 0.3
+  dureeVolBattu: 1.2
+  fondu: 0.15
+  etatActuel: 
+--- !u!114 &1797000002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 283622273}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d98d92b31ce29942aa262ac3e7a58bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::XRBirdControllerV4
+  teteControl: {fileID: 122168053}
+  aileGaucheControl: {fileID: 726271876}
+  aileDroiteControl: {fileID: 1180111188}
+  objetCameraOffset: {fileID: 2037080331}
+  corpsVisuel: {fileID: 0}
+  hauteurYeuxOiseau: 0.5
+  rayonCorps: 0.2
+  margeYeuxSol: 0.15
+  distanceDetectionSol: 0.1
+  normaleSolMinY: 0.6
+  masqueSol:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  vitesseDescenteMin: 0.25
+  amplitudeMinRatio: 0.25
+  amplitudeMaxRatio: 0.9
+  vitesseBattementMax: 2.5
+  cooldownBattement: 0.12
+  reculMinRatio: 0.05
+  reculMaxRatio: 0.35
+  poidsAmplitude: 0.6
+  poidsVitesse: 0.25
+  poidsArc: 0.15
+  mainsBassesSousTete: 0.5
+  mainsHautesSousTete: 0.1
+  vitesseSautMin: 2.2
+  vitesseSautMax: 5
+  angleDecollageMin: 35
+  angleDecollageMax: 65
+  graceDecollage: 0.3
+  vitesseAvantBattementMin: 5.5
+  vitesseAvantBattementMax: 9
+  accelAvantBattement: 4
+  vitesseMonteeMax: 5
+  angleVolMin: 15
+  angleVolMax: 40
+  gainEffortParBattement: 0.5
+  decroissanceEffort: 1
+  seuilEffort: 0.05
+  descenteEffortFaible: 0.8
+  accelVerticale: 6
+  gravitePersonnalisee: 5
+  vitesseChuteMax: 7
+  freinageAvant: 0.12
+  vitesseHorizontaleMax: 12
+  vitesseChutePlane: 0.7
+  vitessePlane: 6
+  accelPlane: 2
+  ecartMainsTMin: 1
+  mainsSousTeteMax: 0.5
+  differenceHauteurMainsMax: 0.25
+  vitesseMainsPlaneMax: 0.25
+  vitesseVirageMax: 40
+  seuilVirage: 0.15
+  virageMaxRatio: 0.8
+  lissageVirage: 4
+  cabrageVisuelMax: 55
+  vitesseCabrageVisuel: 5
+  rebondVisuelMax: 0.08
+  vitesseRetourRebond: 4
+  mainMarche: 4
+  marcheExigeClic: 0
+  vitesseMarche: 1.5
+  accelMarche: 10
+  zoneMorte: 0.15
+  rotationParCrans: 1
+  angleCran: 30
+  actionMarche: {fileID: 6972639530819350904, guid: c348712bda248c246b8c49b3db54643f, type: 3}
+  actionRotationCrans: {fileID: -8525429354371678379, guid: c348712bda248c246b8c49b3db54643f, type: 3}
+  clavierActif: 1
+  toucheBattement: 20
+  touchePlane: 53
+  supprimerRebondCollisions: 1
+  decalageVertical: 0
+  surSol: 0
+  plane: 0
+  calibre: 0
+  effortMontee: 0
+  intensiteDernierBattement: 0
+  intentionMonteeDernierBattement: 0
+  qualiteArcDernierBattement: 0
+  vitesseVerticaleCible: 0
+  virageLisse: 0
+  vitesseMoyenneMains: 0
+--- !u!114 &1797000003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 283622273}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 357378753573b3c488c09b98ef76bf17, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FlightLogger
+  actif: 1
+  nid: {fileID: 655288813}
+  dossier: 
+  echecsDetaillesParTest: 30
+  dtMax: 0.022222223
+  sautTrackingMax: 0.25
+  partVerticaleMin: 0.7
+  asymetrieMax: 0.4
+  reponseVyMin: 0.3
+  dureeReponse: 0.6
 --- !u!1 &1900614751
 GameObject:
   m_ObjectHideFlags: 0
