@@ -5,9 +5,9 @@ public class VocalRayCasting : MonoBehaviour
 {
     private KeywordRecognizer recognizer;
 
-    //TODO ça fonctionne mais il reste à vérifier que ça supprime bien le vers et pas juste son collider (j'ai une petite incertitude)
 
-    public float distance = 5f; // je l'ai mis à 5 on verra si en jouant on le bouge (pour debug mets à 10 comme ça on touche direct le nid sans bouger)
+
+    public float distance = 15f;
     public LayerMask layers = ~0;          // tous les layers par défaut
     public LineRenderer line;              // pour voir le rayon dans le casque (créé automatiquement si vide)
 
@@ -71,6 +71,11 @@ public class VocalRayCasting : MonoBehaviour
             {
                 Debug.Log("touche un ver");
                 WormCollect(hit.collider.gameObject);
+            }
+            else if (hit.collider.CompareTag("SuperWorm"))
+            {
+                Debug.Log("touche le Super Ver!!!!!!!!!!");
+                SuperWormCollect(hit.collider.gameObject);
             }
             else
             {
@@ -155,6 +160,15 @@ public class VocalRayCasting : MonoBehaviour
         GM.scoreModify(1);
         Destroy(ver);
         hiDetected = false;
+    }
+
+private void SuperWormCollect(GameObject ver)
+    {
+        GM.scoreModify(3);
+        Destroy(ver);
+        hiDetected = false;
+        
+
     }
 
     private void BabyBirdGiver(Collider other)
