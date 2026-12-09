@@ -50,12 +50,12 @@ public class XRBirdControllerV2 : MonoBehaviour
     public float pousseeDuree = 0.3f;    // durée de la poussée pour un battement de 1 (s)
     public float maxPoussee = 5f;
     public float SupEnvolForce = 30f;    // vers le haut, au sol
-    public float volHautForce = 20f;     // vers le haut, en vol
+    public float volHautForce = 30f;     // vers le haut, en vol
     public float volAvantForce = 10f;    // vers l'avant (direction du regard)
     public float maxAvantVitesse = 12f;  // vitesse horizontale max
 
     [Header("Chute libre (trajectoire en cloche)")]
-    public float gravite = 6f;           // m/s² vers le bas quand on ne plane pas
+    public float gravite = 3f;           // m/s² vers le bas quand on ne plane pas
     public float vitesseChuteMax = 8f;   // m/s : vitesse de chute limite
     public float freinageAvant = 0.15f;  // 1/s : perte de vitesse avant (faible = on garde l'élan)
 

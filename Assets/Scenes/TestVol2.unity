@@ -464,16 +464,12 @@ MonoBehaviour:
   layers:
     serializedVersion: 2
     m_Bits: 4294967295
-  couleurPoint: {r: 1, g: 1, b: 1, a: 0.21960784}
+  line: {fileID: 0}
+  couleurHorsZone: {r: 1, g: 1, b: 1, a: 0.15}
   couleurDansZone: {r: 0.2, g: 1, b: 0.3, a: 0.9}
   couleurActif: {r: 1, g: 0.85, b: 0.1, a: 1}
-  tailleCroix: 0.06
-  epaisseurCroix: 0.2
-  taillePoint: 0.0008
-  dureeConfirmation: 0.5
-  inclinaisonVersLeBas: 15
-  angleTolerance: 12
-  materiauViseur: {fileID: 0}
+  largeurRayon: 0.01
+  afficherHorsZone: 1
   timeRemaining: 0
 --- !u!1 &192148318
 GameObject:
@@ -948,10 +944,10 @@ MonoBehaviour:
   pousseeDuree: 0.3
   maxPoussee: 5
   SupEnvolForce: 30
-  volHautForce: 20
+  volHautForce: 30
   volAvantForce: 5
   maxAvantVitesse: 12
-  ratioMaxReductionDescente: 0.85
+  ratioMaxReductionDescente: 0.79
   vitesseAtteinteMaxReduction: 4
   vitesseDescente: 1.5
   descenteAccel: 3
