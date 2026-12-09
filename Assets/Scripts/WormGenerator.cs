@@ -1,8 +1,12 @@
+using Unity.Mathematics;
 using UnityEngine;
+using Random = UnityEngine.Random;
 
 public class WormGenerator : MonoBehaviour
 {
     public GameObject worm;
+
+    public float sickChance; //proba en
     private Bounds groundBounds;
     private Bounds wormBounds;
     public int maxWorm = 10;

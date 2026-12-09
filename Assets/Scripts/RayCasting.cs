@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class RayCasting : MonoBehaviour
@@ -6,6 +7,11 @@ public class RayCasting : MonoBehaviour
     public LayerMask layers = ~0;          // tous les layers par dÃ©faut
     public LineRenderer line;              // pour voir le rayon dans le casque
     private GameManager GM;
+
+    public float timeRemainingSickness = 0f;
+    public bool playerSick = false;
+
+    
     void Start()
     {
         GM = FindAnyObjectByType<GameManager>();
@@ -50,8 +56,12 @@ public class RayCasting : MonoBehaviour
     }
 
     private void WormCollect(Collider ver)   
-    {
-            GM.scoreModify(1);
+    {      if (ver.GetComponent<wormPropriety>().isSick)
+        {
+            playerSick = true;
+        }
+            else{GM.scoreModify(1);}
+            
             Destroy(ver);
         }
     

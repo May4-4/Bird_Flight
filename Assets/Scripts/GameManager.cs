@@ -13,11 +13,14 @@ public class GameManager : MonoBehaviour
     private int score;
     private int toBabyBirds;
 
+
     void Start()
     {
         score = 0;
         toBabyBirds = 0;
     }
+
+    
 
     public void scoreModify(int value)
         { score += value;

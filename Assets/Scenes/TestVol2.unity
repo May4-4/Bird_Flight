@@ -953,10 +953,10 @@ MonoBehaviour:
   pousseeDuree: 0.3
   maxPoussee: 5
   SupEnvolForce: 30
-  volHautForce: 20
+  volHautForce: 30
   volAvantForce: 5
   maxAvantVitesse: 12
-  ratioMaxReductionDescente: 0.85
+  ratioMaxReductionDescente: 0.79
   vitesseAtteinteMaxReduction: 4
   vitesseDescente: 1.5
   descenteAccel: 3

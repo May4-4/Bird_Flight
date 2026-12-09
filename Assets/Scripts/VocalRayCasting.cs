@@ -4,10 +4,10 @@ using UnityEngine.Windows.Speech;
 public class VocalRayCasting : MonoBehaviour
 {
     private KeywordRecognizer recognizer;
+    private bool reussi =false;
 
-    //TODO ça fonctionne mais il reste à vérifier que ça supprime bien le vers et pas juste son collider (j'ai une petite incertitude)
 
-    public float distance = 5f; // je l'ai mis à 5 on verra si en jouant on le bouge 
+    public float distance = 15f;
     public LayerMask layers = ~0;          // tous les layers par défaut
     // Code couleur du viseur :
     //   point blanc discret  = rien à portée, on vise juste
@@ -40,10 +40,15 @@ public class VocalRayCasting : MonoBehaviour
     private Transform croix;               // objet parent du viseur, placé là où vise le regard
     private LineRenderer brancheH, brancheV, point;
 
+    public int minSickTime;
+    public float maxSickTime;
+
     private GameManager GM;
 
     public float timeRemaining = 0f; //je le mets en public comme ça on peut debug ;)
 
+    public float timeRemainingSickness = 0f;
+    public bool playerSick = false;
     private string[] mots = { "Hi" };
     private bool hiDetected = false;
 
@@ -69,6 +74,14 @@ public class VocalRayCasting : MonoBehaviour
             hiDetected = false; // la fenêtre de 30 s est écoulée
         }
 
+        if(timeRemainingSickness>0)
+        {timeRemainingSickness -= Time.deltaTime;}
+        else
+        {
+            timeRemaining = 0;
+            playerSick = false;
+        }
+
         Vector3 origin = transform.position;
         // Direction du regard, inclinée un peu vers le bas (rotation autour de l'axe "droite" de la tête)
         Vector3 dir = Quaternion.AngleAxis(inclinaisonVersLeBas, transform.right) * transform.forward;
@@ -81,12 +94,22 @@ public class VocalRayCasting : MonoBehaviour
         if (hiDetected && cibleValide)
         {
             Vector3 centreCible = cible.bounds.center;
-            bool reussi;
+            
             if (cible.CompareTag("Worm"))
             {
                 Debug.Log("touche un ver");
                 WormCollect(cible.gameObject);
                 reussi = true;
+            }
+            else if (cible.CompareTag("SuperWorm"))
+            {
+                Debug.Log("touche le Super Ver!!!!!!!!!!");
+                SuperWormCollect(cible.gameObject);
+            }
+            else if (cible.CompareTag("SuperWorm"))
+            {
+                Debug.Log("touche le Super Ver!!!!!!!!!!");
+                SuperWormCollect(cible.gameObject);
             }
             else
             {
@@ -283,12 +306,27 @@ public class VocalRayCasting : MonoBehaviour
 
     private void WormCollect(GameObject ver)
     {
-        GM.scoreModify(1);
+        if (ver.GetComponent<wormPropriety>().isSick == true)
+        {Debug.Log($"le ver est malade!!");
+        timeRemainingSickness = Random.Range(minSickTime, maxSickTime);
+     
+       }
+        else{GM.scoreModify(1);}
+        
         Destroy(ver);
         hiDetected = false;
     }
 
-    // Renvoie true si l'oisillon a vraiment été nourri
+private void SuperWormCollect(GameObject ver)
+    {
+        
+        GM.scoreModify(3);
+        Destroy(ver);
+        hiDetected = false;
+        
+
+    }
+
     private bool BabyBirdGiver(Collider other)
     {
         bool nourri = false;
