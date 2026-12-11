@@ -1,6 +1,9 @@
 using UnityEngine;
 using UnityEngine.Windows.Speech;
 
+using UnityEngine.Rendering;
+using UnityEngine.Rendering.Universal;
+
 public class VocalRayCasting : MonoBehaviour
 {
     private KeywordRecognizer recognizer;
@@ -40,17 +43,36 @@ public class VocalRayCasting : MonoBehaviour
     private Transform croix;               // objet parent du viseur, placé là où vise le regard
     private LineRenderer brancheH, brancheV, point;
 
-    public int minSickTime;
-    public float maxSickTime;
+
 
     private GameManager GM;
 
     public float timeRemaining = 0f; //je le mets en public comme ça on peut debug ;)
 
     public float timeRemainingSickness = 0f;
-    public bool playerSick = false;
     private string[] mots = { "Hi" };
     private bool hiDetected = false;
+
+    [Header("variables de l'effet maladie")]
+    //variables pour l"='effet sikness:
+    public Volume volume;
+    public float durationPerColor = 2f;   // secondes par couleur
+    public float saturation = 40f;        // -100 à 100
+
+    // rose, vert, jaune, orange
+    public Color[] colors =
+    {
+        new Color(1f, 0.4f, 0.7f),
+        new Color(0.3f, 1f, 0.3f),
+        new Color(1f, 1f, 0.2f),
+        new Color(1f, 0.55f, 0.1f)
+    };
+
+    private ColorAdjustments ca;
+    private DepthOfField dof;
+
+    public int minSickTime= 10;
+    public float maxSickTime = 30;
 
     void Start()
     {
@@ -60,6 +82,26 @@ public class VocalRayCasting : MonoBehaviour
         recognizer = new KeywordRecognizer(mots, ConfidenceLevel.Medium);
         recognizer.OnPhraseRecognized += OnPhrase;
         recognizer.Start();
+
+         if (volume.profile.TryGet(out ca))
+        {
+            ca.colorFilter.overrideState = true;
+            ca.saturation.overrideState = true;
+
+
+        }
+
+         if (volume.profile.TryGet(out dof))
+        {
+             dof.mode.overrideState = true;
+            dof.focusDistance.overrideState = true;
+
+
+        }
+
+
+
+        
     }
 
     void Update()
@@ -67,6 +109,7 @@ public class VocalRayCasting : MonoBehaviour
         if (timeRemaining > 0)
         {
             timeRemaining -= Time.deltaTime;
+            colorChange();
         }
         else
         {
@@ -78,8 +121,10 @@ public class VocalRayCasting : MonoBehaviour
         {timeRemainingSickness -= Time.deltaTime;}
         else
         {
-            timeRemaining = 0;
-            playerSick = false;
+            timeRemainingSickness = 0;
+           
+            dof.mode.overrideState = false;
+            dof.focusDistance.overrideState = false;
         }
 
         Vector3 origin = transform.position;
@@ -105,12 +150,9 @@ public class VocalRayCasting : MonoBehaviour
             {
                 Debug.Log("touche le Super Ver!!!!!!!!!!");
                 SuperWormCollect(cible.gameObject);
+                reussi = true;
             }
-            else if (cible.CompareTag("SuperWorm"))
-            {
-                Debug.Log("touche le Super Ver!!!!!!!!!!");
-                SuperWormCollect(cible.gameObject);
-            }
+           
             else
             {
                 Debug.Log("touche un oisillon");
@@ -153,6 +195,8 @@ public class VocalRayCasting : MonoBehaviour
         }
 
         Debug.DrawRay(origin, dir * distance, Color.red); // visible dans la vue Scene
+
+  
     }
 
     // Ver ou oisillon à portée le plus proche de la direction du regard, dans un cône d'angleTolerance.
@@ -309,7 +353,18 @@ public class VocalRayCasting : MonoBehaviour
         if (ver.GetComponent<wormPropriety>().isSick == true)
         {Debug.Log($"le ver est malade!!");
         timeRemainingSickness = Random.Range(minSickTime, maxSickTime);
-     
+         if (volume.profile.TryGet(out dof))
+        {
+            if (volume.profile.TryGet(out dof))
+        {
+            dof.mode.overrideState = true;
+            dof.focusDistance.overrideState = true;
+    
+        }
+            dof.mode.value = DepthOfFieldMode.Bokeh;
+            dof.focusDistance.value = 0;
+        }
+
        }
         else{GM.scoreModify(1);}
         
@@ -342,5 +397,18 @@ private void SuperWormCollect(GameObject ver)
         }
         hiDetected = false;
         return nourri;
+    }
+
+     void colorChange()
+    {
+        if (ca == null) return;
+
+        float t = Time.time / durationPerColor;
+        int i = Mathf.FloorToInt(t) % colors.Length;
+        int j = (i + 1) % colors.Length;
+        float f = Mathf.SmoothStep(0f, 1f, t - Mathf.Floor(t));
+
+        ca.colorFilter.value = Color.Lerp(colors[i], colors[j], f);
+        ca.saturation.value = saturation;
     }
 }
