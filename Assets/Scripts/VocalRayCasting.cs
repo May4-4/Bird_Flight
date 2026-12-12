@@ -39,14 +39,12 @@ public class VocalRayCasting : MonoBehaviour
     public float angleTolerance = 12f;
     [Tooltip("Matériau du viseur (optionnel). Laisser vide : un matériau URP compatible VR est créé")]
     public Material materiauViseur;
-
     private Transform croix;               // objet parent du viseur, placé là où vise le regard
     private LineRenderer brancheH, brancheV, point;
 
 
 
     private GameManager GM;
-
     public float timeRemaining = 0f; //je le mets en public comme ça on peut debug ;)
 
     public float timeRemainingSickness = 0f;
@@ -83,24 +81,9 @@ public class VocalRayCasting : MonoBehaviour
         recognizer.OnPhraseRecognized += OnPhrase;
         recognizer.Start();
 
-         if (volume.profile.TryGet(out ca))
-        {
-            ca.colorFilter.overrideState = true;
-            ca.saturation.overrideState = true;
-
-
-        }
-
-         if (volume.profile.TryGet(out dof))
-        {
-             dof.mode.overrideState = true;
-            dof.focusDistance.overrideState = true;
-
-
-        }
-
-
-
+        volume.profile.TryGet(out ca);
+        volume.profile.TryGet(out dof);
+        DebutMaladie();
         
     }
 
@@ -121,10 +104,7 @@ public class VocalRayCasting : MonoBehaviour
         {timeRemainingSickness -= Time.deltaTime;}
         else
         {
-            timeRemainingSickness = 0;
-           
-            dof.mode.overrideState = false;
-            dof.focusDistance.overrideState = false;
+            FinMaladie();
         }
 
         Vector3 origin = transform.position;
@@ -353,18 +333,7 @@ public class VocalRayCasting : MonoBehaviour
         if (ver.GetComponent<wormPropriety>().isSick == true)
         {Debug.Log($"le ver est malade!!");
         timeRemainingSickness = Random.Range(minSickTime, maxSickTime);
-         if (volume.profile.TryGet(out dof))
-        {
-            if (volume.profile.TryGet(out dof))
-        {
-            dof.mode.overrideState = true;
-            dof.focusDistance.overrideState = true;
-    
-        }
-            dof.mode.value = DepthOfFieldMode.Bokeh;
-            dof.focusDistance.value = 0;
-        }
-
+        DebutMaladie();
        }
         else{GM.scoreModify(1);}
         
@@ -398,6 +367,40 @@ private void SuperWormCollect(GameObject ver)
         hiDetected = false;
         return nourri;
     }
+
+    void DebutMaladie()
+{
+    timeRemainingSickness = Random.Range(minSickTime, maxSickTime);
+    if (ca != null)
+    {
+        ca.colorFilter.overrideState = true;
+        ca.saturation.overrideState = true;
+    }
+    if (dof != null)
+    {
+        dof.mode.value = DepthOfFieldMode.Bokeh;
+        dof.focusDistance.value = 0f;
+        dof.mode.overrideState = true;
+        dof.focusDistance.overrideState = true;
+    }
+}
+
+void FinMaladie()
+{
+    timeRemainingSickness = 0f;
+    if (ca != null)
+    {
+        ca.colorFilter.value = Color.white;
+        ca.saturation.value = 0f;
+        ca.colorFilter.overrideState = false;
+        ca.saturation.overrideState = false;
+    }
+    if (dof != null)
+    {
+        dof.mode.overrideState = false;
+        dof.focusDistance.overrideState = false;
+    }
+}
 
      void colorChange()
     {

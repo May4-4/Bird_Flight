@@ -6,6 +6,7 @@ using UnityEngine.SceneManagement;
 public class GameManager : MonoBehaviour
 {
     public AudioSource verSound;
+    public AudioSource verMaladeSound;
     public AudioSource babyBirdSound;
     public AudioSource victorySound;
     public const int maxVers = 3;       // vers tenus en même temps dans le bec
@@ -26,6 +27,10 @@ public class GameManager : MonoBehaviour
         { score += value;
         Debug.Log("[Score] vers dans le bec : " + score + "/" + maxVers);
         if (value>0 && verSound != null){verSound.Play();} }
+
+    public void SickWormCollect()
+    {verMaladeSound.Play();}
+
 
     public int getScore()
     { return score; }
