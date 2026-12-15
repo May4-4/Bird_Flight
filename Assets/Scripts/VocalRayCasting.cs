@@ -370,7 +370,7 @@ private void SuperWormCollect(GameObject ver)
 
     void DebutMaladie()
 {
-    timeRemainingSickness = Random.Range(minSickTime, maxSickTime);
+    
     if (ca != null)
     {
         ca.colorFilter.overrideState = true;
