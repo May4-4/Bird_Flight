@@ -474,11 +474,18 @@ MonoBehaviour:
   inclinaisonVersLeBas: 15
   angleTolerance: 12
   materiauViseur: {fileID: 0}
-  minSickTime: 0
-  maxSickTime: 0
   timeRemaining: 0
   timeRemainingSickness: 0
-  playerSick: 0
+  volume: {fileID: 0}
+  durationPerColor: 2
+  saturation: 40
+  colors:
+  - {r: 1, g: 0.4, b: 0.7, a: 1}
+  - {r: 0.3, g: 1, b: 0.3, a: 1}
+  - {r: 1, g: 1, b: 0.2, a: 1}
+  - {r: 1, g: 0.55, b: 0.1, a: 1}
+  minSickTime: 0
+  maxSickTime: 0
 --- !u!1 &192148318
 GameObject:
   m_ObjectHideFlags: 0
@@ -795,6 +802,7 @@ MonoBehaviour:
   aileGaucheControl: {fileID: 726271876}
   aileDroiteControl: {fileID: 1180111188}
   objetCameraOffset: {fileID: 2037080331}
+  modeVol: 1
   HauteurYeuxOiseauxVoulue: 0.5
   rayonCorps: 0.2
   margeYeuxSol: 0.15
@@ -806,19 +814,14 @@ MonoBehaviour:
   minConsiderationDescente: 0.2
   minBattementDetecteRation: 0.3
   maxBattementDetecteRation: 0.8
-  delaiMinBattements: 0.12
-  poidsAmplitude: 0.6
-  poidsVitesse: 0.4
-  poidsArc: 0
-  vitesseBattementMax: 2.5
-  reculMinRatio: 0.05
-  reculMaxRatio: 0.35
   pousseeDuree: 0.3
   maxPoussee: 5
   SupEnvolForce: 20
   volHautForce: 20
   volAvantForce: 20
   maxAvantVitesse: 12
+  pousseeLineaire: 1
+  vitesseMonteeMax: 5
   gravite: 6
   vitesseChuteMax: 8
   freinageAvant: 0.15
@@ -827,39 +830,33 @@ MonoBehaviour:
   accelPlane: 2
   ecartMainsTMin: 1
   mainsSousTeteMax: 0.5
-  modeMontee: 2
-  vitesseMonteeMax: 5
-  phasesSeparees: 1
-  dureeModeDecollage: 1.5
-  modeEnVol: 1
-  portanceBattementAvancer: 0.5
-  portanceVitesse: 0.6
-  vitessePortancePleine: 8
-  chuteMaxEnVitesse: 1.5
-  sautDecollage: 1
-  vitesseSautMin: 2
-  vitesseSautMax: 4
-  angleDecollage: 45
-  graceDecollage: 0.3
-  graviteMontee: 3
-  angleVol: 25
-  dureePhaseDecollage: 1.5
-  gainEffortParBattement: 0.5
-  decroissanceEffort: 1
-  seuilEffort: 0.05
-  vitesseReferencePente: 3
-  descenteEffortFaible: 1
-  accelVerticale: 6
-  signalMontee: 2
-  zoneMorteRegard: 10
-  regardPourVertical: 45
-  angleDescenteMax: 45
-  vitesseVolMax: 10
-  efficaciteVerticale: 0.6
-  accelHorizontale: 4
-  angleGesteAPlat: 20
-  angleGesteVertical: 70
-  lissageAngleBattement: 0.6
+  gravitePlaneur: 4
+  vitessePlaneCroisiere: 6
+  vitesseDecrochage: 3
+  anglePlaneDeg: 4.5
+  angleMonteeMaxDeg: 30
+  anglePiqueMaxDeg: 50
+  vitesseTangageDeg: 90
+  vitesseMaxPlaneur: 16
+  conversionVitesse: 5
+  pousseeHautPlaneur: 12
+  pousseeAvantPlaneur: 9
+  boostBasseVitesse: 1
+  forceMinBattement: 0.35
+  vitesseMonteeMaxPlaneur: 5
+  amortiChuteBattement: 0.3
+  vitesseEnvolHaut: 5
+  vitesseEnvolAvant: 7
+  angleEnvolDeg: 25
+  dureeEnvol: 3
+  tangagePoignets: 1
+  angleTangagePoignets: 35
+  zoneMorteTangage: 0.15
+  lissageTangage: 6
+  inverserTangage: 0
+  recentrageAuSol: 1.5
+  toucheRecentrer: 17
+  delaiPose: 0.25
   maxDegreeTourner: 40
   minConsiderationTourne: 0.15
   maxConsiderationTourne: 0.8
@@ -875,29 +872,14 @@ MonoBehaviour:
   clavierActif: 1
   toucheBattement: 20
   touchePlane: 53
-  toucheBattementSimule: 21
-  toucheBattementAvancer: 24
-  toucheRythmeSimule: 16
-  angleSimuleMonter: 90
-  angleSimuleAvancer: 15
-  forceSimulee: 1
-  dureeDescenteSimulee: 0.25
-  periodeRythmeSimule: 1
   decalageVertical: 0
   bSurSol: 1
   bPlane: 1
   hauteurYeuxActuelle: 0
-  effortMontee: 0
-  vitesseVerticaleCible: 0
-  tempsEnVol: 0
-  modeActuel: 1
-  forceDernierBattement: 0
-  angleMonteeVise: 0
-  angleGesteDernierBattement: 0
-  intensiteAmplitude: 0
-  intensiteVitesse: 0
-  qualiteArc: 0
-  rythmeSimuleActif: 0
+  tangage: 0
+  angleTrajectoire: 0
+  vitesseAir: 0
+  envole: 0
 --- !u!114 &283622283
 MonoBehaviour:
   m_ObjectHideFlags: 0

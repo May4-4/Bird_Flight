@@ -4,9 +4,9 @@ AssetOrigin:
   serializedVersion: 1
   productId: 196526
   packageName: First Person + Third Person | Character Controllers
-  packageVersion: 2.0.1
+  packageVersion: 2.0.2
   assetPath: Assets/Starter Assets/Runtime/Mobile/UI/Images/UI_Circle_Bevel_Base.png
-  uploadId: 998422
+  uploadId: 1032646
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -63,9 +63,7 @@ TextureImporter:
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
   alphaIsTransparency: 1
-  spriteTessellationMethod: 0
   spriteTessellationDetail: -1
-  spriteGeometrySubdivision: -1
   textureType: 8
   textureShape: 1
   singleChannelComponent: 0

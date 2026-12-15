@@ -920,7 +920,8 @@ ModelImporter:
     hasTranslationDoF: 1
     hasExtraRoot: 0
     skeletonHasParents: 1
-  lastHumanDescriptionAvatarSource: {fileID: 9000000, guid: 36078ab0369161e49a29d349ae3e0739, type: 3}
+  lastHumanDescriptionAvatarSource: {fileID: 9000000, guid: 36078ab0369161e49a29d349ae3e0739,
+    type: 3}
   autoGenerateAvatarMappingIfUnspecified: 1
   animationType: 3
   humanoidOversampling: 1
@@ -934,6 +935,6 @@ AssetOrigin:
   serializedVersion: 1
   productId: 196526
   packageName: First Person + Third Person | Character Controllers
-  packageVersion: 2.0.1
+  packageVersion: 2.0.2
   assetPath: Assets/Starter Assets/Runtime/ThirdPersonController/Character/Animations/Locomotion--Run_S.anim.fbx
-  uploadId: 998422
+  uploadId: 1032646
