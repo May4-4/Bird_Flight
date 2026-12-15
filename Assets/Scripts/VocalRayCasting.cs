@@ -12,22 +12,15 @@ public class VocalRayCasting : MonoBehaviour
 
     public float distance = 15f;
     public LayerMask layers = ~0;          // tous les layers par défaut
-    // Code couleur du viseur :
-    //   point blanc discret  = rien à portée, on vise juste
-    //   croix JAUNE          = ver / oisillon à portée -> "dis Hi" (invitation, comme un survol)
-    //   VERT (point ou croix) = "Hi" entendu, micro actif -> la cible visée sera prise
-    [Header("Viseur : point (hors zone) / croix (cible à portée)")]
-    public Color couleurPoint = new Color(1f, 1f, 1f, 0.5f);       // rien à portée
-    public Color couleurDansZone = new Color(1f, 0.85f, 0.1f, 1f);  // cible à portée : dis "Hi"
-    public Color couleurActif = new Color(0.2f, 1f, 0.3f, 1f);      // "Hi" entendu : actif
-    [Tooltip("Taille apparente de la croix (en mètres, vue à 1 m de distance)")]
-    public float tailleCroix = 0.03f;
-    [Tooltip("Épaisseur des branches, relative à la taille de la croix")]
-    public float epaisseurCroix = 0.12f;
-    [Tooltip("Diamètre apparent du point (en mètres, vu à 1 m de distance)")]
-    public float taillePoint = 0.006f;
+    private LayerMask layerMask;           // NOUVEAU : seulement le layer "Grabbable" (vers, oisillons)
 
-    [Tooltip("Durée pendant laquelle la croix reste verte après une prise réussie (s)")]
+    // NOUVEAU : les 3 viseurs, comme dans le TD (à glisser dans l'Inspector)
+    public Texture2D cursorOff;            // rien à attraper
+    public Texture2D cursorGrabbable;      // ver / oisillon visé
+    public Texture2D cursorGrabbed;        // prise réussie
+    public float tailleViseur = 0.04f;     // NOUVEAU : taille du viseur (vu à 1 m)
+
+    [Tooltip("Durée pendant laquelle le viseur grabbed reste affiché après une prise (s)")]
     public float dureeConfirmation = 0.5f;
     private float confirmationRestante = 0f;
     private Vector3 positionConfirmation;
@@ -39,8 +32,8 @@ public class VocalRayCasting : MonoBehaviour
     public float angleTolerance = 12f;
     [Tooltip("Matériau du viseur (optionnel). Laisser vide : un matériau URP compatible VR est créé")]
     public Material materiauViseur;
-    private Transform croix;               // objet parent du viseur, placé là où vise le regard
-    private LineRenderer brancheH, brancheV, point;
+    private Transform viseur;              // NOUVEAU : carré qui affiche la texture du viseur
+    private Material matViseur;            // NOUVEAU : son matériau
 
 
 
@@ -76,7 +69,8 @@ public class VocalRayCasting : MonoBehaviour
     {
         GM = FindAnyObjectByType<GameManager>();
         if (GM == null) Debug.LogError("GameManager absent de la scène");
-        PreparerCroix();
+        layerMask = LayerMask.GetMask("Grabbable");   // NOUVEAU : comme dans le TD
+        PreparerViseur();                             // NOUVEAU
         recognizer = new KeywordRecognizer(mots, ConfidenceLevel.Medium);
         recognizer.OnPhraseRecognized += OnPhrase;
         recognizer.Start();
@@ -141,7 +135,7 @@ public class VocalRayCasting : MonoBehaviour
 
             if (reussi)
             {
-                // La prise est immédiate : on garde la croix verte un instant, là où était la cible
+                // La prise est immédiate : on garde le viseur "grabbed" un instant, là où était la cible
                 confirmationRestante = dureeConfirmation;
                 positionConfirmation = centreCible;
             }
@@ -149,29 +143,24 @@ public class VocalRayCasting : MonoBehaviour
             cibleValide = false;
         }
 
+        // NOUVEAU : choix du viseur, comme le if/else du TD
         if (confirmationRestante > 0f)
         {
             confirmationRestante -= Time.deltaTime;
             PlacerViseur(origin, positionConfirmation);
-            AfficherCroix(true);
-            SetCouleur(couleurActif);
+            updateCursor(cursorGrabbed);
+        }
+        else if (cibleValide)
+        {
+            PlacerViseur(origin, cible.bounds.center);
+            updateCursor(cursorGrabbable);
         }
         else
         {
-            if (cibleValide)
-            {
-                // La croix se colle sur la cible
-                PlacerViseur(origin, cible.bounds.center);
-            }
-            else
-            {
-                // Le point suit le regard et se pose sur ce qu'il touche
-                float d = Physics.Raycast(origin, dir, out RaycastHit hit, distance, layers,
-                                          QueryTriggerInteraction.Ignore) ? hit.distance : distance;
-                PlacerViseur(origin, origin + dir * d);
-            }
-            AfficherCroix(cibleValide);
-            SetCouleur(hiDetected ? couleurActif : (cibleValide ? couleurDansZone : couleurPoint));
+            float d = Physics.Raycast(origin, dir, out RaycastHit hit, distance, layers,
+                                      QueryTriggerInteraction.Ignore) ? hit.distance : distance;
+            PlacerViseur(origin, origin + dir * d);
+            updateCursor(cursorOff);
         }
 
         Debug.DrawRay(origin, dir * distance, Color.red); // visible dans la vue Scene
@@ -185,9 +174,9 @@ public class VocalRayCasting : MonoBehaviour
     {
         Collider meilleure = null;
         float meilleurAngle = angleTolerance;
-        foreach (Collider c in Physics.OverlapSphere(origin, distance, layers, QueryTriggerInteraction.Collide))
+        // MODIFIÉ : layerMask au lieu des tags -> seuls les objets "Grabbable" sont trouvés
+        foreach (Collider c in Physics.OverlapSphere(origin, distance, layerMask, QueryTriggerInteraction.Collide))
         {
-            if (!c.CompareTag("Worm") && !c.CompareTag("BabyBird")) continue;
             Vector3 versCible = c.bounds.center - origin;
             float angle = Vector3.Angle(dir, versCible);
             if (angle > meilleurAngle) continue;
@@ -221,7 +210,7 @@ public class VocalRayCasting : MonoBehaviour
 
     void OnDestroy()
     {
-        if (croix != null) Destroy(croix.gameObject); // la croix n'est plus enfant de la caméra
+        if (viseur != null) Destroy(viseur.gameObject);
 
         if (recognizer != null)
         {
@@ -231,72 +220,57 @@ public class VocalRayCasting : MonoBehaviour
         }
     }
 
-    // Crée la croix : un objet "CroixVocale" avec deux LineRenderer (branche horizontale et verticale).
-    // Doc Unity : positionCount à fixer explicitement ; useWorldSpace = false pour que les points
-    // soient locaux à l'objet (on déplace/oriente l'objet, la croix suit) ;
-    // matériau qui affiche les couleurs de sommet.
-    void PreparerCroix()
+    // NOUVEAU : crée le viseur = un carré (quad) posé dans le monde.
+    // (En VR, le curseur souris du TD ne se voit pas dans le casque.)
+    void PreparerViseur()
     {
-        // Pas d'enfant de la caméra : la croix est posée dans le monde, sur la cible.
-        // (Enfant de la caméra, elle bougerait avec la tête entre Update et le rendu VR.)
-        croix = new GameObject("CroixVocale").transform;
-
-        Material mat = materiauViseur;
+        GameObject go = GameObject.CreatePrimitive(PrimitiveType.Quad);
+        Destroy(go.GetComponent<Collider>());      // pas de collider : il ne doit pas bloquer les rayons
+        viseur = go.transform;
+        matViseur = materiauViseur != null ? materiauViseur : CreerMateriauURP();
+        go.GetComponent<MeshRenderer>().material = matViseur;
     }
 
-   
-
-    LineRenderer CreerBranche(string nom, Vector3 a, Vector3 b, Material mat)
+    // NOUVEAU : même rôle que updateCursor du TD : change l'image du viseur
+    void updateCursor(Texture2D newCursor)
     {
-        GameObject go = new GameObject(nom);
-        go.transform.SetParent(croix, false);
-        LineRenderer lr = go.AddComponent<LineRenderer>();
-        lr.useWorldSpace = false;
-        lr.positionCount = 2;
-        lr.SetPosition(0, a);
-        lr.SetPosition(1, b);
-        lr.alignment = LineAlignment.TransformZ; // la croix reste à plat face à la caméra
-        lr.widthMultiplier = epaisseurCroix;
-        lr.numCapVertices = 2;
-        lr.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
-        lr.receiveShadows = false;
-        lr.sharedMaterial = mat;
-        return lr;
+        matViseur.SetTexture("_BaseMap", newCursor);
     }
 
-    // Place le viseur sur le point "cible" (centre de la cible, ou point touché par le regard),
-    // tourné face à la tête. Les branches s'allongent avec la distance pour que la croix garde
-    // la même taille à l'écran, tout en étant à la bonne profondeur pour les deux yeux en VR.
+    // Sprites/Default (exemple de la doc) ne gère pas le rendu VR "Single Pass Instanced" du projet :
+    // le viseur s'affichait dans un seul œil / au mauvais endroit. On utilise le shader de particules
+    // URP (compatible VR, multiplie par la couleur des sommets) réglé en transparent.
+    Material CreerMateriauURP()
+    {
+        Shader s = Shader.Find("Universal Render Pipeline/Particles/Unlit");
+        if (s == null)
+        {
+            Debug.LogWarning("Shader URP Particles/Unlit introuvable : assigne 'Materiau Viseur' dans l'Inspector");
+            return new Material(Shader.Find("Sprites/Default"));
+        }
+        Material m = new Material(s);
+        m.SetFloat("_Surface", 1f);   // Transparent
+        m.SetFloat("_Blend", 0f);     // Alpha
+        m.SetFloat("_SrcBlend", (float)UnityEngine.Rendering.BlendMode.SrcAlpha);
+        m.SetFloat("_DstBlend", (float)UnityEngine.Rendering.BlendMode.OneMinusSrcAlpha);
+        m.SetFloat("_SrcBlendAlpha", (float)UnityEngine.Rendering.BlendMode.One);
+        m.SetFloat("_DstBlendAlpha", (float)UnityEngine.Rendering.BlendMode.OneMinusSrcAlpha);
+        m.SetFloat("_ZWrite", 0f);
+        m.EnableKeyword("_SURFACE_TYPE_TRANSPARENT");
+        m.SetColor("_BaseColor", Color.white);
+        m.renderQueue = (int)UnityEngine.Rendering.RenderQueue.Transparent;
+        return m;
+    }
+
+    // Place le viseur sur la cible (ou sur ce que touche le regard), tourné vers la tête.
     void PlacerViseur(Vector3 origin, Vector3 cible)
     {
         Vector3 versCible = cible - origin;
-        float d = Mathf.Max(versCible.magnitude - 0.05f, 0.3f); // un peu devant la cible pour ne pas passer dedans
+        float d = Mathf.Max(versCible.magnitude - 0.05f, 0.3f); // un peu devant la cible
         Vector3 dir = versCible.normalized;
-        croix.position = origin + dir * d;
-        croix.rotation = Quaternion.LookRotation(dir, transform.up);
-        float demi = 0.5f * tailleCroix * d;
-        brancheH.SetPosition(0, new Vector3(-demi, 0f, 0f));
-        brancheH.SetPosition(1, new Vector3(demi, 0f, 0f));
-        brancheV.SetPosition(0, new Vector3(0f, -demi, 0f));
-        brancheV.SetPosition(1, new Vector3(0f, demi, 0f));
-        float largeur = epaisseurCroix * tailleCroix * d;
-        brancheH.widthMultiplier = largeur;
-        brancheV.widthMultiplier = largeur;
-        point.widthMultiplier = taillePoint * d;
-    }
-
-    void AfficherCroix(bool croixVisible)
-    {
-        brancheH.enabled = croixVisible;
-        brancheV.enabled = croixVisible;
-        point.enabled = !croixVisible;
-    }
-
-    void SetCouleur(Color c)
-    {
-        brancheH.startColor = brancheH.endColor = c;
-        brancheV.startColor = brancheV.endColor = c;
-        point.startColor = point.endColor = c;
+        viseur.position = origin + dir * d;
+        viseur.rotation = Quaternion.LookRotation(dir, transform.up);   // face à la tête
+        viseur.localScale = Vector3.one * (tailleViseur * d);           // MODIFIÉ : même taille à l'écran
     }
 
     private void WormCollect(GameObject ver)

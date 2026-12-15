@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 410864279636755115}
   - component: {fileID: 9183868461957928196}
   - component: {fileID: 2501230645636929250}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Head
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -100,7 +100,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1325678726748431930}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: BodyVisuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -136,7 +136,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5312098258865520354}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: LeftWingPivot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -170,7 +170,7 @@ GameObject:
   - component: {fileID: 4953826070070208523}
   - component: {fileID: 1040514836934267333}
   - component: {fileID: 1066819351047315886}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -260,7 +260,7 @@ GameObject:
   - component: {fileID: 8424273959235641243}
   - component: {fileID: 8748828890987476818}
   - component: {fileID: 6587163636785675804}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: RightWing
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -350,7 +350,7 @@ GameObject:
   - component: {fileID: 4602995450837384033}
   - component: {fileID: 4604521354581669722}
   - component: {fileID: 226210110947862099}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Beak
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -440,7 +440,7 @@ GameObject:
   - component: {fileID: 9078789738022067351}
   - component: {fileID: 3169931286070661408}
   - component: {fileID: 2588378575688471703}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Tail
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -532,7 +532,7 @@ GameObject:
   - component: {fileID: 6997619591068990652}
   - component: {fileID: 71552394765602183}
   - component: {fileID: 1883729673110256232}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Baby_bird
   m_TagString: BabyBird
   m_Icon: {fileID: 0}
@@ -730,7 +730,7 @@ GameObject:
   - component: {fileID: 1440874764693290501}
   - component: {fileID: 8747521216909462572}
   - component: {fileID: 2602964636452207131}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: LeftWing
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -818,7 +818,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6195407047113444004}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: RightWingPivot
   m_TagString: Untagged
   m_Icon: {fileID: 0}

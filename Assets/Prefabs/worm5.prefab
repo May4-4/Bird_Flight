@@ -2178,7 +2178,7 @@ GameObject:
   - component: {fileID: 7051245953266513622}
   - component: {fileID: 1614712731136284383}
   - component: {fileID: -1600080398131085713}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: worm5
   m_TagString: Worm
   m_Icon: {fileID: 0}

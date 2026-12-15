@@ -781,4 +781,14 @@ public class XRBirdControllerV2 : MonoBehaviour
         if (capsule == null) capsule = GetComponent<CapsuleCollider>();
         if (capsule != null) ConfigurerCapsule();
     }
+
+    void OnCollisionEnter(Collision c)
+    {
+        if (bSurSol) return;                                   // déjà au sol : rien
+        if (c.GetContact(0).normal.y >= penteMaxSol) return;   // surface plate : on se pose, ce n'est pas un choc
+
+        rb.linearVelocity = Vector3.zero;   // on s'arrête net
+        envole = false;                     // plus en vol : on tombe jusqu'au prochain battement
+        PousseeTimer = 0f;                  // on coupe la poussée en cours
+    }
 }

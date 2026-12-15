@@ -464,12 +464,10 @@ MonoBehaviour:
   layers:
     serializedVersion: 2
     m_Bits: 4294967295
-  couleurPoint: {r: 1, g: 1, b: 1, a: 0.5}
-  couleurDansZone: {r: 0.2, g: 1, b: 0.3, a: 0.9}
-  couleurActif: {r: 1, g: 0.85, b: 0.1, a: 1}
-  tailleCroix: 0.03
-  epaisseurCroix: 0.12
-  taillePoint: 0.006
+  cursorOff: {fileID: 2800000, guid: ce416a0301eaadf48bba51b5d1f7325e, type: 3}
+  cursorGrabbable: {fileID: 2800000, guid: 43c7906dcfb1674408e72d08ba48a377, type: 3}
+  cursorGrabbed: {fileID: 2800000, guid: f4238677644492443a291e2d7ec09f20, type: 3}
+  tailleViseur: 0.04
   dureeConfirmation: 0.5
   inclinaisonVersLeBas: 15
   angleTolerance: 12
