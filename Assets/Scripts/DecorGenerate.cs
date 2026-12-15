@@ -1,9 +1,10 @@
 using UnityEngine;
 using System.Collections.Generic;
+using Unity.AI.Navigation;
 public class DecorGenerate : MonoBehaviour
 {
     public GameObject[] trees;
-
+    public NavMeshSurface navMesh;
     public float minScale = 1;
     public float maxScale = 4;
     public int count = 30;
@@ -26,6 +27,7 @@ public class DecorGenerate : MonoBehaviour
             }
         }
         Debug.Log("[Génération] " + placed.Count + " décors placés sur " + trees.Length * count);
+        navMesh.BuildNavMesh();
     }
 
     void GenerateTree(GameObject prefab)
