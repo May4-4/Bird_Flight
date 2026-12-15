@@ -241,39 +241,10 @@ public class VocalRayCasting : MonoBehaviour
         // (Enfant de la caméra, elle bougerait avec la tête entre Update et le rendu VR.)
         croix = new GameObject("CroixVocale").transform;
 
-        Material mat = materiauViseur != null ? materiauViseur : CreerMateriauURP();
-
-        brancheH = CreerBranche("BrancheH", new Vector3(-0.5f, 0f, 0f), new Vector3(0.5f, 0f, 0f), mat);
-        brancheV = CreerBranche("BrancheV", new Vector3(0f, -0.5f, 0f), new Vector3(0f, 0.5f, 0f), mat);
-        // Le point : un segment quasi nul avec des bouts arrondis = un petit disque
-        point = CreerBranche("Point", new Vector3(-0.0001f, 0f, 0f), new Vector3(0.0001f, 0f, 0f), mat);
-        point.numCapVertices = 8;
+        Material mat = materiauViseur;
     }
 
-    // Sprites/Default (exemple de la doc) ne gère pas le rendu VR "Single Pass Instanced" du projet :
-    // la croix s'affichait dans un seul œil / au mauvais endroit. On utilise le shader de particules
-    // URP (compatible VR, multiplie par la couleur des sommets) réglé en transparent.
-    Material CreerMateriauURP()
-    {
-        Shader s = Shader.Find("Universal Render Pipeline/Particles/Unlit");
-        if (s == null)
-        {
-            Debug.LogWarning("Shader URP Particles/Unlit introuvable : assigne 'Materiau Viseur' dans l'Inspector");
-            return new Material(Shader.Find("Sprites/Default"));
-        }
-        Material m = new Material(s);
-        m.SetFloat("_Surface", 1f);   // Transparent
-        m.SetFloat("_Blend", 0f);     // Alpha
-        m.SetFloat("_SrcBlend", (float)UnityEngine.Rendering.BlendMode.SrcAlpha);
-        m.SetFloat("_DstBlend", (float)UnityEngine.Rendering.BlendMode.OneMinusSrcAlpha);
-        m.SetFloat("_SrcBlendAlpha", (float)UnityEngine.Rendering.BlendMode.One);
-        m.SetFloat("_DstBlendAlpha", (float)UnityEngine.Rendering.BlendMode.OneMinusSrcAlpha);
-        m.SetFloat("_ZWrite", 0f);
-        m.EnableKeyword("_SURFACE_TYPE_TRANSPARENT");
-        m.SetColor("_BaseColor", Color.white);
-        m.renderQueue = (int)UnityEngine.Rendering.RenderQueue.Transparent;
-        return m;
-    }
+   
 
     LineRenderer CreerBranche(string nom, Vector3 a, Vector3 b, Material mat)
     {

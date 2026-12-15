@@ -2145,6 +2145,7 @@ GameObject:
   - component: {fileID: 1614712731136284383}
   - component: {fileID: 795417067263134825}
   - component: {fileID: 2294104317944022066}
+  - component: {fileID: 19910492418920626}
   m_Layer: 0
   m_Name: SuperWorm
   m_TagString: Worm
@@ -2313,6 +2314,19 @@ MonoBehaviour:
   alentourRadius: 5
   minDistance: 1.5
   maxTry: 10
+--- !u!114 &19910492418920626
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6355261311157932504}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25250829a10a5214a916c86e3ff92498, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::wormPropriety
+  isSick: 0
 --- !u!1 &6622857344097298454
 GameObject:
   m_ObjectHideFlags: 0
