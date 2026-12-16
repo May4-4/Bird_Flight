@@ -26,10 +26,14 @@ public class GameManager : MonoBehaviour
     public void scoreModify(int value)
         { score += value;
         Debug.Log("[Score] vers dans le bec : " + score + "/" + maxVers);
-        if (value>0 && verSound != null){verSound.Play();} }
+        if (value>0 && verSound != null){
+            
+            Debug.Log("verSound lancé");
+            verSound.Play();} }
 
     public void SickWormCollect()
-    {verMaladeSound.Play();}
+    {Debug.Log("verMaladeSound lancé");
+        verMaladeSound.Play();}
 
 
     public int getScore()
@@ -39,7 +43,9 @@ public class GameManager : MonoBehaviour
         score -= value;
         toBabyBirds += value;
         Debug.Log("[Score] oisillons nourris : " + toBabyBirds + "/" + nbOisillons + ", vers restants : " + score);
-        if (value>0 && babyBirdSound != null){babyBirdSound.Play();}
+        if (value>0 && babyBirdSound != null){
+            Debug.Log("babysound lancé");
+            babyBirdSound.Play();}
         if (toBabyBirds == nbOisillons){
             Debug.Log("[Score] VICTOIRE, scène de fin dans 5 s");
             if (victorySound != null) victorySound.Play();
