@@ -119,11 +119,11 @@ public class VocalRayCasting : MonoBehaviour
             FinMaladie();
         }
 
-        Collider cible = ChercherCible(origin, dir);
-        bool cibleValide = cible != null;
+        
+       
+        if (hiDetected && Physics.Raycast(origin, dir, out RaycastHit hit, distance, layers))
 
-        if (hiDetected && cibleValide)
-        {
+        {   Collider cible = hit.collider;
             Vector3 centreCible = cible.bounds.center;
 
             if (cible.CompareTag("Worm"))
@@ -146,7 +146,7 @@ public class VocalRayCasting : MonoBehaviour
             }
 
             cible = null;
-            cibleValide = false;
+            
         }
 
         Debug.DrawRay(origin, dir * distance, Color.red);
