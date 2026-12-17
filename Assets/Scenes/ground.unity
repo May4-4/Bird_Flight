@@ -846,13 +846,13 @@ MonoBehaviour:
   vitesseMin: 1
   vitesseMax: 12
   ventActif: 1
-  volumeMax: 0.5
+  volumeMax: 0.209
   coupureMin: 200
   coupureMax: 1500
   souffleBattement: 0.4
   dureeSouffle: 0.5
   vibrationsActives: 1
-  vibrationBattementMin: 0.2
+  vibrationBattementMin: 0.121
   vibrationBattementMax: 0.7
   dureeVibrationBattement: 0.12
   vitesseChutePique: 4
@@ -2195,7 +2195,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WormGenerator
   worm: {fileID: 6355261311157932504, guid: 11dda8a10fdb4881cad9ec20d5618ba6, type: 3}
-  sickChance: 20
+  sickChance: 10
   maxWorm: 60
 --- !u!114 &1028943995
 MonoBehaviour:
@@ -3038,7 +3038,7 @@ MonoBehaviour:
   navMesh: {fileID: 492450848}
   minScale: 1
   maxScale: 4
-  count: 10
+  count: 40
   notAround:
   - {fileID: 793215974}
   - {fileID: 2047242018}

@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: 3950471250371230883}
   m_Layer: 0
   m_Name: worm_head_l
-  m_TagString: Untagged
+  m_TagString: SuperWorm
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -259,7 +259,7 @@ GameObject:
   - component: {fileID: 8993116776791593408}
   m_Layer: 3
   m_Name: seg_l_3
-  m_TagString: Untagged
+  m_TagString: SuperWorm
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -504,7 +504,7 @@ GameObject:
   - component: {fileID: 6065738984726666574}
   m_Layer: 3
   m_Name: seg_r_2
-  m_TagString: Untagged
+  m_TagString: SuperWorm
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -748,7 +748,7 @@ GameObject:
   - component: {fileID: 707855943685834272}
   m_Layer: 0
   m_Name: seg_center
-  m_TagString: Untagged
+  m_TagString: SuperWorm
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -891,7 +891,7 @@ GameObject:
   - component: {fileID: 2135005133958093015}
   m_Layer: 3
   m_Name: seg_l_2
-  m_TagString: Untagged
+  m_TagString: SuperWorm
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1137,7 +1137,7 @@ GameObject:
   - component: {fileID: 6474419983658290370}
   m_Layer: 3
   m_Name: seg_r_4
-  m_TagString: Untagged
+  m_TagString: SuperWorm
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1399,7 +1399,7 @@ GameObject:
   - component: {fileID: 3405450417928879506}
   m_Layer: 3
   m_Name: seg_l_5
-  m_TagString: Untagged
+  m_TagString: SuperWorm
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1660,7 +1660,7 @@ GameObject:
   - component: {fileID: 4417881106542017863}
   m_Layer: 3
   m_Name: seg_r_1
-  m_TagString: Untagged
+  m_TagString: SuperWorm
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1905,7 +1905,7 @@ GameObject:
   - component: {fileID: 1039613300186318561}
   m_Layer: 0
   m_Name: worm_head
-  m_TagString: Untagged
+  m_TagString: SuperWorm
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2148,7 +2148,7 @@ GameObject:
   - component: {fileID: 19910492418920626}
   m_Layer: 0
   m_Name: SuperWorm
-  m_TagString: Worm
+  m_TagString: SuperWorm
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2343,7 +2343,7 @@ GameObject:
   - component: {fileID: 1261814938391658221}
   m_Layer: 3
   m_Name: seg_r_3
-  m_TagString: Untagged
+  m_TagString: SuperWorm
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2588,7 +2588,7 @@ GameObject:
   - component: {fileID: 9216384729393640867}
   m_Layer: 3
   m_Name: seg_l_1
-  m_TagString: Untagged
+  m_TagString: SuperWorm
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2833,7 +2833,7 @@ GameObject:
   - component: {fileID: 6747585320999601469}
   m_Layer: 3
   m_Name: 'seg_l_4 '
-  m_TagString: Untagged
+  m_TagString: SuperWorm
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3078,7 +3078,7 @@ GameObject:
   - component: {fileID: 8562915282548036678}
   m_Layer: 3
   m_Name: 'seg_r_5 '
-  m_TagString: Untagged
+  m_TagString: SuperWorm
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

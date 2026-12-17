@@ -7,7 +7,6 @@ using UnityEngine.Rendering.Universal;
 public class VocalRayCasting : MonoBehaviour
 {
     private KeywordRecognizer recognizer;
-    private bool reussi = false;
 
     public float distance = 15f;
     public LayerMask layers = ~0;          // tous les layers par défaut
@@ -124,7 +123,7 @@ public class VocalRayCasting : MonoBehaviour
         if (hiDetected && Physics.Raycast(origin, dir, out RaycastHit hit, distance, layers))
 
         {   Collider cible = hit.collider;
-            Vector3 centreCible = cible.bounds.center;
+            
 
             if (cible.CompareTag("Worm"))
             {
@@ -230,7 +229,17 @@ public class VocalRayCasting : MonoBehaviour
     private void SuperWormCollect(GameObject ver)
     {
         GM.scoreModify(3);
-        Destroy(ver);
+        if (ver.transform.parent == null)
+        {
+            Debug.Log($"{ver.name} has no parent.");
+            Destroy(ver);
+        }
+        else
+        {
+            Debug.Log($"{ver.name} has a parent: {ver.transform.parent.name}");
+            Destroy(ver.transform.parent);
+        }
+        
         hiDetected = false;
     }
 
