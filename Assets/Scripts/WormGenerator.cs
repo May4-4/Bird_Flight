@@ -37,10 +37,11 @@ public class WormGenerator : MonoBehaviour
     void createWorm()
     {
         float rand = Random.Range(0f, 100f);
-         worm = Instantiate(worm, new Vector3(Random.Range(groundBounds.min.x+wormOffsetX, groundBounds.max.x-wormOffsetX), 0.5f, Random.Range(groundBounds.min.z+wormOffsetZ, groundBounds.max.z-wormOffsetZ)), transform.rotation);
+        // variable locale : "worm" doit rester le prefab, sinon chaque ver copie le précédent (et sa maladie)
+        GameObject nouveauVer = Instantiate(worm, new Vector3(Random.Range(groundBounds.min.x+wormOffsetX, groundBounds.max.x-wormOffsetX), 0.5f, Random.Range(groundBounds.min.z+wormOffsetZ, groundBounds.max.z-wormOffsetZ)), transform.rotation);
 
         if (rand < sickChance)
-        {  worm.GetComponent<wormPropriety>().isSick = true;
+        {  nouveauVer.GetComponent<wormPropriety>().isSick = true;
         }
 
 

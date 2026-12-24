@@ -24,7 +24,7 @@ public class GameManager : MonoBehaviour
     
 
     public void scoreModify(int value)
-        { score += value;
+        { score = Mathf.Min(score + value, maxVers); // le bec ne contient pas plus de maxVers vers
         Debug.Log("[Score] vers dans le bec : " + score + "/" + maxVers);
         if (value>0 && verSound != null){
             
@@ -38,6 +38,9 @@ public class GameManager : MonoBehaviour
 
     public int getScore()
     { return score; }
+
+    public bool becPlein()
+    { return score >= maxVers; }
 
     public void feedBabyBirds(int value){
         score -= value;
