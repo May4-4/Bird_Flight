@@ -1,0 +1,211 @@
+{
+  "texte": "narration/texte_intro_v2.md",
+  "phrases": [
+    {
+      "phrase": "Envol soudain ou petits bonds d'élan, battements rapides ou amples, virages serrés ou longs planés : chaque oiseau a sa manière de voler.",
+      "faits": [
+        "CER-01",
+        "CER-08",
+        "CUR-08"
+      ],
+      "avis": "conforme",
+      "note": "« Chaque oiseau » vise ceux qui volent (ni l'autruche ni le manchot) ; le contexte suffit.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Mais tous compensent leur poids grâce à la portance, une force que l'air exerce vers le haut, surtout sur leurs ailes.",
+      "faits": [
+        "CER-02",
+        "CER-04",
+        "CER-12",
+        "PUB-05"
+      ],
+      "avis": "conforme",
+      "note": "Version courte choisie par l'autrice le 24/12/2026.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Quand l'aile s'abaisse, elle porte l'oiseau et le propulse vers l'avant, un peu comme une rame fait avancer un bateau : c'est le vol ramé, ou battu.",
+      "faits": [
+        "CER-09",
+        "PUB-06",
+        "PUB-07"
+      ],
+      "avis": "conforme",
+      "note": "Version courte choisie par l'autrice le 24/12/2026.",
+      "proposition": ""
+    },
+    {
+      "phrase": "En vol plané, l'oiseau garde les ailes étendues : il descend en pente douce, entraîné par son poids, soutenu par la portance.",
+      "faits": [
+        "CER-04",
+        "CER-05",
+        "CER-06",
+        "CER-15",
+        "PUB-15"
+      ],
+      "avis": "conforme",
+      "note": "Proposée par l'expert le 24/12/2026, après deux versions refusées par l'autrice ; à valider par elle. Vaut en air calme : un courant ascendant peut compenser la descente (CER-07). Les ailes font de petits ajustements (CER-05). Concerne l'oiseau, pas le jeu, où l'élan vient du code (JEU-07).",
+      "proposition": ""
+    },
+    {
+      "phrase": "Tout son corps sert le vol : certains os creux et remplis d'air, des réserves d'air qui alimentent ses poumons même quand il expire, et, à masse égale, des pectoraux mieux oxygénés et plus puissants que les nôtres.",
+      "faits": [
+        "CUR-01",
+        "CUR-03",
+        "CUR-04",
+        "CUR-05",
+        "PUB-02",
+        "PUB-04"
+      ],
+      "avis": "conforme",
+      "note": "Version courte choisie par l'autrice le 24/12/2026. Corrigé par l'expert, accepté par l'autrice le 24/12/2026. Corrigé par l'expert, accepté par l'autrice le 24/12/2026. Texte aligné sur la voix enregistrée.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Donnez des ailes à un humain : il lui manquerait encore la force pour les battre, et un corps assez léger pour qu'elles le portent.",
+      "faits": [
+        "CUR-06",
+        "PUB-01"
+      ],
+      "avis": "conforme",
+      "note": "Version courte choisie par l'autrice le 24/12/2026.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Reste le rêve de voler, et la réalité virtuelle pour le vivre.",
+      "faits": [],
+      "avis": "récit",
+      "note": "Version courte choisie par l'autrice le 24/12/2026.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Mais imiter l'oiseau ne suffit pas : il faut donner l'illusion que l'on vole.",
+      "faits": [
+        "CUR-06"
+      ],
+      "avis": "récit",
+      "note": "Version courte choisie par l'autrice le 24/12/2026.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Nos bras n'ont ni les plumes ni la courbure d'une aile pour s'appuyer sur l'air.",
+      "faits": [
+        "PUB-14"
+      ],
+      "avis": "conforme",
+      "note": "Version courte choisie par l'autrice le 24/12/2026.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Ils se fatiguent, et chaque main tient une manette.",
+      "faits": [
+        "JEU-12"
+      ],
+      "avis": "conforme",
+      "note": "Version courte choisie par l'autrice le 24/12/2026.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Difficile, alors, d'être fidèle aux quatre forces du vol : la portance, la poussée, la résistance de l'air et le poids.",
+      "faits": [
+        "CER-04"
+      ],
+      "avis": "conforme",
+      "note": "Version courte choisie par l'autrice le 24/12/2026.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Dans l'un de nos premiers essais, chaque battement nous soulevait, puis la gravité effaçait ce gain presque aussitôt.",
+      "faits": [
+        "JEU-10"
+      ],
+      "avis": "conforme",
+      "note": "Version courte choisie par l'autrice le 24/12/2026.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Nous avons donc gardé les deux rôles de l'aile, porter et propulser, mais changé leur dosage.",
+      "faits": [
+        "JEU-04",
+        "JEU-10"
+      ],
+      "avis": "conforme",
+      "note": "Exact : même poussée vers le haut et vers l'avant le 8 décembre, trois fois plus vers le haut aujourd'hui. Si l'on parle d'un essai antérieur au 8 décembre, ce n'est pas vérifié.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Pour le trouver, il a fallu mettre et remettre le casque, tester, noter les valeurs dans un tableau, se tromper, et recommencer.",
+      "faits": [
+        "JEU-13"
+      ],
+      "avis": "récit",
+      "note": "Version courte choisie par l'autrice le 24/12/2026. Les valeurs étaient notées dans une feuille en ligne de l'autrice ; ne pas décrire son contenu. Texte aligné sur la voix enregistrée.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Jusqu'à avoir, enfin, l'illusion de voler.",
+      "faits": [],
+      "avis": "récit",
+      "note": "Version courte choisie par l'autrice le 24/12/2026.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Abaisser les deux bras fait prendre de l'altitude, avec un léger élan vers l'avant.",
+      "faits": [
+        "JEU-02",
+        "JEU-04",
+        "JEU-11"
+      ],
+      "avis": "conforme",
+      "note": "Version courte choisie par l'autrice le 24/12/2026.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Au sommet de la courbe, si l'on ne bat plus des bras et que l'on n'ouvre pas ses bras en T, c'est la chute libre.",
+      "faits": [
+        "JEU-02",
+        "JEU-05",
+        "JEU-07"
+      ],
+      "avis": "conforme",
+      "note": "Version courte choisie par l'autrice le 24/12/2026. Corrigé par l'expert, accepté par l'autrice le 24/12/2026. Texte aligné sur la voix enregistrée.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Bras en T, on plane, et la descente ralentit peu à peu.",
+      "faits": [
+        "JEU-07"
+      ],
+      "avis": "conforme",
+      "note": "Version courte choisie par l'autrice le 24/12/2026.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Une main plus haute que l'autre, et l'on tourne.",
+      "faits": [
+        "JEU-08"
+      ],
+      "avis": "conforme",
+      "note": "On tourne du côté de la main la plus basse.",
+      "proposition": ""
+    },
+    {
+      "phrase": "L'horizon reste droit, contre le mal des transports.",
+      "faits": [
+        "JEU-09",
+        "PUB-08"
+      ],
+      "avis": "conforme",
+      "note": "Version courte choisie par l'autrice le 24/12/2026. Raccourci à la demande de l'autrice le 24/12/2026.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Et maintenant, à vous de voler.",
+      "faits": [],
+      "avis": "récit",
+      "note": "Remplace la conclusion, refusée par l'autrice le 24/12/2026.",
+      "proposition": ""
+    }
+  ]
+}

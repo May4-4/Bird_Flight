@@ -1,0 +1,267 @@
+{
+  "texte": "narration/texte_intro_long.md",
+  "phrases": [
+    {
+      "phrase": "Envol soudain ou petits bonds d'élan, battements rapides ou amples, virages serrés ou longs planés : chaque oiseau a sa manière de voler.",
+      "faits": [
+        "CER-01",
+        "CER-08",
+        "CUR-08"
+      ],
+      "avis": "conforme",
+      "note": "« Chaque oiseau » vise ceux qui volent (ni l'autruche ni le manchot) ; le contexte suffit.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Pour tenir en l'air, tous compensent leur poids grâce à une force que l'air exerce vers le haut, surtout sur leurs ailes.",
+      "faits": [
+        "CER-02",
+        "CER-12",
+        "PUB-05"
+      ],
+      "avis": "conforme",
+      "note": "Corrigé le 23/12/2026, avant : « Tous compensent leur poids grâce à une force que l'air exerce vers le haut sur leurs ailes. » « Tous » et « sur leurs ailes » sont trop absolus : la queue et le corps portent aussi une part du poids, et tous les oiseaux ne volent pas.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Cette force s'appelle la portance.",
+      "faits": [
+        "CER-02",
+        "CER-04"
+      ],
+      "avis": "conforme",
+      "note": "",
+      "proposition": ""
+    },
+    {
+      "phrase": "Quand l'aile s'abaisse, elle porte l'oiseau et le propulse vers l'avant, un peu comme une rame fait avancer un bateau.",
+      "faits": [
+        "CER-09",
+        "PUB-06",
+        "PUB-07"
+      ],
+      "avis": "conforme",
+      "note": "Corrigé le 23/12/2026, avant : « Quand l'aile s'abaisse, elle porte l'oiseau et le propulse à la fois, dans un mouvement de ramage, comme on ramerait dans un bateau. » Porter et propulser : exact, « le propulse » compris. Mais « ramage » veut dire chant d'oiseaux. Le bon terme est « vol ramé ». Reformulé le 24/12/2026 : tournure jugée bizarre par l'autrice.",
+      "proposition": ""
+    },
+    {
+      "phrase": "C'est ce qu'on appelle le vol ramé.",
+      "faits": [
+        "CER-09",
+        "PUB-06",
+        "PUB-07"
+      ],
+      "avis": "conforme",
+      "note": "Phrase séparée le 24/12/2026.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Quand elle remonte, elle porte moins et, le plus souvent, ne propulse plus.",
+      "faits": [
+        "CER-10",
+        "PUB-03"
+      ],
+      "avis": "conforme",
+      "note": "Corrigé le 23/12/2026, avant : « Quand elle remonte, elle porte moins, et ne propulse plus. » Exact pour le vol de croisière décrit par le film. Faux pour tous les oiseaux : pigeon à basse vitesse, colibri sur place.",
+      "proposition": ""
+    },
+    {
+      "phrase": "En plané, les ailes restent étendues : c'est alors l'altitude, perdue peu à peu, qui entretient le mouvement.",
+      "faits": [
+        "CER-05",
+        "CER-06",
+        "CER-07"
+      ],
+      "avis": "conforme",
+      "note": "Vaut sans courant ascendant ; « perdue peu à peu » reste juste.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Tout son corps sert ce geste.",
+      "faits": [
+        "CUR-05",
+        "CUR-06"
+      ],
+      "avis": "conforme",
+      "note": "Phrase d'annonce, justifiée par les deux suivantes.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Certains de ses os sont creux et remplis d'air.",
+      "faits": [
+        "CUR-01",
+        "PUB-02"
+      ],
+      "avis": "conforme",
+      "note": "Corrigé le 23/12/2026, avant : « Ses os sont creux et remplis d'air. » Pas tous les os, ni autant chez toutes les espèces. Ne pas en déduire un squelette plus léger (CUR-02, PUB-01).",
+      "proposition": ""
+    },
+    {
+      "phrase": "Des réserves d'air alimentent ses poumons une seconde fois quand il expire, et ses muscles pectoraux, mieux oxygénés que les nôtres, soutiennent l'effort du battement.",
+      "faits": [
+        "CUR-03",
+        "CUR-04",
+        "CER-05",
+        "PUB-04"
+      ],
+      "avis": "conforme",
+      "note": "Corrigé le 23/12/2026, avant : « Des réserves d'air alimentent ses poumons une seconde fois quand il expire, et ses muscles pectoraux, mieux oxygénés, soutiennent l'effort du battement. » « Une seconde fois quand il expire » est juste. « Mieux oxygénés » demande un point de comparaison : la source compare à l'humain.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Donnez des ailes à un humain : il lui manquerait encore la force pectorale pour les battre, et un corps assez léger pour qu'elles le portent.",
+      "faits": [
+        "CUR-06",
+        "PUB-01"
+      ],
+      "avis": "conforme",
+      "note": "Corrigé le 23/12/2026, avant : « Donnez des ailes à un humain : il lui manquerait encore la force pectorale pour les battre, et une structure assez légère pour les suivre. » La force pectorale est bien dans la source. « Une structure assez légère » fait penser au squelette, argument discuté ; et c'est l'aile qui porte le corps, pas le corps qui suit l'aile.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Reste l'imaginaire, le rêve de pouvoir un jour voler, et la réalité virtuelle pour le vivre.",
+      "faits": [],
+      "avis": "récit",
+      "note": "",
+      "proposition": ""
+    },
+    {
+      "phrase": "Mais imiter l'oiseau ne suffit pas.",
+      "faits": [
+        "CUR-06"
+      ],
+      "avis": "récit",
+      "note": "Choix de conception, pas un fait. Il se tient : des ailes seules ne suffiraient pas à un humain.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Il faut donner l'illusion que l'on vole.",
+      "faits": [],
+      "avis": "récit",
+      "note": "Corrigé le 23/12/2026, avant : « Il faut donner l'illusion qu'on l'imite. » Pas d'erreur de fait, mais la phrase contredit la précédente et la partie 7 : le but est l'illusion de voler, pas l'illusion d'imiter.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Nos bras se fatiguent, et chaque main tient une manette, sans plumes pour prendre appui sur l'air.",
+      "faits": [
+        "JEU-12"
+      ],
+      "avis": "conforme",
+      "note": "Corrigé le 23/12/2026, avant : « Nos bras se fatiguent, et chaque main tient une manette, sans air pour prendre appui. » Les manettes sont exactes, la fatigue relève du récit. « Sans air » est faux au pied de la lettre : l'air est là, ce sont les plumes qui manquent.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Difficile, alors, d'être fidèle aux quatre forces du vol : la portance, la poussée vers l'avant, la résistance de l'air et le poids.",
+      "faits": [
+        "CER-04"
+      ],
+      "avis": "conforme",
+      "note": "Les quatre forces sont celles du film. « Difficile » est l'avis de l'autrice.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Dans l'un de nos premiers essais, chaque battement nous soulevait, puis la gravité effaçait ce gain d'altitude presque aussitôt.",
+      "faits": [
+        "JEU-10"
+      ],
+      "avis": "conforme",
+      "note": "Confirmé par le code du 8 décembre et par le calcul.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Nous avons donc gardé les deux rôles de l'aile, porter et propulser, mais changé leur dosage.",
+      "faits": [
+        "JEU-04",
+        "JEU-10"
+      ],
+      "avis": "conforme",
+      "note": "Exact : même poussée vers le haut et vers l'avant le 8 décembre, trois fois plus vers le haut aujourd'hui. Si l'on parle d'un essai antérieur au 8 décembre, ce n'est pas vérifié.",
+      "proposition": ""
+    },
+    {
+      "phrase": "À force d'essais, d'erreurs et de feuilles de calcul, nous avons trouvé celui qui donne, casque sur la tête, l'illusion de voler.",
+      "faits": [
+        "JEU-13"
+      ],
+      "avis": "récit",
+      "note": "Des tableaux de mesures existent dans le projet ; le reste est le récit de l'autrice.",
+      "proposition": ""
+    },
+    {
+      "phrase": "À chaque battement, on abaisse les deux bras pour prendre de l'altitude, avec un léger élan vers l'avant.",
+      "faits": [
+        "JEU-02",
+        "JEU-04",
+        "JEU-11"
+      ],
+      "avis": "conforme",
+      "note": "Choix de l'autrice le 24/12/2026, avant : « Abaisser les deux bras donne un élan vers l'avant et un autre, plus fort, vers le haut, selon l'ampleur du geste. » Dit d'abord la montée, que le joueur ressent. Élan vers l'avant 2 à 3 fois plus faible, mesuré en jeu.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Plus le geste est ample, plus on monte.",
+      "faits": [
+        "JEU-02",
+        "JEU-04"
+      ],
+      "avis": "conforme",
+      "note": "Mesuré en jeu le 24/12/2026, à partir de l'arrêt : 0,2 m, 1,4 m, 3,5 m puis 4,8 m pour des gestes de 50, 65, 80 et 100 % du bras. La vitesse de montée est plafonnée.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Arrivé au sommet de la courbe, si l'on ne bat pas des bras et qu'on ne les tend pas en T, c'est la chute libre.",
+      "faits": [
+        "JEU-02",
+        "JEU-05",
+        "JEU-07"
+      ],
+      "avis": "conforme",
+      "note": "Idée de l'autrice. Sommet, et non point d'inflexion : une parabole n'en a pas. Chuter s'applique hors battement et hors bras en T. En montée, bras en T ou non, vy diminue de la même façon : les deux trajectoires se séparent juste après le sommet.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Bras en T, on plane : la descente ralentit et l'élan vers l'avant se maintient, comme pour un oiseau planeur.",
+      "faits": [
+        "JEU-07",
+        "CER-05",
+        "CER-06"
+      ],
+      "avis": "conforme",
+      "note": "Reformulé le 24/12/2026, avant : « Bras écartés, on plane : l'élan vers l'avant se maintient et la descente ralentit, comme pour un oiseau planeur. » En T : sur les côtés, pas devant soi.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Une main plus haute que l'autre, et l'on tourne.",
+      "faits": [
+        "JEU-08"
+      ],
+      "avis": "conforme",
+      "note": "On tourne du côté de la main la plus basse.",
+      "proposition": ""
+    },
+    {
+      "phrase": "L'horizon, lui, reste droit, pour limiter le mal des transports, la cinétose.",
+      "faits": [
+        "JEU-09",
+        "PUB-08"
+      ],
+      "avis": "conforme",
+      "note": "« Cinétose » est bien le nom du mal des transports. « Pour limiter » dit une intention ; l'effet n'a pas été mesuré dans ce jeu.",
+      "proposition": ""
+    },
+    {
+      "phrase": "Le geste reste humain.",
+      "faits": [],
+      "avis": "récit",
+      "note": "",
+      "proposition": ""
+    },
+    {
+      "phrase": "Le vol, lui, se rapproche de celui que l'on imagine.",
+      "faits": [],
+      "avis": "récit",
+      "note": "",
+      "proposition": ""
+    }
+  ]
+}

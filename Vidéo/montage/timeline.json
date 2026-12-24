@@ -1,0 +1,845 @@
+{
+ "duree_cible_s": 361.45,
+ "duree_max_s": 400,
+ "rushs": {
+  "A": "rushs/2026-12-17 12-03-08.mkv",
+  "D": "rushs/2026-12-17 12-59-34.mkv",
+  "E": "rushs/2026-12-17 13-14-42.mkv",
+  "C": "rushs/simulation_2026-12-23_partie_continue.mkv"
+ },
+ "voix": {
+  "fichiers": {
+   "demo": {
+    "chemin": "narration/voix_may.mp3",
+    "clics": [
+     [
+      76.55,
+      76.62
+     ]
+    ]
+   },
+   "intro": {
+    "chemin": "exports/_travail/voix_intro_v2.wav",
+    "prete": 2.0
+   }
+  },
+  "baisse_db": 10,
+  "fondu": 0.3,
+  "gain_jeu": 2,
+  "phrases": [
+   {
+    "plan": 1,
+    "t": 0.7,
+    "de": 2.94,
+    "a": 4.52,
+    "txt": "Bienvenue dans Bird Flight."
+   },
+   {
+    "plan": 17,
+    "src": "intro",
+    "t": 0,
+    "de": 0,
+    "a": 143.9,
+    "txt": "Introduction : du vol de l'oiseau au vol en VR (piste montée par scripts/voix_intro_v2.py)."
+   },
+   {
+    "plan": 17,
+    "t": 144.9,
+    "de": 4.67,
+    "a": 10.2,
+    "txt": "Aujourd'hui, vous êtes un oiseau, et ces trois petits oisillons comptent sur vous pour leur trouver de quoi manger."
+   },
+   {
+    "plan": 3,
+    "t": 4.0,
+    "de": 10.68,
+    "a": 12.6,
+    "txt": "Vous les entendez ? Ils ont déjà faim."
+   },
+   {
+    "plan": 3,
+    "t": 8.4,
+    "de": 13.28,
+    "a": 16.55,
+    "txt": "Allez, on déploie ces ailes et on prend son envol."
+   },
+   {
+    "plan": 4,
+    "t": 1.2,
+    "de": 16.9,
+    "a": 23.25,
+    "txt": "À chaque battement, les manettes vibrent, et le bruit du vent s'intensifie à mesure que vous prenez de la vitesse."
+   },
+   {
+    "plan": 4,
+    "t": 10.3,
+    "de": 31.75,
+    "a": 37.6,
+    "txt": "Le terrain est plutôt vaste. Heureusement, une mini-carte vous indique où se trouve votre nid."
+   },
+   {
+    "plan": 22,
+    "t": 3.0,
+    "de": 37.79,
+    "a": 46.92,
+    "txt": "Les petites particules qui défilent autour de vous permettent aussi de mieux ressentir votre vitesse et la circulation de l'air autour de vos ailes."
+   },
+   {
+    "plan": 18,
+    "t": 1.3,
+    "de": 47.7,
+    "a": 60.2,
+    "txt": "Bon, il ne faudrait pas oublier pourquoi nous sommes partis. Ouvrez l'œil : des vers de terre se cachent un peu partout dans cet environnement et ont été générés aléatoirement dans le décor.",
+    "pauses": [
+     [
+      55.84,
+      56.54
+     ]
+    ]
+   },
+   {
+    "plan": 20,
+    "t": 6.2,
+    "de": 69.26,
+    "a": 78.38,
+    "txt": "Ah, en voilà ! Approchez-vous, visez-le avec votre bec et prononcez le cri de l'oiseau, « Hi », pour l'attraper."
+   },
+   {
+    "plan": 20,
+    "t": 21.1,
+    "de": 78.69,
+    "a": 81.32,
+    "txt": "Et hop, un premier ver dans le bec."
+   },
+   {
+    "plan": 20,
+    "t": 27.8,
+    "de": 81.87,
+    "a": 85.02,
+    "txt": "Mais attention, tous les vers ne sont pas bons à manger."
+   },
+   {
+    "plan": 20,
+    "t": 37.9,
+    "de": 85.6,
+    "a": 90.14,
+    "txt": "Oups, celui-ci était malade. Les couleurs changent, la vision devient floue",
+    "sortie": 0.06
+   },
+   {
+    "plan": 20,
+    "t": 50.7,
+    "de": 91.71,
+    "a": 94.65,
+    "txt": "Et tout ça pour aucun ver à rapporter au nid."
+   },
+   {
+    "plan": 21,
+    "t": 13.7,
+    "de": 95.61,
+    "a": 100.95,
+    "txt": "Ah bon, cette fois-ci, nous avons trouvé quelque chose de bien plus intéressant : un super ver."
+   },
+   {
+    "plan": 21,
+    "t": 20.2,
+    "de": 101.1,
+    "a": 106.83,
+    "txt": "Il bouge, il est beaucoup plus gros et, à lui seul, il permet de nourrir les trois oisillons."
+   },
+   {
+    "plan": 21,
+    "t": 36.4,
+    "de": 107.19,
+    "a": 107.98,
+    "txt": "Jackpot !"
+   },
+   {
+    "plan": 21,
+    "t": 37.8,
+    "de": 108.14,
+    "a": 112.3,
+    "txt": "Maintenant que notre bec est plein, il est temps de rentrer à la maison."
+   },
+   {
+    "plan": 21,
+    "t": 45.2,
+    "de": 112.54,
+    "a": 118.22,
+    "txt": "La mini-carte nous indique la direction du nid, mais aussi sa distance et la différence d'altitude."
+   },
+   {
+    "plan": 11,
+    "t": 2.5,
+    "de": 118.94,
+    "a": 122.02,
+    "txt": "Encore quelques battements d'ailes, nous y sommes presque."
+   },
+   {
+    "plan": 11,
+    "t": 6.0,
+    "de": 122.71,
+    "a": 123.4,
+    "txt": "À table !"
+   },
+   {
+    "plan": 11,
+    "t": 7.2,
+    "de": 123.79,
+    "a": 128.9,
+    "txt": "Visez un oisillon et prononcez de nouveau « Hi » pour lui donner un ver."
+   },
+   {
+    "plan": 12,
+    "t": 11.1,
+    "de": 129.01,
+    "a": 134.7,
+    "txt": "Le compteur s'actualise, et l'oiseau, enfin rassasié, arrête de piailler."
+   },
+   {
+    "plan": 23,
+    "t": 1.2,
+    "de": 136.0,
+    "a": 144.2,
+    "txt": "Il nous reste un dernier petit affamé à nourrir. Un dernier effort et notre mission sera accomplie."
+   },
+   {
+    "plan": 13,
+    "t": 11.9,
+    "de": 144.38,
+    "a": 144.9,
+    "txt": "Bon."
+   },
+   {
+    "plan": 13,
+    "t": 12.7,
+    "de": 146.2,
+    "a": 151.55,
+    "txt": "Et voilà : trois oisillons nourris, un nid bien tranquille, mission accomplie."
+   }
+  ]
+ },
+ "plans": [
+  {
+   "id": 1,
+   "type": "carton",
+   "duree": 3.3,
+   "texte": "{\\fs150}Bird Flight\\N{\\fs82}Maryne Comblat & May Lajnef\\NRV01"
+  },
+  {
+   "id": 17,
+   "type": "film",
+   "fichier": "exports/_travail/intro/intro_v2.mp4",
+   "de": 0,
+   "a": 147.0,
+   "fond": {
+    "src": "C",
+    "extraits": [
+     [
+      1,
+      24.5
+     ],
+     [
+      126,
+      140.5
+     ],
+     [
+      27.5,
+      53
+     ],
+     [
+      101.5,
+      111.5
+     ],
+     [
+      56.5,
+      73
+     ],
+     [
+      114,
+      125.5
+     ],
+     [
+      3,
+      24.5
+     ],
+     [
+      142.5,
+      152
+     ],
+     [
+      30,
+      50
+     ],
+     [
+      114,
+      140.5
+     ],
+     [
+      58,
+      73
+     ]
+    ],
+    "fondu": 2,
+    "gain": 2,
+    "entree": 1.5
+   }
+  },
+  {
+   "id": 3,
+   "type": "rush",
+   "src": "A",
+   "de": 614.9,
+   "a": 626.7,
+   "cadre": "plein",
+   "enchaine": 0.5,
+   "gain": 0.5,
+   "son": {
+    "marge": 0,
+    "vent": false,
+    "bas": [
+     [
+      614.9,
+      615.5
+     ],
+     [
+      623.1,
+      623.7
+     ],
+     [
+      624.35,
+      624.95
+     ]
+    ]
+   },
+   "notes": [
+    {
+     "t": 4.0,
+     "d": 3.5,
+     "cat": "SON",
+     "txt": "Les oisillons piaillent\\Ntant qu'ils ont faim"
+    },
+    {
+     "t": 7.6,
+     "d": 4,
+     "cat": "VISUEL",
+     "txt": "Compteurs : vers dans le bec,\\Noisillons nourris"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "type": "rush",
+   "src": "A",
+   "de": 626.7,
+   "a": 641.8,
+   "cadre": "plein",
+   "notes": [
+    {
+     "t": 0.3,
+     "d": 5.7,
+     "cat": "HAPTIQUE",
+     "txt": "Les deux manettes vibrent\\Nà chaque battement"
+    },
+    {
+     "t": 6.2,
+     "d": 4.0,
+     "cat": "SON",
+     "txt": "Le vent suit la vitesse"
+    },
+    {
+     "t": 10.4,
+     "d": 4.6,
+     "cat": "VISUEL",
+     "txt": "Minimap : direction\\Net distance du nid"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "type": "rush",
+   "src": "E",
+   "de": 328.5,
+   "a": 340.7,
+   "cadre": "large",
+   "retouche": {
+    "fichier": "exports/_travail/plan22/score.mkv",
+    "debut": 324.5,
+    "x": 650,
+    "y": 926
+   },
+   "enchaine": 0.6,
+   "notes": [
+    {
+     "t": 0.6,
+     "d": 3.3,
+     "cat": "INFO",
+     "txt": "Virage : une main\\Nplus haute que l'autre"
+    },
+    {
+     "t": 4.0,
+     "d": 7.5,
+     "cat": "VISUEL",
+     "txt": "Des particules donnent\\Nla sensation de vitesse"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "type": "rush",
+   "src": "C",
+   "de": 22.5,
+   "a": 36.2,
+   "cadre": "plein",
+   "enchaine": 0.25,
+   "gain": 5,
+   "son": {
+    "sans_voix": true
+   }
+  },
+  {
+   "id": 20,
+   "type": "rush",
+   "src": "C",
+   "de": 60.8,
+   "a": 114.8,
+   "cadre": "plein",
+   "enchaine": 0.5,
+   "gain": 5,
+   "son": {
+    "sans_voix": true,
+    "jeu": [
+     [
+      80.0,
+      81.1
+     ],
+     [
+      96.5,
+      97.4
+     ]
+    ],
+    "jeu_db": -4,
+    "poses": [
+     [
+      74.5,
+      0.45
+     ],
+     [
+      94.66,
+      0.45
+     ]
+    ]
+   },
+   "hi_ajoutes": [
+    {
+     "t": 18.4,
+     "src": "E",
+     "de": 286.94,
+     "a": 287.12,
+     "niveau": -10
+    },
+    {
+     "t": 34.93,
+     "src": "A",
+     "de": 125.355,
+     "a": 126.0,
+     "niveau": -12
+    }
+   ],
+   "loupes": [
+    {
+     "t": 17.5,
+     "d": 9.0,
+     "zone": [
+      745,
+      908,
+      435,
+      62
+     ],
+     "vers": [
+      1040,
+      110,
+      820
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "t": 5.2,
+     "d": 4.5,
+     "cat": "INFO",
+     "txt": "Ver repéré :\\Ndescente"
+    },
+    {
+     "t": 19.23,
+     "d": 3.1,
+     "cat": "VISUEL",
+     "txt": "Viseur vert :\\Nle jeu écoute"
+    },
+    {
+     "t": 22.4,
+     "d": 4.1,
+     "cat": "SON",
+     "txt": "Un son confirme\\Nla capture : +1 ver"
+    },
+    {
+     "t": 35.75,
+     "d": 3.2,
+     "cat": "SON",
+     "txt": "Un son signale\\Nle ver malade"
+    },
+    {
+     "t": 39.2,
+     "d": 7,
+     "cat": "VISUEL",
+     "txt": "Flou et couleurs\\Nchangeantes"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "type": "rush",
+   "src": "C",
+   "de": 122.8,
+   "a": 171.5,
+   "cadre": "plein",
+   "enchaine": 0.5,
+   "gain": 5,
+   "son": {
+    "sans_voix": true,
+    "jeu": [
+     [
+      157.48,
+      158.6
+     ]
+    ],
+    "jeu_db": -4,
+    "poses": [
+     [
+      153.2,
+      0.45
+     ]
+    ]
+   },
+   "hi_ajoutes": [
+    {
+     "t": 33.9,
+     "src": "E",
+     "de": 93.6,
+     "a": 93.88,
+     "niveau": -10
+    }
+   ],
+   "loupes": [
+    {
+     "t": 1.5,
+     "d": 5.2,
+     "zone": [
+      745,
+      908,
+      435,
+      62
+     ],
+     "vers": [
+      1040,
+      110,
+      820
+     ]
+    },
+    {
+     "t": 33.2,
+     "d": 9.5,
+     "zone": [
+      745,
+      908,
+      435,
+      62
+     ],
+     "vers": [
+      1040,
+      110,
+      820
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "t": 1.5,
+     "d": 5.2,
+     "cat": "INFO",
+     "txt": "Ver malade :\\Naucun point gagné"
+    },
+    {
+     "t": 13.7,
+     "d": 5.5,
+     "cat": "INFO",
+     "txt": "Super ver :\\Nil rampe en continu"
+    },
+    {
+     "t": 34.75,
+     "d": 3.2,
+     "cat": "SON",
+     "txt": "Un son confirme\\Nla capture"
+    },
+    {
+     "t": 38.0,
+     "d": 4.7,
+     "cat": "VISUEL",
+     "txt": "Super ver : +3,\\Nmaximum 3 dans le bec"
+    },
+    {
+     "t": 44.4,
+     "d": 4.2,
+     "cat": "VISUEL",
+     "txt": "Minimap : distance\\Net hauteur du nid"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "type": "rush",
+   "src": "E",
+   "de": 128.5,
+   "a": 138.0,
+   "cadre": "carre_plein",
+   "enchaine": 0.25,
+   "notes": [
+    {
+     "t": 1.5,
+     "d": 5.5,
+     "cat": "INFO",
+     "txt": "Retour à l'arbre\\Ndu nid"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "type": "rush",
+   "src": "E",
+   "de": 283.0,
+   "a": 299.9,
+   "cadre": "large",
+   "son": {
+    "marge": 0,
+    "vent": false,
+    "hi": [
+     [
+      286.9,
+      287.12
+     ],
+     [
+      290.85,
+      291.05
+     ]
+    ],
+    "jeu": [
+     [
+      288.55,
+      290.6
+     ],
+     [
+      291.75,
+      293.9
+     ]
+    ],
+    "piaf": [
+     [
+      283.0,
+      283.6
+     ],
+     [
+      285.5,
+      286.1
+     ],
+     [
+      295.9,
+      300.6
+     ]
+    ],
+    "bas": [
+     [
+      283.6,
+      285.5
+     ],
+     [
+      286.1,
+      295.9
+     ]
+    ],
+    "essai": [
+     [
+      288.2,
+      288.58
+     ],
+     [
+      293.0,
+      293.26
+     ]
+    ]
+   },
+   "loupes": [
+    {
+     "t": 4.7,
+     "d": 12.2,
+     "zone": [
+      355,
+      930,
+      410,
+      60
+     ],
+     "vers": [
+      1020,
+      880,
+      820
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "t": 0.3,
+     "d": 5.2,
+     "cat": "VOIX",
+     "txt": "Dire « Hi »\\Npour nourrir"
+    },
+    {
+     "t": 5.7,
+     "d": 3.0,
+     "cat": "SON",
+     "txt": "Un son confirme\\Nle repas"
+    },
+    {
+     "t": 8.8,
+     "d": 5,
+     "cat": "VISUEL",
+     "txt": "Un ver en moins dans le bec,\\Nun oisillon nourri en plus"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "type": "rush",
+   "src": "E",
+   "de": 304.8,
+   "a": 310.5,
+   "cadre": "large",
+   "enchaine": 0.4,
+   "son": {
+    "bas": [
+     [
+      303.8,
+      306.7
+     ]
+    ]
+   }
+  },
+  {
+   "id": 13,
+   "type": "rush",
+   "src": "E",
+   "de": 400.0,
+   "a": 414.6,
+   "cadre": "large",
+   "son": {
+    "demucs": true,
+    "hi": [
+     [
+      408.55,
+      408.8
+     ]
+    ],
+    "jeu": [
+     [
+      409.5,
+      411.7
+     ]
+    ],
+    "piaf": [
+     [
+      407.6,
+      414.6
+     ]
+    ],
+    "essai": [
+     [
+      409.78,
+      410.04,
+      true
+     ]
+    ]
+   },
+   "enchaine": 0.6,
+   "loupes": [
+    {
+     "t": 6.3,
+     "d": 8.3,
+     "sombre": true,
+     "ciel": [
+      [
+       7.4,
+       8.4
+      ],
+      [
+       10.2,
+       11.7
+      ]
+     ],
+     "zone": [
+      355,
+      930,
+      410,
+      60
+     ],
+     "vers": [
+      1020,
+      880,
+      820
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "t": 6.2,
+     "d": 3.2,
+     "cat": "VOIX",
+     "txt": "Dernier « Hi »"
+    },
+    {
+     "t": 9.5,
+     "d": 3.9,
+     "cat": "SON",
+     "txt": "Son de victoire"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "type": "rush",
+   "src": "E",
+   "de": 415.95,
+   "a": 418.9,
+   "cadre": "large",
+   "son": {
+    "marge": 0,
+    "vent": false,
+    "tout": [
+     [
+      415.95,
+      418.9
+     ]
+    ]
+   }
+  },
+  {
+   "id": 15,
+   "type": "carton",
+   "duree": 6.0,
+   "ambiance": {
+    "pos": 50.7,
+    "niveau": 1.9,
+    "entree": 1.2,
+    "sortie": 3.5
+   },
+   "texte": "{\\fs150}Bird Flight\\N{\\fs82}Maryne Comblat & May Lajnef\\NUniversité de Technologie de Compiègne, RV01"
+  }
+ ]
+}

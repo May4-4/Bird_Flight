@@ -1,0 +1,608 @@
+{
+  "sources": {
+    "CERIMES": {
+      "titre": "Le Vol des oiseaux, CERIMES, 1974 (responsable scientifique : Marcel Roger), 17:33",
+      "url": "https://www.canal-u.tv/chaines/cerimes/animaux/le-vol-des-oiseaux",
+      "parcouru": "Commentaire entier, de 0:00 à 17:33, par transcription automatique. Horaires à ±2 s.",
+      "reste": "Images non vérifiées plan par plan. Passage flou de la transcription : 5:20 – 5:32 (décrochage)."
+    },
+    "CURIO": {
+      "titre": "La VRAIE raison qui fait que les oiseaux peuvent voler !",
+      "url": "https://www.youtube.com/watch?v=aGf_JK1-EKA",
+      "parcouru": "Sous-titres automatiques entiers, de 0:00 à 7:43.",
+      "reste": "Reste de la chaîne https://www.youtube.com/@CURIO-documentaires : aucune autre vidéo identifiée. Page de consentement de YouTube bloquée ; la recherche web ne trouve pas la chaîne. Il faudrait une liste de titres et de liens fournie par l'utilisatrice."
+    },
+    "JEU": {
+      "titre": "Bird Flight : XRBirdControllerV2.cs et scène ground",
+      "url": "C:/Users/LAJNEF/Documents/P26/SR10/Bird_Flight",
+      "parcouru": "Contrôleur entier, réglages de la scène ground, version du 8 décembre (commit 0df2942, scène TestVol2).",
+      "reste": "Rien n'a été testé en jeu ni au casque."
+    },
+    "AUTRICE": {
+      "titre": "Récit et intentions de l'autrice",
+      "url": "narration/texte_intro_v2.md",
+      "parcouru": "Texte de l'introduction, version 2.",
+      "reste": ""
+    },
+    "PUBLICATION": {
+      "titre": "Publications et dictionnaires, pour nuancer les autres sources",
+      "url": "Voir chaque fait",
+      "parcouru": "Résumés de recherche web seulement.",
+      "reste": "Lire les articles eux-mêmes ; sites bloqués dans le navigateur intégré (larousse.fr, pmc.ncbi.nlm.nih.gov)."
+    }
+  },
+  "faits": [
+    {
+      "id": "CER-01",
+      "source": "CERIMES",
+      "url": "https://www.canal-u.tv/chaines/cerimes/animaux/le-vol-des-oiseaux",
+      "debut": "0:39",
+      "fin": "1:07",
+      "fait": "Les façons de voler sont très variées : envol brusque, vol acrobatique, vol rapide, vol ample et lent, vol à voile.",
+      "limites": "",
+      "statut": "sûr",
+      "preuve": "transcription"
+    },
+    {
+      "id": "CER-02",
+      "source": "CERIMES",
+      "url": "https://www.canal-u.tv/chaines/cerimes/animaux/le-vol-des-oiseaux",
+      "debut": "1:07",
+      "fin": "1:20",
+      "fait": "Pour compenser leur poids, les oiseaux ont besoin d'une force dirigée vers le haut, la portance.",
+      "limites": "Le film l'attribue surtout à l'aile ; voir CER-12 pour la queue.",
+      "statut": "sûr",
+      "preuve": "transcription"
+    },
+    {
+      "id": "CER-03",
+      "source": "CERIMES",
+      "url": "https://www.canal-u.tv/chaines/cerimes/animaux/le-vol-des-oiseaux",
+      "debut": "3:59",
+      "fin": "4:20",
+      "fait": "L'air en mouvement autour de l'aile crée une pression plus faible au-dessus qu'en dessous ; cette différence donne la portance.",
+      "limites": "Le film l'illustre par un tube resserré (Venturi) : c'est une analogie, pas une explication complète.",
+      "statut": "nuancé",
+      "preuve": "transcription"
+    },
+    {
+      "id": "CER-04",
+      "source": "CERIMES",
+      "url": "https://www.canal-u.tv/chaines/cerimes/animaux/le-vol-des-oiseaux",
+      "debut": "5:54",
+      "fin": "6:28",
+      "fait": "Quatre forces agissent : la portance s'oppose au poids, la force propulsive s'oppose à la traînée.",
+      "limites": "",
+      "statut": "sûr",
+      "preuve": "transcription"
+    },
+    {
+      "id": "CER-05",
+      "source": "CERIMES",
+      "url": "https://www.canal-u.tv/chaines/cerimes/animaux/le-vol-des-oiseaux",
+      "debut": "6:41",
+      "fin": "7:00",
+      "fait": "En vol plané, l'oiseau tient ses ailes étendues grâce aux muscles pectoraux, avec de petits mouvements d'ajustement.",
+      "limites": "Les ailes ne sont donc pas totalement immobiles.",
+      "statut": "sûr",
+      "preuve": "transcription"
+    },
+    {
+      "id": "CER-06",
+      "source": "CERIMES",
+      "url": "https://www.canal-u.tv/chaines/cerimes/animaux/le-vol-des-oiseaux",
+      "debut": "7:20",
+      "fin": "7:25",
+      "fait": "En vol plané, l'énergie du mouvement vient de l'altitude perdue sous l'effet du poids.",
+      "limites": "Vaut sans courant d'air ascendant.",
+      "statut": "sûr",
+      "preuve": "transcription"
+    },
+    {
+      "id": "CER-07",
+      "source": "CERIMES",
+      "url": "https://www.canal-u.tv/chaines/cerimes/animaux/le-vol-des-oiseaux",
+      "debut": "8:07",
+      "fin": "8:24",
+      "fait": "Un courant d'air ascendant peut compenser la descente d'un oiseau qui plane, ou le faire monter.",
+      "limites": "Le jeu n'a pas de courant ascendant.",
+      "statut": "sûr",
+      "preuve": "transcription"
+    },
+    {
+      "id": "CER-08",
+      "source": "CERIMES",
+      "url": "https://www.canal-u.tv/chaines/cerimes/animaux/le-vol-des-oiseaux",
+      "debut": "8:54",
+      "fin": "9:07",
+      "fait": "Les goélands prennent leur élan par bonds successifs avant de décoller.",
+      "limites": "",
+      "statut": "sûr",
+      "preuve": "transcription"
+    },
+    {
+      "id": "CER-09",
+      "source": "CERIMES",
+      "url": "https://www.canal-u.tv/chaines/cerimes/animaux/le-vol-des-oiseaux",
+      "debut": "9:42",
+      "fin": "9:50",
+      "fait": "Quand l'aile s'abaisse, elle porte l'oiseau et le propulse.",
+      "limites": "",
+      "statut": "sûr",
+      "preuve": "transcription"
+    },
+    {
+      "id": "CER-10",
+      "source": "CERIMES",
+      "url": "https://www.canal-u.tv/chaines/cerimes/animaux/le-vol-des-oiseaux",
+      "debut": "9:50",
+      "fin": "9:58",
+      "fait": "Quand l'aile remonte, elle porte moins et ne propulse pas ; l'oiseau perd peu d'altitude.",
+      "limites": "Vol de croisière. Autres espèces et vol lent : PUB-03.",
+      "statut": "nuancé",
+      "preuve": "transcription"
+    },
+    {
+      "id": "CER-11",
+      "source": "CERIMES",
+      "url": "https://www.canal-u.tv/chaines/cerimes/animaux/le-vol-des-oiseaux",
+      "debut": "15:22",
+      "fin": "15:30",
+      "fait": "Le faucon crécerelle garde son équilibre en gauchissant ses ailes ou sa queue.",
+      "limites": "",
+      "statut": "sûr",
+      "preuve": "transcription"
+    },
+    {
+      "id": "CER-12",
+      "source": "CERIMES",
+      "url": "https://www.canal-u.tv/chaines/cerimes/animaux/le-vol-des-oiseaux",
+      "debut": "15:41",
+      "fin": "15:48",
+      "fait": "Chez la pie, la queue augmente la surface qui porte.",
+      "limites": "Les ailes ne sont donc pas toujours seules à porter.",
+      "statut": "sûr",
+      "preuve": "transcription"
+    },
+    {
+      "id": "CER-13",
+      "source": "CERIMES",
+      "url": "https://www.canal-u.tv/chaines/cerimes/animaux/le-vol-des-oiseaux",
+      "debut": "11:42",
+      "fin": "11:51",
+      "fait": "Pour atterrir, le héron étale ses ailes et sa queue afin d'augmenter la traînée.",
+      "limites": "",
+      "statut": "sûr",
+      "preuve": "transcription"
+    },
+    {
+      "id": "CER-14",
+      "source": "CERIMES",
+      "url": "https://www.canal-u.tv/chaines/cerimes/animaux/le-vol-des-oiseaux",
+      "debut": "12:39",
+      "fin": "12:53",
+      "fait": "Chez la cigogne, les grandes plumes s'écartent quand l'aile remonte et offrent moins de résistance à l'air.",
+      "limites": "",
+      "statut": "sûr",
+      "preuve": "transcription"
+    },
+    {
+      "id": "CER-15",
+      "source": "CERIMES",
+      "url": "https://www.canal-u.tv/chaines/cerimes/animaux/le-vol-des-oiseaux",
+      "debut": "7:37",
+      "fin": "7:42",
+      "fait": "Un schéma montre la trajectoire du vol plané comme une pente : une distance parcourue pour une altitude perdue. Leur rapport, noté F, mesure la qualité du plané.",
+      "limites": "Schéma vu à 7:37 et à 7:42 ; début et fin exacts non relevés. Il décrit la trajectoire, pas sa cause.",
+      "statut": "sûr",
+      "preuve": "image"
+    },
+    {
+      "id": "CUR-01",
+      "source": "CURIO",
+      "url": "https://www.youtube.com/watch?v=aGf_JK1-EKA",
+      "debut": "0:17",
+      "fin": "0:46",
+      "fait": "Des os d'oiseaux sont creux et contiennent de l'air.",
+      "limites": "La vidéo généralise à tous les os et à tous les oiseaux : faux, voir PUB-02.",
+      "statut": "nuancé",
+      "preuve": "sous-titres"
+    },
+    {
+      "id": "CUR-02",
+      "source": "CURIO",
+      "url": "https://www.youtube.com/watch?v=aGf_JK1-EKA",
+      "debut": "0:17",
+      "fin": "0:39",
+      "fait": "L'air contenu dans les os allégerait beaucoup le corps.",
+      "limites": "Contesté : à masse égale, le squelette de petits oiseaux pèse autant que celui de rongeurs (PUB-01).",
+      "statut": "douteux",
+      "preuve": "sous-titres"
+    },
+    {
+      "id": "CUR-03",
+      "source": "CURIO",
+      "url": "https://www.youtube.com/watch?v=aGf_JK1-EKA",
+      "debut": "0:46",
+      "fin": "1:18",
+      "fait": "À l'expiration, l'air gardé dans les sacs aériens repasse dans les poumons et les alimente une deuxième fois.",
+      "limites": "Simplifié : c'est la part d'air frais mise en réserve qui traverse alors les poumons (PUB-04).",
+      "statut": "sûr",
+      "preuve": "sous-titres"
+    },
+    {
+      "id": "CUR-04",
+      "source": "CURIO",
+      "url": "https://www.youtube.com/watch?v=aGf_JK1-EKA",
+      "debut": "1:18",
+      "fin": "1:43",
+      "fait": "Grâce à ce système, le sang qui alimente les muscles est mieux oxygéné ; à masse égale, ces muscles sont plus performants que les nôtres.",
+      "limites": "La comparaison porte sur l'humain. La vidéo parle des muscles en général, pas des seuls pectoraux.",
+      "statut": "nuancé",
+      "preuve": "sous-titres"
+    },
+    {
+      "id": "CUR-05",
+      "source": "CURIO",
+      "url": "https://www.youtube.com/watch?v=aGf_JK1-EKA",
+      "debut": "1:43",
+      "fin": "1:50",
+      "fait": "Le vol demande des muscles puissants pour battre des ailes.",
+      "limites": "",
+      "statut": "sûr",
+      "preuve": "sous-titres"
+    },
+    {
+      "id": "CUR-06",
+      "source": "CURIO",
+      "url": "https://www.youtube.com/watch?v=aGf_JK1-EKA",
+      "debut": "1:50",
+      "fin": "2:36",
+      "fait": "Pour voler, un humain aurait besoin de pectoraux bien plus développés et d'un corps plus léger, surtout aux jambes ; des ailes ne suffiraient pas.",
+      "limites": "L'argument du squelette léger est discuté (PUB-01) ; celui du poids du corps tient.",
+      "statut": "sûr",
+      "preuve": "sous-titres"
+    },
+    {
+      "id": "CUR-07",
+      "source": "CURIO",
+      "url": "https://www.youtube.com/watch?v=aGf_JK1-EKA",
+      "debut": "4:01",
+      "fin": "4:17",
+      "fait": "L'air irait plus vite au-dessus de l'aile parce que le chemin y est plus long.",
+      "limites": "Explication fausse, à ne jamais reprendre : rien n'oblige les deux filets d'air à arriver ensemble.",
+      "statut": "rejeté",
+      "preuve": "sous-titres"
+    },
+    {
+      "id": "CUR-08",
+      "source": "CURIO",
+      "url": "https://www.youtube.com/watch?v=aGf_JK1-EKA",
+      "debut": "6:06",
+      "fin": "6:15",
+      "fait": "Les oiseaux orientent leurs ailes et leur queue pour changer de trajectoire.",
+      "limites": "",
+      "statut": "sûr",
+      "preuve": "sous-titres"
+    },
+    {
+      "id": "CUR-09",
+      "source": "CURIO",
+      "url": "https://www.youtube.com/watch?v=aGf_JK1-EKA",
+      "debut": "6:22",
+      "fin": "6:47",
+      "fait": "En V, chaque oiseau profite des remous d'air de celui qui le précède et se fatigue moins ; le premier est relayé.",
+      "limites": "",
+      "statut": "sûr",
+      "preuve": "sous-titres"
+    },
+    {
+      "id": "JEU-01",
+      "source": "JEU",
+      "url": "Assets/Scenes/ground.unity:889",
+      "debut": "",
+      "fin": "",
+      "fait": "La scène utilise le mode « Classique », pas le mode « Planeur ».",
+      "limites": "",
+      "statut": "sûr",
+      "preuve": "code"
+    },
+    {
+      "id": "JEU-02",
+      "source": "JEU",
+      "url": "Assets/Scripts/XRBirdControllerV2.cs:309-331",
+      "debut": "",
+      "fin": "",
+      "fait": "Un battement compte quand les deux mains descendent ensemble d'une part suffisante du bras ; sa force croît avec l'amplitude rapportée à la taille des bras.",
+      "limites": "Un geste trop petit est ignoré.",
+      "statut": "sûr",
+      "preuve": "code"
+    },
+    {
+      "id": "JEU-03",
+      "source": "JEU",
+      "url": "Assets/Scripts/XRBirdControllerV2.cs:263-264",
+      "debut": "",
+      "fin": "",
+      "fait": "La taille des bras est estimée d'après la hauteur des yeux au lancement.",
+      "limites": "Estimation, le joueur étant assis ; ce n'est pas une mesure du bras.",
+      "statut": "sûr",
+      "preuve": "code"
+    },
+    {
+      "id": "JEU-04",
+      "source": "JEU",
+      "url": "Assets/Scripts/XRBirdControllerV2.cs:626-635 ; Assets/Scenes/ground.unity:903-908",
+      "debut": "",
+      "fin": "",
+      "fait": "Chaque battement pousse vers le haut et vers l'avant ; la poussée vers le haut est trois fois plus forte (30 contre 10 m/s²).",
+      "limites": "Montée plafonnée à 5 m/s : si l'oiseau monte déjà vite, le gain vers le haut peut devenir plus petit que le gain vers l'avant. L'avant est la direction du regard. Mesuré en jeu dans l'éditeur le 24/12/2026.",
+      "statut": "sûr",
+      "preuve": "code"
+    },
+    {
+      "id": "JEU-05",
+      "source": "JEU",
+      "url": "Assets/Scenes/ground.unity:909 ; Assets/Scripts/XRBirdControllerV2.cs:733-741",
+      "debut": "",
+      "fin": "",
+      "fait": "Gravité de 3 m/s², soit la moitié de celle du 8 décembre et moins du tiers de la gravité terrestre.",
+      "limites": "",
+      "statut": "sûr",
+      "preuve": "code"
+    },
+    {
+      "id": "JEU-06",
+      "source": "JEU",
+      "url": "Assets/Scripts/XRBirdControllerV2.cs:733-741 ; Assets/Scenes/ground.unity:911",
+      "debut": "",
+      "fin": "",
+      "fait": "Entre deux battements, sans les bras en T, la vitesse avant baisse lentement, d'environ 14 % par seconde.",
+      "limites": "La vitesse n'est donc pas gardée intacte, et ce n'est pas la gravité allégée qui la conserve.",
+      "statut": "sûr",
+      "preuve": "code"
+    },
+    {
+      "id": "JEU-07",
+      "source": "JEU",
+      "url": "Assets/Scripts/XRBirdControllerV2.cs:506-518,744-757 ; Assets/Scenes/ground.unity:912-916",
+      "debut": "",
+      "fin": "",
+      "fait": "Mains écartées d'au moins un mètre : la vitesse avant rejoint 6 m/s et la descente se stabilise à 0,8 m/s.",
+      "limites": "Le code prévoit aussi une hauteur minimale des mains, mais elle est sans effet dans ground : les manettes ne sont pas sous Camera Offset (testé le 24/12/2026). Bras tendus devant soi, rien ne se passe. L'élan vient du code, pas de l'altitude perdue comme chez l'oiseau.",
+      "statut": "sûr",
+      "preuve": "code"
+    },
+    {
+      "id": "JEU-08",
+      "source": "JEU",
+      "url": "Assets/Scripts/XRBirdControllerV2.cs:357-367,771-777 ; Assets/Scenes/ground.unity:944-946",
+      "debut": "",
+      "fin": "",
+      "fait": "En vol, un écart de hauteur entre les mains fait tourner, du côté de la main la plus basse.",
+      "limites": "Il faut dépasser un petit seuil ; bloqué pendant un battement et au sol.",
+      "statut": "sûr",
+      "preuve": "code"
+    },
+    {
+      "id": "JEU-09",
+      "source": "JEU",
+      "url": "Assets/Scripts/XRBirdControllerV2.cs:241,771-777",
+      "debut": "",
+      "fin": "",
+      "fait": "Le corps ne tourne que sur l'axe vertical : aucun virage ne penche l'horizon.",
+      "limites": "L'horizon suit toujours la tête du joueur s'il la penche.",
+      "statut": "sûr",
+      "preuve": "code"
+    },
+    {
+      "id": "JEU-10",
+      "source": "JEU",
+      "url": "commit 0df2942, Assets/Scenes/TestVol2.unity:796-799 ; XRBirdControllerV2.cs (ApplyPoussee, Chuter)",
+      "debut": "",
+      "fin": "",
+      "fait": "Le 8 décembre, la poussée était la même vers le haut et vers l'avant (20 et 20 m/s²), avec une gravité de 6 m/s². D'après le calcul, un battement maximal montait d'environ 0,5 m, reperdu en moins d'une seconde.",
+      "limites": "Valeurs de la scène TestVol2 ; les valeurs par défaut du script étaient 20 et 10. Calcul refait à partir des formules, pas mesuré en jeu. Le vol plané bras en T existait déjà.",
+      "statut": "sûr",
+      "preuve": "code"
+    },
+    {
+      "id": "JEU-11",
+      "source": "JEU",
+      "url": "Assets/Scenes/ground.unity:903-909 ; Assets/Scripts/XRBirdControllerV2.cs:626-635",
+      "debut": "",
+      "fin": "",
+      "fait": "Avec les réglages actuels, le même battement maximal, à partir de l'arrêt, monte d'environ 5 m, reperdus en près de 4 s.",
+      "limites": "Calcul refait à partir des formules.",
+      "statut": "sûr",
+      "preuve": "code"
+    },
+    {
+      "id": "JEU-12",
+      "source": "JEU",
+      "url": "Assets/Scripts/XRBirdControllerV2.cs:45-46 ; Assets/Scenes/ground.unity:1842,2831",
+      "debut": "",
+      "fin": "",
+      "fait": "Les mains du joueur sont suivies par deux manettes.",
+      "limites": "",
+      "statut": "sûr",
+      "preuve": "code"
+    },
+    {
+      "id": "JEU-13",
+      "source": "JEU",
+      "url": "vol_20261209_175358_battements.csv, _frames.csv, _tests.csv",
+      "debut": "",
+      "fin": "",
+      "fait": "Des mesures de vol ont été enregistrées dans des tableaux de données.",
+      "limites": "Montre des mesures en tableau, pas la méthode de réglage.",
+      "statut": "sûr",
+      "preuve": "code"
+    },
+    {
+      "id": "PUB-01",
+      "source": "PUBLICATION",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2880151",
+      "debut": "",
+      "fin": "",
+      "fait": "Dumont, 2010 : les os d'oiseaux sont plus denses ; à masse égale, le squelette de petits oiseaux pèse autant que celui de rongeurs.",
+      "limites": "Lu seulement à travers un résumé de moteur de recherche : article non ouvert (site bloqué dans le navigateur intégré). Espèces de moins de 400 g.",
+      "statut": "nuancé",
+      "preuve": "publication"
+    },
+    {
+      "id": "PUB-02",
+      "source": "PUBLICATION",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12077225/",
+      "debut": "",
+      "fin": "",
+      "fait": "Les os remplis d'air varient beaucoup selon les espèces, de presque aucun à presque tout le squelette ; ils sont réduits ou absents chez des plongeurs comme les manchots et les plongeons.",
+      "limites": "Lu seulement à travers un résumé de moteur de recherche : article non ouvert (site bloqué dans le navigateur intégré). Pour les plongeurs : résumé de congrès d'O'Connor (sicb.org).",
+      "statut": "nuancé",
+      "preuve": "publication"
+    },
+    {
+      "id": "PUB-03",
+      "source": "PUBLICATION",
+      "url": "https://biewenerlab.oeb.harvard.edu/publications/pigeons-steer-helicopters-and-generate-down-and-upstroke-lift-during-low-speed",
+      "debut": "",
+      "fin": "",
+      "fait": "Ros et al., 2011 : à basse vitesse, l'aile du pigeon produit encore des forces utiles en remontant, environ la moitié de celles de la descente. Le colibri en vol sur place se porte aussi en remontant l'aile.",
+      "limites": "Lu seulement à travers un résumé de moteur de recherche : article non ouvert (site bloqué dans le navigateur intégré). Une étude sur modèle d'aile de pigeon trouve même une poussée vers l'avant.",
+      "statut": "nuancé",
+      "preuve": "publication"
+    },
+    {
+      "id": "PUB-04",
+      "source": "PUBLICATION",
+      "url": "https://www.frontiersin.org/articles/10.3389/fanim.2022.851574",
+      "debut": "",
+      "fin": "",
+      "fait": "Maina, 2022 : les sacs aériens servent de soufflets et n'échangent presque pas d'oxygène ; les poumons reçoivent de l'air frais à l'inspiration et à l'expiration.",
+      "limites": "Lu seulement à travers un résumé de moteur de recherche : article non ouvert (site bloqué dans le navigateur intégré).",
+      "statut": "nuancé",
+      "preuve": "publication"
+    },
+    {
+      "id": "PUB-05",
+      "source": "PUBLICATION",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7033732/",
+      "debut": "",
+      "fin": "",
+      "fait": "Usherwood et al., 2020 : chez des rapaces qui planent, le corps et la queue portent aussi une part du poids.",
+      "limites": "Lu seulement à travers un résumé de moteur de recherche : article non ouvert (site bloqué dans le navigateur intégré).",
+      "statut": "nuancé",
+      "preuve": "publication"
+    },
+    {
+      "id": "PUB-06",
+      "source": "PUBLICATION",
+      "url": "https://www.larousse.fr/dictionnaires/francais/ramage",
+      "debut": "",
+      "fin": "",
+      "fait": "« Ramage » désigne le chant des oiseaux dans les arbres, pas un mouvement de rame.",
+      "limites": "Dictionnaire, lu à travers un résumé de recherche ; le Robert et l'Académie disent la même chose.",
+      "statut": "sûr",
+      "preuve": "publication"
+    },
+    {
+      "id": "PUB-07",
+      "source": "PUBLICATION",
+      "url": "https://planet-vie.ens.fr/node/1177/download/pdf",
+      "debut": "",
+      "fin": "",
+      "fait": "Le vol battu s'appelle aussi « vol ramé ».",
+      "limites": "Lu à travers un résumé de recherche. L'image de la rame est une comparaison : l'aile avance surtout par portance, pas en repoussant l'air comme une rame.",
+      "statut": "sûr",
+      "preuve": "publication"
+    },
+    {
+      "id": "PUB-08",
+      "source": "PUBLICATION",
+      "url": "https://www.frontiersin.org/articles/10.3389/frvir.2020.582095/pdf",
+      "debut": "",
+      "fin": "",
+      "fait": "Hemmerich et al., 2020 : un horizon fixe par rapport au sol réduit le mal des transports provoqué par l'image.",
+      "limites": "Lu seulement à travers un résumé de moteur de recherche : article non ouvert (site bloqué dans le navigateur intégré). N'étudie pas ce jeu ni les virages en vol.",
+      "statut": "nuancé",
+      "preuve": "publication"
+    },
+    {
+      "id": "PUB-09",
+      "source": "PUBLICATION",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3763801",
+      "debut": "",
+      "fin": "",
+      "fait": "Les poumons de l'oiseau gardent presque le même volume ; ce sont les sacs aériens qui se gonflent. À l'expiration, l'air des sacs arrière traverse les poumons et celui des sacs avant ressort.",
+      "limites": "Lu seulement à travers un résumé de moteur de recherche. Schéma général ; le détail varie selon les espèces.",
+      "statut": "nuancé",
+      "preuve": "publication"
+    },
+    {
+      "id": "PUB-10",
+      "source": "PUBLICATION",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10015330/",
+      "debut": "",
+      "fin": "",
+      "fait": "L'os du haut de l'aile est l'os long le plus souvent rempli d'air chez les oiseaux actuels.",
+      "limites": "Lu seulement à travers un résumé de moteur de recherche. Pas vérifié pour le toucan.",
+      "statut": "nuancé",
+      "preuve": "publication"
+    },
+    {
+      "id": "PUB-11",
+      "source": "PUBLICATION",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11864838/",
+      "debut": "",
+      "fin": "",
+      "fait": "Les poumons de l'oiseau sont fixés aux côtes et à la colonne. Des sacs aériens se trouvent en arrière, jusque dans le ventre, d'autres en avant, vers la base du cou.",
+      "limites": "Lu seulement à travers un résumé de moteur de recherche. Les proportions du schéma de la direction artistique ne viennent pas de cette source.",
+      "statut": "nuancé",
+      "preuve": "publication"
+    },
+    {
+      "id": "PUB-12",
+      "source": "PUBLICATION",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3130450",
+      "debut": "",
+      "fin": "",
+      "fait": "Le grand pectoral est le plus gros muscle de l'oiseau ; il s'attache à l'os du haut de l'aile et l'abaisse.",
+      "limites": "Lu seulement à travers un résumé de moteur de recherche.",
+      "statut": "nuancé",
+      "preuve": "publication"
+    },
+    {
+      "id": "PUB-13",
+      "source": "PUBLICATION",
+      "url": "https://oiseaux.net/birds/barn.swallow.html",
+      "debut": "",
+      "fin": "",
+      "fait": "Hirondelle rustique : environ 18 cm de long pour 32 à 34 cm d'envergure. Héron cendré : 90 à 98 cm pour 175 à 195 cm (INPN, https://inpn.mnhn.fr/espece/cd_nom/2506).",
+      "limites": "Lu seulement à travers un résumé de moteur de recherche. Sert à vérifier les proportions des silhouettes.",
+      "statut": "nuancé",
+      "preuve": "publication"
+    },
+    {
+      "id": "PUB-14",
+      "source": "PUBLICATION",
+      "url": "https://www.techno-science.net/fr/definitions/squelette-oiseau ; https://en.wikipedia.org/wiki/Flight_feather",
+      "debut": "",
+      "fin": "",
+      "fait": "L'aile a le même plan que notre bras : humérus, avant-bras (radius et ulna), main réduite. Les grandes plumes s'attachent à la main et à l'avant-bras et participent au profil courbé de l'aile.",
+      "limites": "Lu à travers des résumés de recherche. La main de l'oiseau est réduite et en partie soudée. « Humérus » : jargon, à ne pas dire dans la narration.",
+      "statut": "nuancé",
+      "preuve": "publication"
+    },
+    {
+      "id": "PUB-15",
+      "source": "PUBLICATION",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/vector-balance-of-forces-glider ; https://cob.silverchair.com/jeb/article-pdf/3284090/jexbio_149_1_469.pdf",
+      "debut": "",
+      "fin": "",
+      "fait": "En plané régulier, la portance et la résistance de l'air équilibrent ensemble le poids. La trajectoire descend : la part du poids dirigée le long de cette pente compense la résistance de l'air, et l'altitude perdue fournit l'énergie que cette résistance dissipe.",
+      "limites": "Lu seulement à travers des résumés de moteur de recherche (NASA ; Tucker et Heine, 1990, buse de Harris en soufflerie) : page de la NASA bloquée, article non ouvert. Vaut à vitesse constante et en air calme.",
+      "statut": "nuancé",
+      "preuve": "publication"
+    }
+  ]
+}
