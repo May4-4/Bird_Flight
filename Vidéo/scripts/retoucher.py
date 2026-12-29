@@ -1,4 +1,4 @@
-"""Retouche du score du plan 22 : « 1/3 » et « 2/3 » deviennent « 0/3 » et « 0/3 » (demande de l'utilisatrice).
+"""Retouche du score du plan 22 : « 1/3 » et « 2/3 » deviennent « 0/3 » et « 0/3 » (demandé).
 
 Usage : python -P scripts/retoucher.py
 Écrit exports/_travail/plan22/score.mkv : seulement la petite zone des deux chiffres, sans perte, image par image.

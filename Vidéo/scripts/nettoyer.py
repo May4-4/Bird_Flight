@@ -40,8 +40,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))  # « python -P » ne l
 import separer  # noqa: E402
 from separer import CACHE, RACINE, SR  # noqa: E402
 
-BOUCLE = Path("C:/Users/LAJNEF/Documents/P26/SR10/Bird_Flight/Assets/Nature - Essentials/"
-              "Ambiance_Forest_Birds_Loop_Stereo.wav")
+# Dans le dépôt, Assets/ est à côté de Vidéo/ ; sinon, on cherche le projet Unity dans Documents
+BOUCLE = next((f for f in (d / "Assets/Nature - Essentials/Ambiance_Forest_Birds_Loop_Stereo.wav"
+                           for d in (RACINE.parent, Path.home() / "Documents/P26/SR10/Bird_Flight")) if f.exists()), None)
 VENT_DB = -11.0
 NF, PAS = 1024, 256
 MARGE = 1.0  # secondes lues avant et après le plan

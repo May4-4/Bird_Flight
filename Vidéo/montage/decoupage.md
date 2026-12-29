@@ -2,9 +2,9 @@
 
 Source de vérité du contenu. La version exécutable est `montage/timeline.json` : si l'un change, l'autre aussi.
 
-Vidéo de présentation, non évaluée : le but est le plaisir de visionnage (décision de l'utilisatrice, 23/12/2026). Un ver mis
+Vidéo de présentation, non évaluée : le but est le plaisir de visionnage (décidé le 23/12/2026). Un ver mis
 en valeur est attrapé dans la foulée ; ni « Séquence simulée » ni « Autre partie » à l'écran.
-La nouvelle introduction (2:27,0) lève la limite de 5:30 (décision de l'utilisatrice, 23/12/2026).
+La nouvelle introduction (2:27,0) lève la limite de 5:30 (décidé le 23/12/2026).
 Version précédente : `exports/_travail/timeline_v10.json` et `decoupage_v10.md`.
 
 ## Rushs
@@ -17,7 +17,7 @@ Version précédente : `exports/_travail/timeline_v10.json` et `decoupage_v10.md
 | C | `simulation_2026-12-23_partie_continue.mkv` | plein écran | partie centrale : vol, trois vers, demi-tour. Jouée par script dans Unity ; son du jeu seul |
 
 À ne pas utiliser :
-- `2026-12-08 15-04-22 (1).mkv` : débogage dans l'éditeur, page d'authentification et mails à l'écran. Seul extrait autorisé : l'incrustation
+- `2026-12-08 15-04-22.mkv` : débogage dans l'éditeur (copie sans la connexion ni les mails). Seul extrait utilisé : l'incrustation
   « Premier essai », déjà dans le film d'introduction.
 - `simulation_2026-12-23_partie.mkv` et `simulation_2026-12-22_ver_classique.mkv` : prises simulées non montées (la seconde
   servait jusqu'à la v6).
@@ -54,9 +54,9 @@ Fondus enchaînés, image et son (`enchaine`, 0,25 à 0,6 s) au début des plans
 - 20 → 21 : retire un cycle de couleurs entier (8 s) du ver malade, donc même teinte des deux côtés.
 - 12 → 23 : retire 4,9 s d'attente devant le nid, cadrage presque identique.
 
-Un seul « Hi » par action, celui qui précède l'effet (demande de l'utilisatrice). Essais sans effet rendus muets, image intacte,
+Un seul « Hi » par action, celui qui précède l'effet (demandé). Essais sans effet rendus muets, image intacte,
 car une coupe se verrait près du nid : E 288,25, 293,1 et 409,9.
-« Hi » de la joueuse ajoutés dans la prise C, qui n'en contient pas (demande de l'utilisatrice, champ `hi_ajoutes`). Voix isolée par
+« Hi » de la joueuse ajoutés dans la prise C, qui n'en contient pas (sur demande, champ `hi_ajoutes`). Voix isolée par
 Demucs, posée 0,8 s avant l'effet, le délai du jeu au casque :
 
 | Vidéo | Capture | Source |
@@ -78,7 +78,7 @@ du premier coup.
 
 Loupe : agrandissement encadré des pixels du rush au même instant, légendé « Compteur du jeu, agrandi ».
 Au plan 13, le fond est foncé (`sombre`), car le ciel blanc cachait les chiffres.
-Le score n'est jamais redessiné, sauf dans le plan 22, à la demande de l'utilisatrice (champ `retouche`) : `scripts/retoucher.py` remplace les chiffres « 1 » et « 2 » par les zéros du jeu, pris dans le même rush, et écrit `exports/_travail/plan22/score.mkv`. `monter.py` pose cette petite zone en 1920×1080 avant le cadrage et les fondus. Relancer ce script si les horaires du plan 22 changent ou si le fichier manque. Le curseur de la souris est effacé dans le plan 2 (`masquer`).
+Le score n'est jamais redessiné, sauf dans le plan 22, sur demande (champ `retouche`) : `scripts/retoucher.py` remplace les chiffres « 1 » et « 2 » par les zéros du jeu, pris dans le même rush, et écrit `exports/_travail/plan22/score.mkv`. `monter.py` pose cette petite zone en 1920×1080 avant le cadrage et les fondus. Relancer ce script si les horaires du plan 22 changent ou si le fichier manque. Le curseur de la souris est effacé dans le plan 2 (`masquer`).
 
 ## Introduction (plan 17)
 
@@ -144,7 +144,7 @@ Paroles et bruits retirés (secondes du rush) :
 
 ## Voix off
 
-Enregistrements de l'utilisatrice, jamais modifiés : `narration/voix_may.mp3` (démo) et `narration/voix_may_vol.mp3`
+Enregistrements de la narration, jamais modifiés : `narration/voix_may.mp3` (démo) et `narration/voix_may_vol.mp3`
 (introduction). `voix_may_contexte.mp3` ne sert plus depuis la v11. Calage dans le champ `voix` de `timeline.json`, mixage dans `scripts/voix.py`. Vitesse et hauteur inchangées pour la démo ; voix de
 l'introduction 5 % plus rapide (`voix_intro.py`).
 - Chaque phrase de la démo est ramenée à -16 LUFS ; l'introduction garde son traitement propre.
@@ -210,7 +210,7 @@ Le jeu applique maintenant le maximum de 3 vers dans le bec (`GameManager.maxVer
 
 Aucune capture +1 trouvée dans les rushs au casque (échantillonnés). Le jeu, les vers, le viseur, les sons et le score sont ceux du
 jeu ; les mouvements et le mot « Hi » viennent d'un script. Événements : `exports/_travail/simulation/partie_continue.json`.
-- Montée sans mention à l'écran, par décision de l'utilisatrice.
+- Montée sans mention à l'écran, par choix.
 - Les trois « Hi » entendus sont ceux de la joueuse, dits au casque à d'autres moments (voir plus haut).
 
 Facultatif : 10 s de la joueuse filmée de face, bras en action. Aucun rush ne montre les gestes, et les vibrations ne peuvent être

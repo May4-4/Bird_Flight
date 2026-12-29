@@ -298,7 +298,7 @@ RUSH_A, RUSH_B = 102.6, 110.0
 @lru_cache(1)
 def rush():
     """Les 11 secondes autorisées, recadrées sur l'image du jeu, sans son, en mémoire seulement."""
-    f = RACINE / "rushs/2026-12-08 15-04-22 (1).mkv"
+    f = RACINE / "rushs/2026-12-08 15-04-22.mkv"
     n = int((RUSH_B - RUSH_A) * FPS)
     b = subprocess.run([trouver_ffmpeg(), "-v", "error", "-ss", "345", "-t", "11", "-i", str(f), "-an", "-vf",
                         f"crop=538:562:870:125,setpts=PTS*{(RUSH_B - RUSH_A) / 11},fps={FPS},scale=720:752", "-f", "rawvideo", "-pix_fmt", "bgr24", "-"],

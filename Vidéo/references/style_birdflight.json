@@ -1,0 +1,57 @@
+{
+ "_source": "fiche_style.md (valeurs mesurées sur A22 Kwahka et A25 RWALL-E, puis choisies pour BirdFlight)",
+ "format": {"largeur": 1080, "hauteur": 1920, "fps": 30},
+
+ "coupes": {
+  "pause_max_s": 0.15,
+  "marge_mot_s": 0.04,
+  "segment_min_s": 0.12,
+  "fondu_noir_s": 0.5,
+  "plan_cible_moy_s": 4.9
+ },
+
+ "carton": {
+  "duree_s": 1.8,
+  "fondu_texte_s": 0.5,
+  "police": "C:/Windows/Fonts/segoeuil.ttf",
+  "couleur": "#CFCFCF",
+  "hauteur_majuscule_pct_largeur": 6.1
+ },
+
+ "sous_titres": {
+  "police": "Consolas",
+  "gras": true,
+  "couleur": "#FDFEFF",
+  "contour": "#111411",
+  "epaisseur_contour_px": 4,
+  "ombre_px": 2,
+  "hauteur_majuscule_pct_largeur": 3.9,
+  "position": "bas-centre",
+  "marge_bas_pct": 12,
+  "car_par_ligne_max": 22,
+  "lignes_max": 2
+ },
+
+ "zooms": {
+  "par_10s": 1,
+  "facteur": 1.08,
+  "rampe_s": 1.2
+ },
+
+ "cadrage": {
+  "mode": "bandeau_flou",
+  "ratio_image": 0.8,
+  "flou": 30,
+  "assombrir": -0.18
+ },
+
+ "son": {
+  "voix_lufs_cible": -16,
+  "musique_sous_voix_db": -4,
+  "ducking_db": 2,
+  "jeu_sous_voix_db": -14,
+  "bpm": 83.4,
+  "sortie_lufs": -14,
+  "bruitages": {"whoosh_cartons": true, "whoosh_niveau_db": -10}
+ }
+}

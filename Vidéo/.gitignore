@@ -1,0 +1,22 @@
+# Les rushs restent hors du dépôt (voir PASSATION.md)
+rushs/*
+!rushs/.gitkeep
+__pycache__/
+
+# Brouillons, essais et fichiers recalculés pendant le montage
+exports/brouillon_*.mp4
+exports/controle/
+exports/_travail/sep/
+exports/_travail/voix/
+exports/_travail/intro_essai/
+exports/_travail/intro/toucan_intro.mp4
+exports/_travail/intro/intro_annotee.mp4
+exports/_travail/essais_da/*.png
+exports/_travail/essais_da/*.mp4
+exports/_travail/tableau.*
+exports/_travail/voix_intro.wav
+exports/_travail/*.log
+exports/_travail/decoupage_v*.md
+exports/_travail/timeline_v*.json
+exports/_travail/plan22/*
+!exports/_travail/plan22/score.mkv

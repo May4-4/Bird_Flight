@@ -618,7 +618,7 @@ def saut(ancien, n=400):
 @lru_cache(1)
 def rush():
     """Les 11 secondes autorisées, recadrées sur l'image du jeu, sans son, en mémoire seulement."""
-    f = RACINE / "rushs/2026-12-08 15-04-22 (1).mkv"
+    f = RACINE / "rushs/2026-12-08 15-04-22.mkv"
     b = subprocess.run([oiseaux.trouver_ffmpeg(), "-v", "error", "-ss", "345", "-t", "11", "-i", str(f), "-an", "-vf",
                         "crop=538:562:870:125,setpts=PTS*7.2/11,fps=30,scale=720:752", "-f", "rawvideo", "-pix_fmt", "bgr24", "-"],
                        capture_output=True, check=True).stdout

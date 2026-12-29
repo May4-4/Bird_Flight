@@ -4,7 +4,7 @@ Version 2, après `montage/reponse_da.md`. Texte : `narration/texte_intro_v2.md`
 
 **Intention : suivre un trait de lumière, tracé par des oiseaux, repris par un humain, et qui finit devant nos yeux quand on entre dans le jeu.**
 
-Les points marqués **[choix]** attendent l'utilisatrice (dernière section). En attendant, on suit la recommandation.
+Les points marqués **[choix]** attendent une décision (dernière section). En attendant, on suit la recommandation.
 
 ## Règles communes
 
@@ -143,7 +143,7 @@ Ordre de travail du monteur : **accepté**. Essais Unity courts, puis voix, puis
 
 **Réponses à ses questions.** 1 : moineau, goéland, héron, hirondelle (tableau de la partie 1). 2 : oui, sans la rame, le sens reste complet. 3 : plan du dessin, partie 3.
 
-## Choix de l'utilisatrice
+## Choix à faire
 
 1. **Ciel bleu soutenu ou clair ?** Je recommande le **bleu soutenu** : le trait de lumière s'y voit, l'oiseau aussi.
 2. **Humain : mannequin 3D ou silhouette ?** Je recommande la **silhouette noire tirée du mannequin 3D** : gestes justes, même style que les oiseaux, et l'allure de robot disparaît.

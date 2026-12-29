@@ -1,0 +1,114 @@
+{
+ "part_temps_voix": 0.101,
+ "part_temps_musique": 1.0,
+ "voix_rms_dbfs_mediane": -37.4,
+ "musique_rms_dbfs_pendant_voix": -33.7,
+ "musique_sous_voix_db": 3.7,
+ "musique_rms_dbfs_hors_voix": -35.0,
+ "ducking_db": 1.3,
+ "musique_rms_dbfs_mediane": -34.8,
+ "bpm_beat_track": 136.0,
+ "bpm_autocorrelation": 136.0,
+ "bpm_local_mediane": 123.0,
+ "bpm_local_iqr": [
+  117.5,
+  136.0
+ ],
+ "attaques_fortes": [
+  {
+   "t": 0.09,
+   "force_x_mediane": 6.6,
+   "bref": false,
+   "sur_le_temps": true,
+   "sur_une_coupe": true
+  },
+  {
+   "t": 7.78,
+   "force_x_mediane": 43.0,
+   "bref": true,
+   "sur_le_temps": true,
+   "sur_une_coupe": false
+  },
+  {
+   "t": 20.64,
+   "force_x_mediane": 41.2,
+   "bref": true,
+   "sur_le_temps": true,
+   "sur_une_coupe": false
+  },
+  {
+   "t": 23.01,
+   "force_x_mediane": 34.3,
+   "bref": true,
+   "sur_le_temps": true,
+   "sur_une_coupe": false
+  },
+  {
+   "t": 38.85,
+   "force_x_mediane": 5.8,
+   "bref": false,
+   "sur_le_temps": true,
+   "sur_une_coupe": false
+  },
+  {
+   "t": 43.21,
+   "force_x_mediane": 5.3,
+   "bref": false,
+   "sur_le_temps": true,
+   "sur_une_coupe": false
+  },
+  {
+   "t": 43.58,
+   "force_x_mediane": 6.2,
+   "bref": false,
+   "sur_le_temps": true,
+   "sur_une_coupe": false
+  },
+  {
+   "t": 55.05,
+   "force_x_mediane": 27.3,
+   "bref": true,
+   "sur_le_temps": true,
+   "sur_une_coupe": false
+  },
+  {
+   "t": 62.62,
+   "force_x_mediane": 5.5,
+   "bref": false,
+   "sur_le_temps": true,
+   "sur_une_coupe": true
+  },
+  {
+   "t": 69.29,
+   "force_x_mediane": 26.5,
+   "bref": true,
+   "sur_le_temps": true,
+   "sur_une_coupe": false
+  },
+  {
+   "t": 76.3,
+   "force_x_mediane": 5.7,
+   "bref": false,
+   "sur_le_temps": true,
+   "sur_une_coupe": false
+  },
+  {
+   "t": 101.77,
+   "force_x_mediane": 13.6,
+   "bref": false,
+   "sur_le_temps": true,
+   "sur_une_coupe": false
+  },
+  {
+   "t": 107.67,
+   "force_x_mediane": 16.7,
+   "bref": false,
+   "sur_le_temps": true,
+   "sur_une_coupe": false
+  }
+ ],
+ "nb_attaques_fortes": 13,
+ "nb_sur_coupe": 2,
+ "nb_hors_temps": 0,
+ "part_coupes_avec_attaque": 0.073
+}

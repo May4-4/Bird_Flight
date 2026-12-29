@@ -1,0 +1,156 @@
+[
+ {
+  "t": 0.0,
+  "d": 9.05,
+  "de": 7.23,
+  "a": 18.1,
+  "niveaux_coupe": [
+   -79.5,
+   -76.7
+  ],
+  "txt": "Envol soudain… chaque oiseau a sa manière de voler."
+ },
+ {
+  "t": 9.48,
+  "d": 6.25,
+  "de": 25.32,
+  "a": 33.18,
+  "niveaux_coupe": [
+   -66.9,
+   -78.1
+  ],
+  "txt": "Ils compensent leur poids grâce à une force que l'air exerce vers le haut sur leurs ailes."
+ },
+ {
+  "t": 16.01,
+  "d": 2.31,
+  "de": 36.61,
+  "a": 39.56,
+  "niveaux_coupe": [
+   -70.7,
+   -79.2
+  ],
+  "txt": "Cette force s'appelle en effet la portance."
+ },
+ {
+  "t": 19.09,
+  "d": 10.72,
+  "de": 41.3,
+  "a": 54.64,
+  "niveaux_coupe": [
+   -78.8,
+   -42.8
+  ],
+  "txt": "Quand l'aile s'abaisse… comme on ramerait avec des rames dans un bateau."
+ },
+ {
+  "t": 30.24,
+  "d": 12.09,
+  "de": 73.6,
+  "a": 88.87,
+  "niveaux_coupe": [
+   -75.6,
+   -77.5
+  ],
+  "txt": "Donc quand elle remonte… qui entretient le mouvement."
+ },
+ {
+  "t": 43.09,
+  "d": 16.77,
+  "de": 90.45,
+  "a": 111.12,
+  "niveaux_coupe": [
+   -78.1,
+   -78.5
+  ],
+  "txt": "Tout son corps sert ce geste. Pour un oiseau, on a une structure squelettique particulière… l'effort de battement."
+ },
+ {
+  "t": 60.62,
+  "d": 20.73,
+  "de": 111.25,
+  "a": 135.73,
+  "niveaux_coupe": [
+   -77.1,
+   -77.0
+  ],
+  "txt": "Donner des ailes… l'illusion qu'on imite l'oiseau."
+ },
+ {
+  "t": 81.78,
+  "d": 20.51,
+  "de": 136.28,
+  "a": 161.13,
+  "niveaux_coupe": [
+   -78.2,
+   -78.3
+  ],
+  "txt": "Nos bras se fatiguent… les quatre forces… et bien sûr le poids."
+ },
+ {
+  "t": 102.96,
+  "d": 6.45,
+  "de": 161.97,
+  "a": 168.93,
+  "niveaux_coupe": [
+   -72.1,
+   -72.9
+  ],
+  "txt": "Dans l'un de nos premiers essais… presque aussitôt."
+ },
+ {
+  "t": 110.17,
+  "d": 23.14,
+  "de": 175.77,
+  "a": 204.65,
+  "niveaux_coupe": [
+   -75.1,
+   -78.2
+  ],
+  "txt": "Et donc nous avons gardé les deux rôles de l'aile… ce mouvement de vol."
+ },
+ {
+  "t": 133.89,
+  "d": 7.49,
+  "de": 204.65,
+  "a": 214.72,
+  "niveaux_coupe": [
+   -78.2,
+   -78.2
+  ],
+  "txt": "Abaisser les deux bras… plus ou moins important."
+ },
+ {
+  "t": 141.8,
+  "d": 12.24,
+  "de": 221.78,
+  "a": 235.6,
+  "niveaux_coupe": [
+   -78.6,
+   -78.8
+  ],
+  "txt": "La gravité est allégée… comme pour un oiseau planeur."
+ },
+ {
+  "t": 154.47,
+  "d": 6.35,
+  "de": 235.6,
+  "a": 242.65,
+  "niveaux_coupe": [
+   -78.8,
+   -73.1
+  ],
+  "txt": "Une main plus haute que l'autre… la cinétose."
+ },
+ {
+  "t": 161.39,
+  "d": 6.21,
+  "de": 243.11,
+  "a": 249.93,
+  "niveaux_coupe": [
+   -71.5,
+   -78.7
+  ],
+  "txt": "Donc le geste reste humain… dans notre esprit."
+ }
+]

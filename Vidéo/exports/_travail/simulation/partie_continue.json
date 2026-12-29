@@ -1,0 +1,457 @@
+{
+ "config": {
+  "scenario": "continu",
+  "nom": "final",
+  "dossier": "C:/Users/LAJNEF/Documents/A27/RV01/Vidéo/exports/_travail/simulation/continu",
+  "ffmpeg": "C:/Users/LAJNEF/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-9.1-full_build/bin/ffmpeg.exe",
+  "graine": 1907,
+  "filmer": true,
+  "dureeMax": 172.5,
+  "departFilm": 52.0,
+  "arret": 3.5999999046325684,
+  "instantHi": 12.0,
+  "sansMalade": false,
+  "indiceVer": -1,
+  "azimut": -1.0,
+  "altDepart": 9.0,
+  "reculDepart": 25.0,
+  "fantome": false,
+  "ox": -78.0,
+  "oz": -36.0,
+  "cap": 148.0,
+  "altFilm": 77.0,
+  "graineFilm": 2,
+  "arretA": 1.7000000476837158,
+  "arretB": 2.700000047683716,
+  "arretS": 7.300000190734863,
+  "lx": -116.80000305175781,
+  "lz": 53.400001525878906,
+  "sx": 0.0,
+  "sz": 0.0,
+  "trace": "",
+  "largeur": 1920,
+  "hauteur": 1080,
+  "loinX": 0.0,
+  "loinZ": 150.0
+ },
+ "hiSimules": 3,
+ "commandesVuesParLeJeu": 3,
+ "evenements": [
+  {
+   "t": null,
+   "tJeu": 0.033,
+   "evt": "log",
+   "detail": "[Génération] 60 vers"
+  },
+  {
+   "t": null,
+   "tJeu": 0.033,
+   "evt": "log",
+   "detail": "[Génération] 679 décors placés sur 680"
+  },
+  {
+   "t": null,
+   "tJeu": 1.267,
+   "evt": "reglage",
+   "detail": "graine 1907, sansMalade False, fov 60"
+  },
+  {
+   "t": null,
+   "tJeu": 1.267,
+   "evt": "reglage",
+   "detail": "ver sain déplacé en (-70.21, 0.34, -296.23), ver malade (isSick True) déplacé en (-45.89, 0.34, -252.53)"
+  },
+  {
+   "t": null,
+   "tJeu": 1.267,
+   "evt": "reglage",
+   "detail": "ver lointain placé en (50.76, 0.34, -329.69)"
+  },
+  {
+   "t": null,
+   "tJeu": 1.267,
+   "evt": "reglage",
+   "detail": "ver lointain placé en (12.00, 0.34, -408.00)"
+  },
+  {
+   "t": null,
+   "tJeu": 1.267,
+   "evt": "reglage",
+   "detail": "10 vers proches du trajet éloignés"
+  },
+  {
+   "t": null,
+   "tJeu": 1.267,
+   "evt": "reglage",
+   "detail": "super ver déplacé en (-100.83, 0.00, 58.69), sur le NavMesh : True True"
+  },
+  {
+   "t": null,
+   "tJeu": 1.267,
+   "evt": "reglage",
+   "detail": "joueuse placée en (-78.00, 77.00, -36.00), cap 148"
+  },
+  {
+   "t": 0.0,
+   "tJeu": 6.267,
+   "evt": "film",
+   "detail": "début"
+  },
+  {
+   "t": 12.233,
+   "tJeu": 18.5,
+   "evt": "battement",
+   "detail": "alt 63.3"
+  },
+  {
+   "t": 13.333,
+   "tJeu": 19.6,
+   "evt": "battement",
+   "detail": "alt 63.8"
+  },
+  {
+   "t": 19.833,
+   "tJeu": 26.1,
+   "evt": "battement",
+   "detail": "alt 54.4"
+  },
+  {
+   "t": 20.933,
+   "tJeu": 27.2,
+   "evt": "battement",
+   "detail": "alt 52.7"
+  },
+  {
+   "t": 46.433,
+   "tJeu": 52.7,
+   "evt": "battement",
+   "detail": "alt 12.1"
+  },
+  {
+   "t": 47.833,
+   "tJeu": 54.1,
+   "evt": "battement",
+   "detail": "alt 13.8"
+  },
+  {
+   "t": 61.2,
+   "tJeu": 67.467,
+   "evt": "pilote",
+   "detail": "ver sain à 0.00 m du point prévu"
+  },
+  {
+   "t": 75.2,
+   "tJeu": 81.467,
+   "evt": "pose",
+   "detail": "distance oeil-ver 3.70 m, sol True, ecart au point prévu 2.00 m"
+  },
+  {
+   "t": 79.967,
+   "tJeu": 86.233,
+   "evt": "hi",
+   "detail": "mot reconnu simulé ; rayon sur : worm5 [Worm] à 1.68 m"
+  },
+  {
+   "t": 79.967,
+   "tJeu": 86.233,
+   "evt": "log",
+   "detail": "Commande : Hi (confiance : High)"
+  },
+  {
+   "t": 80.0,
+   "tJeu": 86.267,
+   "evt": "viseur",
+   "detail": "allumé"
+  },
+  {
+   "t": 80.0,
+   "tJeu": 86.267,
+   "evt": "log",
+   "detail": "touche un ver"
+  },
+  {
+   "t": 80.0,
+   "tJeu": 86.267,
+   "evt": "log",
+   "detail": "[Score] vers dans le bec : 1/3"
+  },
+  {
+   "t": 80.0,
+   "tJeu": 86.267,
+   "evt": "log",
+   "detail": "verSound lancé"
+  },
+  {
+   "t": 80.033,
+   "tJeu": 86.3,
+   "evt": "score",
+   "detail": "0 -> 1"
+  },
+  {
+   "t": 80.033,
+   "tJeu": 86.3,
+   "evt": "son",
+   "detail": "Notified 2"
+  },
+  {
+   "t": 85.233,
+   "tJeu": 91.5,
+   "evt": "battement",
+   "detail": "alt 0.0"
+  },
+  {
+   "t": 95.367,
+   "tJeu": 101.633,
+   "evt": "pose",
+   "detail": "distance oeil-ver 4.21 m, sol True, ecart au point prévu 1.50 m"
+  },
+  {
+   "t": 96.467,
+   "tJeu": 102.733,
+   "evt": "hi",
+   "detail": "mot reconnu simulé ; rayon sur : worm5 [Worm] à 2.18 m"
+  },
+  {
+   "t": 96.467,
+   "tJeu": 102.733,
+   "evt": "log",
+   "detail": "Commande : Hi (confiance : High)"
+  },
+  {
+   "t": 96.5,
+   "tJeu": 102.767,
+   "evt": "log",
+   "detail": "touche un ver"
+  },
+  {
+   "t": 96.5,
+   "tJeu": 102.767,
+   "evt": "log",
+   "detail": "le ver est malade!!"
+  },
+  {
+   "t": 96.5,
+   "tJeu": 102.767,
+   "evt": "log",
+   "detail": "verMaladeSound lancé"
+  },
+  {
+   "t": 96.533,
+   "tJeu": 102.8,
+   "evt": "son",
+   "detail": "ok6"
+  },
+  {
+   "t": 100.033,
+   "tJeu": 106.3,
+   "evt": "battement",
+   "detail": "alt 0.0"
+  },
+  {
+   "t": 101.333,
+   "tJeu": 107.6,
+   "evt": "battement",
+   "detail": "alt 2.5"
+  },
+  {
+   "t": 102.733,
+   "tJeu": 109.0,
+   "evt": "battement",
+   "detail": "alt 7.7"
+  },
+  {
+   "t": 104.133,
+   "tJeu": 110.4,
+   "evt": "battement",
+   "detail": "alt 12.7"
+  },
+  {
+   "t": 114.033,
+   "tJeu": 120.3,
+   "evt": "battement",
+   "detail": "alt 14.3"
+  },
+  {
+   "t": 115.433,
+   "tJeu": 121.7,
+   "evt": "battement",
+   "detail": "alt 16.1"
+  },
+  {
+   "t": 125.533,
+   "tJeu": 131.8,
+   "evt": "battement",
+   "detail": "alt 17.6"
+  },
+  {
+   "t": 126.567,
+   "tJeu": 132.833,
+   "evt": "viseur",
+   "detail": "éteint"
+  },
+  {
+   "t": 135.5,
+   "tJeu": 141.767,
+   "evt": "pilote",
+   "detail": "super ver à 114 m, écart au point prévu 8 m"
+  },
+  {
+   "t": 153.833,
+   "tJeu": 160.1,
+   "evt": "pose",
+   "detail": "distance oeil-centre du super ver 11.45 m"
+  },
+  {
+   "t": 157.467,
+   "tJeu": 163.733,
+   "evt": "hi",
+   "detail": "mot reconnu simulé ; rayon sur : SuperWorm [SuperWorm] à 8.79 m"
+  },
+  {
+   "t": 157.467,
+   "tJeu": 163.733,
+   "evt": "log",
+   "detail": "Commande : Hi (confiance : High)"
+  },
+  {
+   "t": 157.5,
+   "tJeu": 163.767,
+   "evt": "viseur",
+   "detail": "allumé"
+  },
+  {
+   "t": 157.5,
+   "tJeu": 163.767,
+   "evt": "log",
+   "detail": "touche le Super Ver!!!!!!!!!!"
+  },
+  {
+   "t": 157.5,
+   "tJeu": 163.767,
+   "evt": "log",
+   "detail": "[Score] vers dans le bec : 3/3"
+  },
+  {
+   "t": 157.5,
+   "tJeu": 163.767,
+   "evt": "log",
+   "detail": "verSound lancé"
+  },
+  {
+   "t": 157.533,
+   "tJeu": 163.8,
+   "evt": "score",
+   "detail": "1 -> 3"
+  },
+  {
+   "t": 157.533,
+   "tJeu": 163.8,
+   "evt": "son",
+   "detail": "Notified 2"
+  },
+  {
+   "t": 162.0,
+   "tJeu": 168.267,
+   "evt": "pilote",
+   "detail": "demi-tour de 117 degrés vers le nid"
+  },
+  {
+   "t": 164.633,
+   "tJeu": 170.9,
+   "evt": "battement",
+   "detail": "alt 0.0"
+  },
+  {
+   "t": 166.0,
+   "tJeu": 172.267,
+   "evt": "battement",
+   "detail": "alt 2.7"
+  },
+  {
+   "t": 167.367,
+   "tJeu": 173.633,
+   "evt": "battement",
+   "detail": "alt 7.6"
+  },
+  {
+   "t": 168.7,
+   "tJeu": 174.967,
+   "evt": "battement",
+   "detail": "alt 12.5"
+  },
+  {
+   "t": 170.067,
+   "tJeu": 176.333,
+   "evt": "battement",
+   "detail": "alt 17.4"
+  },
+  {
+   "t": 171.4,
+   "tJeu": 177.667,
+   "evt": "battement",
+   "detail": "alt 22.3"
+  },
+  {
+   "t": 172.5,
+   "tJeu": 178.733,
+   "evt": "film",
+   "detail": "fin, 5175 images"
+  }
+ ],
+ "rush": "rushs/simulation_2026-12-23_partie_continue.mkv",
+ "effetVerMalade": {
+  "debut": 96.53,
+  "fin": 124.03
+ },
+ "pointsRepereLocal": [
+  "P0;-0.014;-0.04;20.460",
+  "P1;-0.021;0.72;44.220",
+  "P2;3.863;17.92;67.812",
+  "P3;13.458;25.03;89.792",
+  "P4;26.744;25.18;118.084",
+  "P5;34.470;10.08;141.674",
+  "P6;39.444;8.59;173.135",
+  "P7;43.078;8.59;197.175",
+  "P8;46.563;8.59;220.237",
+  "L1;46.434;18.65;317.298",
+  "L2;120.806;45.00;363.167",
+  "P9;53.988;27.45;242.931",
+  "P10;67.273;44.13;260.285",
+  "P11;83.983;44.13;277.510",
+  "P12;101.707;44.15;295.777",
+  "P13;121.427;44.10;316.119",
+  "P14;141.302;95.84;327.574",
+  "P15;155.865;-179.49;311.241",
+  "P16;149.879;-163.73;288.485",
+  "P17;143.156;-163.73;265.444",
+  "P18;136.433;-163.73;242.405",
+  "A;131.297;-163.73;224.816",
+  "P19;132.335;196.27;228.364",
+  "P20;132.335;196.35;228.364",
+  "P21;132.335;230.81;228.364",
+  "P22;124.734;-121.76;223.660",
+  "P23;104.327;-121.76;211.029",
+  "B;87.512;-121.73;200.648",
+  "P24;91.098;238.43;202.840",
+  "P25;91.098;188.87;202.840",
+  "P26;88.617;-171.76;185.584",
+  "P27;83.506;-160.34;157.224",
+  "P28;70.526;-133.85;137.285",
+  "P29;51.419;-132.41;119.795",
+  "P30;32.152;-148.26;99.792",
+  "P31;25.308;-178.42;77.083",
+  "P32;25.423;179.64;51.077",
+  "P33;22.121;-162.38;27.413",
+  "S;-30.813;-156.00;-92.401",
+  "P34;12.716;-156.00;5.345",
+  "P35;3.176;-156.00;-16.077",
+  "P36;-6.587;-156.00;-38.002",
+  "P37;-16.351;-156.00;-59.926",
+  "P38;-26.112;-156.00;-81.847",
+  "F;-26.336;204.01;-82.348",
+  "P39;-26.336;204.01;-82.348",
+  "P40;-26.336;204.04;-82.348",
+  "P41;-26.336;326.20;-82.348",
+  "P42;-31.998;-25.93;-70.700"
+ ]
+}
