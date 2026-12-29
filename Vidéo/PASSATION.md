@@ -7,6 +7,9 @@ Ce fichier résume ce que l'autre session a fait et ce qui reste en cours.
 **Il faut les rushs dans le dossier `rushs/`, sous leur nom exact.** Ils ne sont pas sur GitHub (trop lourds, et certains
 contiennent des conversations) : les demander à l'équipe. Sans eux, `scripts/monter.py` ne peut pas refaire la vidéo.
 
+**`git pull` ne les apporte pas : les ajouter à la main.** Les 5 rushs du 17/12 filmés au casque ne suffisent pas : il faut aussi la
+simulation `partie_continue`, et le rush du 8/12 pour redessiner l'introduction. Seuls les fichiers ci-dessous sont utilisés.
+
 | Fichier dans `rushs/` | Taille | Sert à |
 |---|---|---|
 | `2026-12-17 12-03-08.mkv` (A) | 926 Mo | démo |
@@ -27,7 +30,7 @@ rushs ne sont pas utilisés par la version finale. `2026-12-17 12-59-34.mkv` (D)
 - **FFmpeg** (avec libass) : `winget install Gyan.FFmpeg`
 - **Python** 3.11 ou plus récent, puis `pip install numpy scipy soundfile opencv-python pillow demucs`
 - **Demucs** sépare les voix du son du jeu. Il sert au premier montage : les sons séparés ne sont pas sur GitHub, il les recalcule.
-- **Windows ou Linux.** La vidéo a été faite sous Windows, avec ses polices (Segoe UI, Cambria). Sous Linux (pas encore testé) :
+- **Windows ou Linux.** La vidéo a été faite sous Windows, avec ses polices (Segoe UI, Cambria). Sous Linux (montage complet pas encore testé) :
   - installer FFmpeg et les polices proches, par exemple sous Ubuntu ou Debian : `sudo apt install ffmpeg fontconfig fonts-open-sans fonts-crosextra-caladea` ;
   - remplacer `python` par `python3` dans les commandes, de préférence dans un environnement virtuel (`python3 -m venv`) ;
   - les scripts prennent alors la police la plus proche : l'aspect et la largeur des textes changent un peu, à vérifier à l'image.
