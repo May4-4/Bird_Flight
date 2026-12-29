@@ -144,9 +144,8 @@ Paroles et bruits retirés (secondes du rush) :
 
 ## Voix off
 
-Enregistrements de la narration, jamais modifiés : `narration/voix_may.mp3` (démo) et `narration/voix_may_vol.mp3`
-(introduction). `voix_may_contexte.mp3` ne sert plus depuis la v11. Calage dans le champ `voix` de `timeline.json`, mixage dans `scripts/voix.py`. Vitesse et hauteur inchangées pour la démo ; voix de
-l'introduction 5 % plus rapide (`voix_intro.py`).
+Enregistrements de la narration, jamais modifiés : dans `narration/enregistrements/`, texte et horaires dans
+`narration/script_voix_off.md`. Calage dans le champ `voix` de `timeline.json`, mixage dans `scripts/voix.py`. Vitesse et hauteur inchangées.
 - Chaque phrase de la démo est ramenée à -16 LUFS ; l'introduction garde son traitement propre.
 - Le jeu baisse de 10 dB sous la voix, avec des fondus de 0,3 s. Le rendu s'arrête si une phrase touche un « Hi » ou un son
   de réussite.

@@ -1,7 +1,7 @@
 """Partie 3 : anatomie dessinée sur le toucan filmé dans Unity (fond transparent).
 
 python -X utf8 -P scripts/anatomie.py DOSSIER_IMAGES SORTIE debut fin [pas]   -> images i%04d.jpg
-Tous les temps sont ceux de l'extrait ; sa seconde 0 est la seconde 37,1 de voix_intro_v2.wav (début de « Partie 3 réenregistrée »).
+Tous les temps sont ceux de l'extrait ; sa seconde 0 est la seconde 37,1 de voix_intro_v2.wav (début de la partie 3).
 """
 import glob
 import sys

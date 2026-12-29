@@ -1,6 +1,6 @@
 # Direction artistique de l'introduction (parties 1 à 10)
 
-Version 2, après `montage/reponse_da.md`. Texte : `narration/texte_intro_v2.md`. Tout se cale sur les **mots**, pas sur des secondes.
+Version 2, après `montage/reponse_da.md`. Texte : `narration/script_voix_off.md`. Tout se cale sur les **mots**, pas sur des secondes.
 
 **Intention : suivre un trait de lumière, tracé par des oiseaux, repris par un humain, et qui finit devant nos yeux quand on entre dans le jeu.**
 

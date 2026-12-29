@@ -35,6 +35,11 @@ Il faut les rushs A, E et C, et les logiciels ci-dessus. Changer `de` et `a` des
 `scripts/monter.py` (mode d'emploi en tête du fichier). L'introduction est le plan 17 : elle se coupe de la même façon, sans la
 redessiner. La voix off est calée sur la vidéo : après une coupe, vérifier les horaires des phrases (champ `voix`).
 
+### Réenregistrer la voix off
+
+Tout est dans `narration/script_voix_off.md` : le texte de chaque partie (1 à 20), ses horaires dans la vidéo, la durée à respecter et la
+marche à suivre.
+
 ### Redessiner l'introduction (seulement pour changer ses dessins)
 
 Trois éléments en plus, absents de GitHub car trop lourds, à demander à l'équipe :

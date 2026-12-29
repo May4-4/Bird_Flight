@@ -1,7 +1,7 @@
 # Base de connaissances de la vidéo Bird Flight
 
 - `faits.json` : un fait par fiche, avec sa source, son horaire, ses limites et son statut.
-- `tracabilite.json` : chaque phrase de `narration/texte_intro_v2.md`, ses faits, un avis et, s'il le faut, une proposition.
+- `tracabilite.json` : chaque phrase de `narration/script_voix_off.md`, ses faits, un avis et, s'il le faut, une proposition.
 - `direction_artistique.md` : comment montrer chaque partie du texte, pour le `monteur`.
 - Contrôle : `python -X utf8 -P scripts/sources.py`, depuis le dossier `Vidéo`.
 

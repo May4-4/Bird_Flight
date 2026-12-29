@@ -13,13 +13,13 @@ from monter import trouver_ffmpeg
 RACINE = Path(__file__).resolve().parent.parent
 SR = 48000
 # fichier, début, fin (s), tous dans un silence
-MORCEAUX = [("voix_may_vol2_vf.m4a", 1.20, 38.30), ("Partie 3 réenregistrée.m4a", 3.55, 21.20),
-            ("voix_may_vol2_vf.m4a", 54.60, 112.60), ("Partir8_réengistrée.m4a", 2.45, 23.75), ("voix_may_vol2_vf.m4a", 131.62, 141.70)]
+MORCEAUX = [("intro_parties_1_a_10.m4a", 1.20, 38.30), ("intro_partie_3.m4a", 3.55, 21.20),
+            ("intro_parties_1_a_10.m4a", 54.60, 112.60), ("intro_partie_8.m4a", 2.45, 23.75), ("intro_parties_1_a_10.m4a", 131.62, 141.70)]
 NIVEAU = -20.0                                             # niveau moyen de la parole, dB
 
 
 def lire(f):
-    r = subprocess.run([trouver_ffmpeg(), "-v", "error", "-i", str(RACINE / "narration" / f), "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
+    r = subprocess.run([trouver_ffmpeg(), "-v", "error", "-i", str(RACINE / "narration/enregistrements" / f), "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
                        capture_output=True, check=True)
     return np.frombuffer(r.stdout, np.float32).astype(float)
 
