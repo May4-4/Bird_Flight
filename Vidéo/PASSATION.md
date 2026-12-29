@@ -27,7 +27,12 @@ rushs ne sont pas utilisés par la version finale. `2026-12-17 12-59-34.mkv` (D)
 - **FFmpeg** (avec libass) : `winget install Gyan.FFmpeg`
 - **Python** 3.11 ou plus récent, puis `pip install numpy scipy soundfile opencv-python pillow demucs`
 - **Demucs** sépare les voix du son du jeu. Il sert au premier montage : les sons séparés ne sont pas sur GitHub, il les recalcule.
-- **Windows** : les scripts utilisent ses polices (Segoe UI, Segoe Print, Cambria).
+- **Windows ou Linux.** La vidéo a été faite sous Windows, avec ses polices (Segoe UI, Cambria). Sous Linux (pas encore testé) :
+  - installer FFmpeg et les polices proches, par exemple sous Ubuntu ou Debian : `sudo apt install ffmpeg fontconfig fonts-open-sans fonts-crosextra-caladea` ;
+  - remplacer `python` par `python3` dans les commandes, de préférence dans un environnement virtuel (`python3 -m venv`) ;
+  - les scripts prennent alors la police la plus proche : l'aspect et la largeur des textes changent un peu, à vérifier à l'image.
+    Pour garder exactement le même rendu, faire le montage final sous Windows ;
+  - `scripts/rendu.py` et `scripts/mesure_style.py` ne marchent que sous Windows, mais ne servent pas à la vidéo finale.
 
 ### Raccourcir la vidéo
 

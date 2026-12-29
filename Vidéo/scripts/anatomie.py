@@ -5,17 +5,21 @@ Tous les temps sont ceux de l'extrait ; sa seconde 0 est la seconde 37,1 de voix
 """
 import glob
 import sys
+from pathlib import Path
 
 import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # « python -P » ne l'ajoute pas
+import polices  # noqa: E402
 
 cv2.setNumThreads(2)
 L, H, IPS, DUREE = 1920, 1080, 30, 17.65
 hexa = lambda h: np.array([int(h[i:i + 2], 16) for i in (5, 3, 1)], np.float32)      # BGR
 OS, FRAIS, USE, POUMON, MUSCLE, FOND = map(hexa, ("#FFF4DC", "#D8F6FF", "#8FA3B0", "#F2A7B8", "#D9734E", "#12222E"))
 CIEL = hexa("#3E86B5"), hexa("#8CC3DE")
-POLICE = ImageFont.truetype("C:/Windows/Fonts/seguisb.ttf", 50)
+POLICE = ImageFont.truetype(polices.trouver("seguisb.ttf"), 50)
 
 
 def l(a, b, t):

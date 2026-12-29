@@ -19,12 +19,13 @@ import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
+import polices
 from monter import trouver_ffmpeg
 
 RACINE = Path(__file__).resolve().parent.parent
 L, H, FPS = 1920, 1080, 30
 BLEU, VERT, ROUGE, BLANC = (255, 190, 70), (110, 235, 120), (90, 90, 255), (255, 255, 255)  # BVR
-GRAS, ITAL = "C:/Windows/Fonts/segoeuib.ttf", "C:/Windows/Fonts/cambriaz.ttf"
+GRAS, ITAL = polices.trouver("segoeuib.ttf"), polices.trouver("cambriaz.ttf")
 
 
 def u(t, a, d=.4):

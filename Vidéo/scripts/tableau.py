@@ -22,10 +22,13 @@ import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import polices  # noqa: E402
+
 RACINE = Path(__file__).resolve().parent.parent
 SORTIE = RACINE / "exports/_travail/tableau.mp4"
 L, H, FPS = 1920, 1080, 30
-POLICE = "C:/Windows/Fonts/segoeprb.ttf"
+POLICE = "segoeprb.ttf"  # cherchée par polices.py au moment de dessiner
 CRAIES = {"blanc": (238, 238, 230), "jaune": (120, 214, 250), "bleu": (240, 200, 130), "rose": (165, 150, 250)}  # BVR
 alea = np.random.default_rng(7)
 
@@ -56,7 +59,7 @@ def u(t, debut, duree):
 
 @lru_cache(None)
 def ecrire(mot, x, y, corps):
-    f = ImageFont.truetype(POLICE, corps)
+    f = ImageFont.truetype(polices.trouver(POLICE), corps)
     g0, h0, d0, b0 = f.getbbox(mot)
     im = Image.new("L", (L, H))
     ImageDraw.Draw(im).text((x - (g0 + d0) / 2, y - (h0 + b0) / 2), mot, 255, f)

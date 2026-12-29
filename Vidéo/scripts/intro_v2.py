@@ -24,11 +24,12 @@ from anatomie import CIEL, FOND, Toile, fenetre, hexa, l, lisse  # noqa: E402
 RACINE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RACINE / "exports/_travail/essais_da"))
 import oiseaux  # noqa: E402
+import polices  # noqa: E402
 
 L, H, IPS, FIN = 1920, 1080, 30, 150.2
 VERT, BLEU, ROUGE, GRIS, JAUNE = map(hexa, ("#78EB6E", "#46BEFF", "#FF5A5A", "#DDE1E6", "#FFC83C"))
 TRAIT, ANCIEN, BLANC, NOIR, LUMIERE = map(hexa, ("#FFF1C9", "#F4F1EA", "#FFFFFF", "#14222C", "#FFE7A8"))
-GRAS, ITAL = "C:/Windows/Fonts/seguisb.ttf", "C:/Windows/Fonts/cambriaz.ttf"
+GRAS, ITAL = polices.trouver("seguisb.ttf"), polices.trouver("cambriaz.ttf")
 VUES = ANATOMIE = None
 v2 = lambda *a: np.array(a, float)
 mel = lambda a, b, k: a + (b - a) * k
