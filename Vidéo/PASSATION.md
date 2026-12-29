@@ -11,8 +11,12 @@ contiennent des conversations) : les demander à l'équipe. Sans eux, `scripts/m
 |---|---|---|
 | `2026-12-17 12-03-08.mkv` (A) | 926 Mo | démo |
 | `2026-12-17 13-14-42.mkv` (E) | 296 Mo | démo |
-| `simulation_2026-12-23_partie_continue.mkv` (C) | 477 Mo | démo, et son de fond de l'introduction |
+| `simulation_2026-12-23_partie_continue.mkv` (C) | 477 Mo | **indispensable** : démo de 3:09 à 5:06, et son de fond de l'introduction |
 | `2026-12-08 15-04-22.mkv` | 493 Mo | seulement pour redessiner l'introduction (`scripts/intro_v2.py`). |
+
+**Pourquoi la simulation `partie_continue` est indispensable :** elle fournit presque 2 minutes de la vidéo, le vol et les trois vers
+(plans 18, 20 et 21), et le son du jeu sous toute l'introduction (plan 17). Sans elle, `scripts/monter.py` s'arrête. Pour s'en
+passer, il faudrait refilmer ces plans et choisir un autre fond sonore dans `montage/timeline.json`.
 
 Les deux autres simulations (`simulation_2026-12-22_ver_classique.mkv`, `simulation_2026-12-23_partie.mkv`) et les autres
 rushs ne sont pas utilisés par la version finale. `2026-12-17 12-59-34.mkv` (D) est déclaré dans
