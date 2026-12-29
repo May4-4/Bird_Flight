@@ -9,8 +9,10 @@ exports/controle/
 exports/_travail/sep/
 exports/_travail/voix/
 exports/_travail/intro_essai/
-exports/_travail/intro/toucan_intro.mp4
-exports/_travail/intro/intro_annotee.mp4
+exports/_travail/intro/*
+!exports/_travail/intro/intro_v2.mp4
+!exports/_travail/intro/toucan_intro.csv
+!exports/_travail/intro/toucan_intro_reglages.json
 exports/_travail/essais_da/*.png
 exports/_travail/essais_da/*.mp4
 exports/_travail/tableau.*

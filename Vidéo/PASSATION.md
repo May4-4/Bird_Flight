@@ -14,14 +14,49 @@ contiennent des conversations) : les demander à l'équipe. Sans eux, `scripts/m
 | `simulation_2026-12-23_partie_continue.mkv` (C) | 477 Mo | démo, et son de fond de l'introduction |
 | `2026-12-08 15-04-22.mkv` | 493 Mo | seulement pour redessiner l'introduction (`scripts/intro_v2.py`). |
 
-Les autres rushs ne sont pas utilisés par la version finale. `2026-12-17 12-59-34.mkv` (D) est déclaré dans
+Les deux autres simulations (`simulation_2026-12-22_ver_classique.mkv`, `simulation_2026-12-23_partie.mkv`) et les autres
+rushs ne sont pas utilisés par la version finale. `2026-12-17 12-59-34.mkv` (D) est déclaré dans
 `montage/timeline.json`, mais aucun plan ne s'en sert.
+
+### Logiciels à installer
+
+- **FFmpeg** (avec libass) : `winget install Gyan.FFmpeg`
+- **Python** 3.11 ou plus récent, puis `pip install numpy scipy soundfile opencv-python pillow demucs`
+- **Demucs** sépare les voix du son du jeu. Il sert au premier montage : les sons séparés ne sont pas sur GitHub, il les recalcule.
+- **Windows** : les scripts utilisent ses polices (Segoe UI, Segoe Print, Cambria).
+
+### Raccourcir la vidéo
+
+Il faut les rushs A, E et C, et les logiciels ci-dessus. Changer `de` et `a` des plans dans `montage/timeline.json`, puis lancer
+`scripts/monter.py` (mode d'emploi en tête du fichier). L'introduction est le plan 17 : elle se coupe de la même façon, sans la
+redessiner. La voix off est calée sur la vidéo : après une coupe, vérifier les horaires des phrases (champ `voix`).
+
+### Redessiner l'introduction (seulement pour changer ses dessins)
+
+Trois éléments en plus, absents de GitHub car trop lourds, à demander à l'équipe :
+
+| Fichier | Taille | Où le mettre |
+|---|---|---|
+| `images_unity.zip` | 328 Mo | à décompresser dans `exports/_travail/intro/` |
+| `toucan_intro.mp4` | 535 Mo | `exports/_travail/intro/` |
+| `2026-12-08 15-04-22.mkv` | 493 Mo | `rushs/` |
+
+`images_unity.zip` contient les images du toucan et du joueur filmées dans Unity sur fond transparent (`vues/`) et celles de
+l'anatomie (`anatomie/`). **Ce ne sont pas les simulations**, qui sont des parties de jeu filmées.
+
+```
+python -X utf8 -P scripts/intro_v2.py images exports/_travail/intro/images_unity/vues exports/_travail/intro/images_unity/anatomie SORTIE 0 4506
+ffmpeg -framerate 30 -i SORTIE/v%05d.jpg -vf "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p" -c:v libx264 -preset veryfast -crf 16 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv exports/_travail/intro/intro_v2.mp4
+```
+
+`SORTIE` est un dossier vide à créer avant. Les images sont numérotées à 30 par seconde.
+
+### Ce qui n'est pas sur GitHub
 
 Sur GitHub (branche `video-demo`, dossier `Vidéo/`), `rushs/` est vide exprès. Le reste y est, sauf :
 - `exports/_travail/sep/` et `exports/_travail/voix/` : sons intermédiaires, recalculés pendant le montage (Demucs nécessaire) ;
 - les essais et les anciennes versions (découpages, timelines, journaux) ;
-- `exports/_travail/intro/toucan_intro.mp4` (535 Mo) et `intro_annotee.mp4` (358 Mo) : au-dessus des 100 Mo de GitHub.
-  Le premier est nécessaire pour redessiner la fin de l'introduction : le demander à l'équipe ;
+- `images_unity.zip` et `toucan_intro.mp4` (voir plus haut), et `intro_annotee.mp4`, une ancienne introduction ;
 - les vidéos d'inspiration (projets d'autres étudiants), tous les brouillons, `exports/controle/` et les voix de synthèse.
 
 Version finale : `exports/demo_finale.mp4` (6 min 01, 24/12/2026). Sur GitHub, c'est
